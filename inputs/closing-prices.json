@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "trade_date": "2026-11-30",
-  "verified_at": "2026-11-30T09:07:44.515Z",
+  "trade_date": "2026-12-02",
+  "verified_at": "2026-12-02T09:51:59.585Z",
   "markets": {
     "NVDA": {
-      "price": 150.49,
-      "date": "2026-11-27",
+      "price": 156.67,
+      "date": "2026-12-01",
       "currency": "USD",
       "source": {
         "name": "Stock Analysis",
-        "url": "https://stockanalysis.com/stocks/nvda/history/"
+        "url": "https://stockanalysis.com/stocks/nvda/history/?period=daily"
       }
     },
     "TSLA": {
-      "price": 400,
-      "date": "2026-11-27",
+      "price": 424.46,
+      "date": "2026-12-01",
       "currency": "USD",
       "source": {
         "name": "Stock Analysis",
@@ -22,8 +22,8 @@
       }
     },
     "AMZN": {
-      "price": 254.12,
-      "date": "2026-11-27",
+      "price": 262.48,
+      "date": "2026-12-01",
       "currency": "USD",
       "source": {
         "name": "Stock Analysis",
@@ -31,35 +31,35 @@
       }
     },
     "GOOGL": {
-      "price": 274.96,
-      "date": "2026-11-27",
+      "price": 299.98,
+      "date": "2026-12-01",
       "currency": "USD",
       "source": {
         "name": "Stock Analysis",
         "url": "https://stockanalysis.com/stocks/googl/history/"
       }
     },
-    "267260.KS": {
-      "price": 453000,
-      "date": "2026-11-30",
-      "currency": "KRW",
-      "source": {
-        "name": "KRX KIND",
-        "url": "https://kind.krx.co.kr/common/stockprices.do?isurCd=26726&method=searchStockPricesMain"
-      }
-    },
     "034020.KS": {
-      "price": 46800,
-      "date": "2026-11-30",
+      "price": 48700,
+      "date": "2026-12-02",
       "currency": "KRW",
       "source": {
         "name": "KRX KIND",
         "url": "https://kind.krx.co.kr/common/stockprices.do?isurCd=03402&method=searchStockPricesMain"
       }
     },
+    "267260.KS": {
+      "price": 493000,
+      "date": "2026-12-02",
+      "currency": "KRW",
+      "source": {
+        "name": "KRX KIND",
+        "url": "https://kind.krx.co.kr/common/stockprices.do?isurCd=26726&method=searchStockPricesMain"
+      }
+    },
     "011200.KS": {
-      "price": 22800,
-      "date": "2026-11-30",
+      "price": 23300,
+      "date": "2026-12-02",
       "currency": "KRW",
       "source": {
         "name": "KRX KIND",
@@ -67,12 +67,12 @@
       }
     },
     "KRW-BTC": {
-      "price": 81460000,
-      "date": "2026-11-29",
+      "price": 80306000,
+      "date": "2026-12-01",
       "currency": "KRW",
       "source": {
         "name": "Upbit",
-        "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&to=2026-11-30T00%3A00%3A00Z&count=1"
+        "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&to=2026-12-02T00%3A00%3A00Z&count=1"
       }
     }
   }
