@@ -11372,6 +11372,54 @@
         "verifiedAt": "2026-11-30T18:07:44.515000+09:00",
         "commit": "07d86077c2334035431485bb40d990ddd8957f65"
       }
+    },
+    {
+      "day": "2026-12-02",
+      "updatedAt": "2026-12-02T18:52:14+09:00",
+      "priceDates": {
+        "NVDA": "2026-12-01",
+        "TSLA": "2026-12-01",
+        "AMZN": "2026-12-01",
+        "GOOGL": "2026-12-01",
+        "KRW-BTC": "2026-12-01",
+        "034020.KS": "2026-12-02",
+        "267260.KS": "2026-12-02",
+        "011200.KS": "2026-12-02"
+      },
+      "returns": {
+        "geumseung": 16.209476,
+        "ojing": 6.138294,
+        "seongsu": -4.61573,
+        "bitna": -8.701342,
+        "eunji": -15.249378,
+        "dongmin": -15.249378,
+        "yumin": -39.890719,
+        "gwangil": -41.931684,
+        "jeonguk": -42.570755
+      },
+      "ranks": {
+        "geumseung": 1,
+        "ojing": 2,
+        "seongsu": 3,
+        "bitna": 4,
+        "eunji": 5,
+        "dongmin": 5,
+        "yumin": 7,
+        "gwangil": 8,
+        "jeonguk": 9
+      },
+      "losers": [
+        "yumin",
+        "gwangil",
+        "jeonguk"
+      ],
+      "final": false,
+      "manualInput": {
+        "path": "inputs/closing-prices.json",
+        "sha": "d1d5581eef168cfa1b44f583223f1462a16b817e",
+        "verifiedAt": "2026-12-02T18:51:59.585000+09:00",
+        "commit": "c87392e8c8f6e8c393b6d597d21031edcb75e359"
+      }
     }
   ]
 }
