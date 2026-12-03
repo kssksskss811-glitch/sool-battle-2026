@@ -1,78 +1,134 @@
 {
-  "schema_version": 1,
-  "trade_date": "2026-12-02",
-  "verified_at": "2026-12-02T09:51:59.585Z",
+  "schema_version": 2,
+  "trade_date": "2026-12-03",
+  "verified_at": "2026-12-03T08:34:50.363Z",
   "markets": {
     "NVDA": {
-      "price": 156.67,
-      "date": "2026-12-01",
+      "price": 151.72,
+      "date": "2026-12-02",
       "currency": "USD",
       "source": {
         "name": "Stock Analysis",
-        "url": "https://stockanalysis.com/stocks/nvda/history/?period=daily"
+        "url": "https://stockanalysis.com/stocks/nvda/history/"
+      },
+      "as_of": "2026-12-02T16:00:00-05:00",
+      "price_type": "previous_close",
+      "session": "regular",
+      "delay": {
+        "status": "unknown",
+        "minutes": null
       }
     },
     "TSLA": {
-      "price": 424.46,
-      "date": "2026-12-01",
+      "price": 424.59,
+      "date": "2026-12-02",
       "currency": "USD",
       "source": {
         "name": "Stock Analysis",
         "url": "https://stockanalysis.com/stocks/tsla/history/"
+      },
+      "as_of": "2026-12-02T16:00:00-05:00",
+      "price_type": "previous_close",
+      "session": "regular",
+      "delay": {
+        "status": "unknown",
+        "minutes": null
       }
     },
     "AMZN": {
-      "price": 262.48,
-      "date": "2026-12-01",
+      "price": 262.47,
+      "date": "2026-12-02",
       "currency": "USD",
       "source": {
         "name": "Stock Analysis",
         "url": "https://stockanalysis.com/stocks/amzn/history/"
+      },
+      "as_of": "2026-12-02T16:00:00-05:00",
+      "price_type": "previous_close",
+      "session": "regular",
+      "delay": {
+        "status": "unknown",
+        "minutes": null
       }
     },
     "GOOGL": {
-      "price": 299.98,
-      "date": "2026-12-01",
+      "price": 291.63,
+      "date": "2026-12-02",
       "currency": "USD",
       "source": {
         "name": "Stock Analysis",
         "url": "https://stockanalysis.com/stocks/googl/history/"
+      },
+      "as_of": "2026-12-02T16:00:00-05:00",
+      "price_type": "previous_close",
+      "session": "regular",
+      "delay": {
+        "status": "unknown",
+        "minutes": null
       }
     },
     "034020.KS": {
-      "price": 48700,
-      "date": "2026-12-02",
+      "price": 54700,
+      "date": "2026-12-03",
       "currency": "KRW",
       "source": {
         "name": "KRX KIND",
         "url": "https://kind.krx.co.kr/common/stockprices.do?isurCd=03402&method=searchStockPricesMain"
+      },
+      "as_of": "2026-12-03T15:30:10+09:00",
+      "price_type": "previous_close",
+      "session": "regular",
+      "delay": {
+        "status": "delayed",
+        "minutes": 20
       }
     },
     "267260.KS": {
-      "price": 493000,
-      "date": "2026-12-02",
+      "price": 592000,
+      "date": "2026-12-03",
       "currency": "KRW",
       "source": {
         "name": "KRX KIND",
         "url": "https://kind.krx.co.kr/common/stockprices.do?isurCd=26726&method=searchStockPricesMain"
+      },
+      "as_of": "2026-12-03T15:30:30+09:00",
+      "price_type": "previous_close",
+      "session": "regular",
+      "delay": {
+        "status": "delayed",
+        "minutes": 20
       }
     },
     "011200.KS": {
-      "price": 23300,
-      "date": "2026-12-02",
+      "price": 23150,
+      "date": "2026-12-03",
       "currency": "KRW",
       "source": {
         "name": "KRX KIND",
         "url": "https://kind.krx.co.kr/common/stockprices.do?isurCd=01120&method=searchStockPricesMain"
+      },
+      "as_of": "2026-12-03T15:30:20+09:00",
+      "price_type": "previous_close",
+      "session": "regular",
+      "delay": {
+        "status": "delayed",
+        "minutes": 20
       }
     },
     "KRW-BTC": {
-      "price": 80306000,
-      "date": "2026-12-01",
+      "price": 76201000,
+      "date": "2026-12-03",
       "currency": "KRW",
       "source": {
         "name": "Upbit",
-        "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&to=2026-12-02T00%3A00%3A00Z&count=1"
+        "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC"
+      },
+      "as_of": "2026-12-03T08:34:33.280Z",
+      "price_type": "spot",
+      "session": "continuous",
+      "delay": {
+        "status": "unknown",
+        "minutes": null
       }
     }
   }
