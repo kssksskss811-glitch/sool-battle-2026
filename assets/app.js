@@ -94,20 +94,17 @@ function quoteBasisLabel(quote,symbol){
   }
   const sessions={day:"데이장",pre:"프리장",regular:"정규장",after:"시간외",continuous:"연속거래",daily:"일봉"};
   const types={last_trade:(sessions[quote.session]||"세션 미확인")+" 거래가격",previous_close:"직전 정규장 종가",spot:"BTC 현물",daily_close:"완료 일봉"};
-  const delay=quote.delay?.status==="realtime"?"실시간 (출처 표시)":quote.delay?.status==="delayed"?`지연 ${quote.delay.minutes}분 (출처 표시)`:"지연 여부 미확인";
-  return (types[quote.priceType]||"가격 유형 미확인")+" · "+quoteTimeLabel(quote.asOf)+" · "+delay+source;
+  return (types[quote.priceType]||"가격 유형 미확인")+" · "+quoteTimeLabel(quote.asOf)+source;
 }
 function marketQuoteLabel(markets,symbols){
   const labels=symbols.map(symbol=>quoteBasisLabel(markets?.[symbol],symbol));
   return labels.every(label=>label===labels[0])?labels[0]:symbols.map((symbol,i)=>symbol.replace(".KS","")+" "+labels[i]).join(" / ");
 }
 function quoteRowLabel(quote,symbol){
-  if(quote?.priceType==="user_override")return "사용자 지정 현재가 · 체결시각 미확인";
-  const full=quoteBasisLabel(quote,symbol);
-  if(!quote?.asOf)return full.split(" · 출처")[0];
-  const parts=full.split(" · ");
-  const shortTime=parts[1].replace(/^\d{4}\./,"");
-  return parts[0]+" · "+shortTime+(quote.delay?.status==="realtime"?"":" · "+parts[2]);
+  if(quote?.priceType==="user_override")return "사용자 지정 가격";
+  const [basis, time]=quoteBasisLabel(quote,symbol).split(" · 출처")[0].split(" · ");
+  if(!time || time==="실제 시각 미확인")return basis;
+  return basis+" · "+time.replace(/^\d{4}\./,"").replace(/ KST$/,"");
 }
 function computeRanking(data) {
   return PARTICIPANTS.map((p,i)=>{
@@ -135,7 +132,7 @@ function renderRankRows() {
     return `<button type="button" class="rank-row" data-person="${p.id}" aria-haspopup="dialog" aria-label="${escapeHtml(p.name)} ${escapeHtml(p.asset)} 상세 보기" style="--person:${p.color};--perf:${perf}">
       ${rankBadge(p)}
       <div class="person"><span class="person-avatar">${p.name[0]}</span><div style="min-width:0">
-        <div class="person-name">${p.name}${p.stale?'<span title="가격 지연 · 순위 잠정"> ⚠</span>':""}</div>
+        <div class="person-name">${p.name}</div>
         <div class="asset" title="${escapeHtml(p.asset+" · "+p.ticker)}">${escapeHtml(p.asset)} · ${escapeHtml(p.ticker)}</div>
       </div></div>
       <div class="performance"><div class="track"><i style="width:${fill.toFixed(1)}%"></i></div><div class="return">${p.roi===null?"—":fmtPct(p.roi)}</div></div>
@@ -166,11 +163,10 @@ function renderHeader(){
   const custom=Object.values(priceData?.markets||{}).some(q=>q.priceType==="user_override");
   const stale=ranked.some(p=>p.stale||p.price===null||!sourceDayDate(p.sourceDay)) || Object.values(priceData?.markets||{}).some(q=>q.asOf&&(!["realtime"].includes(q.delay?.status)||quoteTimeLabel(q.asOf)==="실제 시각 미확인")) || !["live","manual"].includes(priceData?.mode);
   label.classList.toggle("partial",stale);
-  label.innerHTML=custom?"<i></i> 사용자 지정 현재가 포함 · 잠정 순위":stale?"<i></i> 지연 / 확인 필요":"<i></i> 확인된 가격 기준";
+  label.innerHTML=custom?"<i></i> 사용자 지정 현재가 포함 · 잠정 순위":stale?"<i></i> 잠정 순위":"<i></i> 확인된 가격 기준";
   const cut=ranked.length>=4 && Math.abs((ranked[5]?.roi??1e99)-(ranked[6]?.roi??-1e99))<1e-9;
   const cautions=[];
   if(custom)cautions.push("GOOGL은 사용자 지정 현재가 $291.70으로 평가합니다. 검증된 실시간 체결값이나 종가가 아니며, 저장된 종가·히스토리는 유지됩니다.");
-  if(stale)cautions.push("⚠ 시세 지연 또는 지연 여부 미확인으로 순위는 잠정입니다.");
   if(Object.values(priceData?.markets||{}).some(q=>q.asOf))cautions.push("가격 유형·세션·기준시각이 다를 수 있습니다. 세션 중 순위는 잠정입니다.");
   if(cut)cautions.push("⚠ 술값 커트라인에 동률이 있습니다. 실제 내기 규칙을 정해야 합니다.");
   $("rankFoot").textContent="수익률 = ("+(custom?"평가 가격":"확인된 가격")+" ÷ 시작 단가 − 1) × 100 · 공동 순위 인정"+(cautions.length?" · "+cautions.join(" "):"");
