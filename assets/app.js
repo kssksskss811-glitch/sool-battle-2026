@@ -168,7 +168,7 @@ function renderHeader(){
   const cautions=[];
   if(custom)cautions.push("GOOGL은 사용자 지정 현재가 $291.70으로 평가합니다. 검증된 실시간 체결값이나 종가가 아니며, 저장된 종가·히스토리는 유지됩니다.");
   if(Object.values(priceData?.markets||{}).some(q=>q.asOf))cautions.push("가격 유형·세션·기준시각이 다를 수 있습니다. 세션 중 순위는 잠정입니다.");
-  if(cut)cautions.push("⚠ 술값 커트라인에 동률이 있습니다. 실제 내기 규칙을 정해야 합니다.");
+  if(cut)cautions.push("술값 커트라인에 동률이 있습니다. 실제 내기 규칙을 정해야 합니다.");
   $("rankFoot").textContent="수익률 = ("+(custom?"평가 가격":"확인된 가격")+" ÷ 시작 단가 − 1) × 100 · 공동 순위 인정"+(cautions.length?" · "+cautions.join(" "):"");
 }
 function toast(message){
