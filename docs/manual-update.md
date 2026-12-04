@@ -63,7 +63,7 @@ BTC 출처 URL 예: `https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=
 
 | 키 | 의미 / 허용값 |
 |---|---|
-| `as_of` | 출처에서 확인한 실제 가격 기준시각. 초와 시간대를 포함한 ISO 8601. 열람·검색·입력 시각을 넣지 않습니다. |
+| `as_of` | 출처에서 확인한 실제 가격 기준시각. 시간대를 포함한 ISO 8601. 주식 실제 체결가(last_trade)는 출처가 분까지만 제공하면 초 없이 저장합니다(예: `2026-12-04T15:40+09:00`). 확인되지 않은 초를 붙이지 않습니다. 열람·검색·입력 시각을 넣지 않습니다. |
 | `price_type` | 주식 `last_trade` 또는 `previous_close`; BTC `spot` 또는 `daily_close` |
 | `session` | 미국 거래가격 `day`(데이장/overnight), `pre`(프리장), `regular`(정규장), `after`(시간외). 한국 거래가격 `pre`, `regular`, `after`. 주식 종가는 `regular`. BTC 현물 `continuous`, 완료 일봉 `daily`. |
 | `delay` | 정확히 `status`, `minutes` 두 키. 출처 표시 기준 `realtime`/정수 `0`, `delayed`/정수 `1..1440`분, `unknown`/`null` 중 하나. 지연을 모르면 0으로 만들지 않습니다. |
@@ -89,7 +89,7 @@ price: 직접 확인한 숫자
 date: 출처 시세의 시장 현지 날짜
 currency: USD 또는 KRW (종목별 고정)
 source: {name: 실제 출처 이름, url: 기존 허용 호스트의 해당 종목 URL}
-as_of: 실제 시세 기준시각 (초·시간대 포함)
+as_of: 출처의 시세 기준시각 (시간대 필수, 주식 실제 체결가는 분까지만 확인된 시각도 허용)
 price_type: last_trade
 session: day
 delay: {status: unknown, minutes: null}

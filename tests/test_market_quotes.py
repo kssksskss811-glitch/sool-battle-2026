@@ -121,8 +121,31 @@ class MarketQuoteTests(unittest.TestCase):
         p["markets"]["NVDA"]["retrieved_at"] = NOW.isoformat()
         self.reject(p)
 
+    def test_exact_source_minutes_saved_without_inventing_seconds(self):
+        p = self.payload()
+        p["markets"]["034020.KS"].update(as_of="2026-10-13T00:09Z", session="after")
+        p["markets"]["NVDA"]["as_of"]="2026-10-12T20:09-04:00"
+        self.assertTrue(self.run_file(p))
+        saved = json.loads(manual.PRICE.read_text("utf-8"))
+        for symbol in ("034020.KS","NVDA"):
+            self.assertEqual(saved["markets"][symbol]["asOf"], "2026-10-13T09:09+09:00")
+        self.assertEqual(saved["markets"]["KRW-BTC"]["asOf"], "2026-10-13T09:09:00+09:00")
+        self.assertFalse(self.run_file(p))
+
+    def test_korean_after_hours_1540_minute_with_offset(self):
+        instant = datetime.fromisoformat("2026-12-04T15:40:45+09:00")
+        q = {"price_type":"last_trade","currency":"KRW","session":"after","as_of":"2026-12-04T15:40+09:00",
+             "delay":{"status":"realtime","minutes":0}}
+        row = manual.validate_metadata(q, "034020.KS", instant.date(), instant)
+        self.assertEqual(row["asOf"], "2026-12-04T15:40+09:00")
+        for wrong in ("2026-12-04T15:41+09:00","2026-12-04T15:40"):
+            with self.assertRaises(ValueError):
+                manual.validate_metadata(dict(q,as_of=wrong), "034020.KS", instant.date(), instant)
+        with self.assertRaises(ValueError):
+            manual.validate_metadata(dict(q,price_type="previous_close",session="regular"), "034020.KS", instant.date(), instant)
+
     def test_actual_timestamps_are_not_retrieval_time_or_future(self):
-        for value in (None, "2026-10-12", "2026-10-13T09:09:00", "2026-10-13T09:09+09:00",
+        for value in (None, "2026-10-12", "2026-10-13T09:09:00", "2026-10-13T09:09", "2026-10-13T09:11+09:00",
                       "2026-10-13T09:10:01+09:00", "2026-10-11T20:09:00-04:00"):
             p = self.payload()
             p["markets"]["NVDA"]["as_of"] = value

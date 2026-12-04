@@ -61,6 +61,8 @@ def close_floor(day,symbol):
   return datetime.combine(day,time(15,30),KST)
  return datetime.combine(day,time(16),ny_offset(day)).astimezone(KST)
 
+MINUTE_QUOTE_TIME=re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?:Z|[+-]\d{2}:\d{2})$")
+
 def validate_metadata(quote,symbol,day,verified):
  kind,session=quote["price_type"],quote["session"]
  if symbol=="KRW-BTC":
@@ -70,7 +72,9 @@ def validate_metadata(quote,symbol,day,verified):
   allowed={("last_trade",s) for s in sessions}|{("previous_close","regular")}
  if not isinstance(kind,str) or not isinstance(session,str) or (kind,session) not in allowed:
   raise ValueError(f"{symbol}: 자산에 맞는 price_type·session 조합이 필요합니다.")
- instant=parse_instant(quote["as_of"],symbol+" as_of",precise=True)
+ raw_time=quote["as_of"]
+ minute_only=(kind=="last_trade" and isinstance(raw_time,str) and MINUTE_QUOTE_TIME.fullmatch(raw_time) is not None)
+ instant=parse_instant(raw_time,symbol+" as_of",precise=not minute_only)
  if instant>verified:
   raise ValueError(f"{symbol}: 실제 시세 시각은 확인 시각 이후일 수 없습니다.")
  if kind=="daily_close":
@@ -86,7 +90,7 @@ def validate_metadata(quote,symbol,day,verified):
         status=="unknown" and minutes is None)
  if not valid:
   raise ValueError(f"{symbol}: delay는 realtime/0, delayed/양수 분, unknown/null 중 하나여야 합니다.")
- return {"asOf":instant.isoformat(),"priceType":kind,"session":session,
+ return {"asOf":instant.isoformat(timespec="minutes") if minute_only else instant.isoformat(),"priceType":kind,"session":session,
          "delay":delay,"stale":status!="realtime"}
 
 def read(path,default):

@@ -79,7 +79,8 @@ function quoteTimeLabel(iso){
   if(typeof iso!=="string"||!/^\d{4}-\d{2}-\d{2}T.*(?:Z|[+-]\d{2}:\d{2})$/.test(iso)||Number.isNaN(+new Date(iso)))return "실제 시각 미확인";
   const parts={};
   for(const part of new Intl.DateTimeFormat("en-US",{timeZone:"Asia/Seoul",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"}).formatToParts(new Date(iso)))parts[part.type]=part.value;
-  return `${parts.year}.${parts.month}.${parts.day} ${parts.hour}:${parts.minute}:${parts.second} KST`;
+  const minuteOnly=/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?:Z|[+-]\d{2}:\d{2})$/.test(iso);
+  return `${parts.year}.${parts.month}.${parts.day} ${parts.hour}:${parts.minute}${minuteOnly?"":":"+parts.second} KST`;
 }
 function quoteBasisLabel(quote,symbol){
   if(!quote)return "가격 기준 미확인";
