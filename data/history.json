@@ -11594,26 +11594,26 @@
     },
     {
       "day": "2026-12-04",
-      "updatedAt": "2026-12-04T15:43:33+09:00",
+      "updatedAt": "2026-12-04T16:50:28+09:00",
       "priceDates": {
         "NVDA": "2026-12-04",
         "TSLA": "2026-12-04",
         "AMZN": "2026-12-04",
         "GOOGL": "2026-12-04",
         "KRW-BTC": "2026-12-04",
-        "034020.KS": "2026-12-03",
-        "267260.KS": "2026-12-03",
-        "011200.KS": "2026-12-03"
+        "034020.KS": "2026-12-04",
+        "267260.KS": "2026-12-04",
+        "011200.KS": "2026-12-04"
       },
       "returns": {
-        "geumseung": 15.461347,
+        "geumseung": 16.209476,
         "ojing": 2.78609,
         "seongsu": -6.937079,
         "bitna": -13.126579,
         "eunji": -22.038299,
         "dongmin": -22.038299,
-        "gwangil": -30.270907,
-        "jeonguk": -35.495283,
+        "gwangil": -37.338045,
+        "jeonguk": -41.450472,
         "yumin": -46.49476
       },
       "ranks": {
@@ -11635,10 +11635,10 @@
       "final": false,
       "manualInput": {
         "path": "inputs/closing-prices.json",
-        "sha": "cdcaa26708ebfdf3a15e92bea48535fbbc90540a",
+        "sha": "b36e9cbea2b826a1044692b5ff5b87710dfc9741",
         "verifiedAt": "2026-12-04T15:43:09.972000+09:00",
         "schemaVersion": 2,
-        "commit": "a3c5e36f313f12bf3809ec54a78070d629e6cde9"
+        "commit": "dfcb391edc995d2227aa2252c7c2e829c14512b5"
       },
       "quotes": {
         "NVDA": {
@@ -11717,47 +11717,47 @@
           "stale": true
         },
         "034020.KS": {
-          "price": 54700,
-          "date": "2026-12-03",
+          "price": 49650,
+          "date": "2026-12-04",
           "currency": "KRW",
-          "source": "KRX KIND",
-          "sourceUrl": "https://kind.krx.co.kr/common/stockprices.do?isurCd=03402&method=searchStockPricesMain",
-          "asOf": "2026-12-03T15:30:10+09:00",
-          "priceType": "previous_close",
-          "session": "regular",
+          "source": "네이버페이 증권 (넥스트레이드)",
+          "sourceUrl": "https://m.stock.naver.com/domestic/stock/034020/total",
+          "asOf": "2026-12-04T15:40+09:00",
+          "priceType": "last_trade",
+          "session": "after",
           "delay": {
-            "status": "delayed",
-            "minutes": 20
+            "status": "unknown",
+            "minutes": null
           },
           "stale": true
         },
         "267260.KS": {
-          "price": 592000,
-          "date": "2026-12-03",
+          "price": 532000,
+          "date": "2026-12-04",
           "currency": "KRW",
-          "source": "KRX KIND",
-          "sourceUrl": "https://kind.krx.co.kr/common/stockprices.do?isurCd=26726&method=searchStockPricesMain",
-          "asOf": "2026-12-03T15:30:30+09:00",
-          "priceType": "previous_close",
-          "session": "regular",
+          "source": "네이버페이 증권 (넥스트레이드)",
+          "sourceUrl": "https://m.stock.naver.com/domestic/stock/267260/price",
+          "asOf": "2026-12-04T15:40+09:00",
+          "priceType": "last_trade",
+          "session": "after",
           "delay": {
-            "status": "delayed",
-            "minutes": 20
+            "status": "unknown",
+            "minutes": null
           },
           "stale": true
         },
         "011200.KS": {
-          "price": 23150,
-          "date": "2026-12-03",
+          "price": 23300,
+          "date": "2026-12-04",
           "currency": "KRW",
-          "source": "KRX KIND",
-          "sourceUrl": "https://kind.krx.co.kr/common/stockprices.do?isurCd=01120&method=searchStockPricesMain",
-          "asOf": "2026-12-03T15:30:20+09:00",
-          "priceType": "previous_close",
-          "session": "regular",
+          "source": "네이버페이 증권 (넥스트레이드)",
+          "sourceUrl": "https://m.stock.naver.com/domestic/stock/011200/total",
+          "asOf": "2026-12-04T15:40+09:00",
+          "priceType": "last_trade",
+          "session": "after",
           "delay": {
-            "status": "delayed",
-            "minutes": 20
+            "status": "unknown",
+            "minutes": null
           },
           "stale": true
         }

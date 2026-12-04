@@ -1,6 +1,6 @@
 {
   "mode": "manual",
-  "updatedAt": "2026-12-04T15:43:33+09:00",
+  "updatedAt": "2026-12-04T16:50:28+09:00",
   "locked": false,
   "markets": {
     "NVDA": {
@@ -79,48 +79,48 @@
       }
     },
     "034020.KS": {
-      "price": 54700,
-      "date": "2026-12-03",
+      "price": 49650,
+      "date": "2026-12-04",
       "currency": "KRW",
-      "source": "KRX KIND",
-      "sourceUrl": "https://kind.krx.co.kr/common/stockprices.do?isurCd=03402&method=searchStockPricesMain",
+      "source": "네이버페이 증권 (넥스트레이드)",
+      "sourceUrl": "https://m.stock.naver.com/domestic/stock/034020/total",
       "stale": true,
-      "asOf": "2026-12-03T15:30:10+09:00",
-      "priceType": "previous_close",
-      "session": "regular",
+      "asOf": "2026-12-04T15:40+09:00",
+      "priceType": "last_trade",
+      "session": "after",
       "delay": {
-        "status": "delayed",
-        "minutes": 20
+        "status": "unknown",
+        "minutes": null
       }
     },
     "267260.KS": {
-      "price": 592000,
-      "date": "2026-12-03",
+      "price": 532000,
+      "date": "2026-12-04",
       "currency": "KRW",
-      "source": "KRX KIND",
-      "sourceUrl": "https://kind.krx.co.kr/common/stockprices.do?isurCd=26726&method=searchStockPricesMain",
+      "source": "네이버페이 증권 (넥스트레이드)",
+      "sourceUrl": "https://m.stock.naver.com/domestic/stock/267260/price",
       "stale": true,
-      "asOf": "2026-12-03T15:30:30+09:00",
-      "priceType": "previous_close",
-      "session": "regular",
+      "asOf": "2026-12-04T15:40+09:00",
+      "priceType": "last_trade",
+      "session": "after",
       "delay": {
-        "status": "delayed",
-        "minutes": 20
+        "status": "unknown",
+        "minutes": null
       }
     },
     "011200.KS": {
-      "price": 23150,
-      "date": "2026-12-03",
+      "price": 23300,
+      "date": "2026-12-04",
       "currency": "KRW",
-      "source": "KRX KIND",
-      "sourceUrl": "https://kind.krx.co.kr/common/stockprices.do?isurCd=01120&method=searchStockPricesMain",
+      "source": "네이버페이 증권 (넥스트레이드)",
+      "sourceUrl": "https://m.stock.naver.com/domestic/stock/011200/total",
       "stale": true,
-      "asOf": "2026-12-03T15:30:20+09:00",
-      "priceType": "previous_close",
-      "session": "regular",
+      "asOf": "2026-12-04T15:40+09:00",
+      "priceType": "last_trade",
+      "session": "after",
       "delay": {
-        "status": "delayed",
-        "minutes": 20
+        "status": "unknown",
+        "minutes": null
       }
     }
   },
@@ -128,9 +128,9 @@
   "notes": "2026-12-04 한국시간 스냅샷입니다. 가격 기준일은 markets.date, v2 실제 시세 시각은 markets.asOf, 확인 시각은 manualInput.verifiedAt, 저장 시각은 updatedAt입니다. 시세 API를 호출하지 않았습니다.",
   "manualInput": {
     "path": "inputs/closing-prices.json",
-    "sha": "cdcaa26708ebfdf3a15e92bea48535fbbc90540a",
+    "sha": "b36e9cbea2b826a1044692b5ff5b87710dfc9741",
     "verifiedAt": "2026-12-04T15:43:09.972000+09:00",
     "schemaVersion": 2,
-    "commit": "a3c5e36f313f12bf3809ec54a78070d629e6cde9"
+    "commit": "dfcb391edc995d2227aa2252c7c2e829c14512b5"
   }
 }
