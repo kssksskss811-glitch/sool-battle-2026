@@ -68,51 +68,51 @@
       }
     },
     "034020.KS": {
-      "price": 54700,
-      "date": "2026-12-03",
+      "price": 49650,
+      "date": "2026-12-04",
       "currency": "KRW",
       "source": {
-        "name": "KRX KIND",
-        "url": "https://kind.krx.co.kr/common/stockprices.do?isurCd=03402&method=searchStockPricesMain"
+        "name": "네이버페이 증권 (넥스트레이드)",
+        "url": "https://m.stock.naver.com/domestic/stock/034020/total"
       },
-      "as_of": "2026-12-03T15:30:10+09:00",
-      "price_type": "previous_close",
-      "session": "regular",
+      "as_of": "2026-12-04T15:40+09:00",
+      "price_type": "last_trade",
+      "session": "after",
       "delay": {
-        "status": "delayed",
-        "minutes": 20
+        "status": "unknown",
+        "minutes": null
       }
     },
     "267260.KS": {
-      "price": 592000,
-      "date": "2026-12-03",
+      "price": 532000,
+      "date": "2026-12-04",
       "currency": "KRW",
       "source": {
-        "name": "KRX KIND",
-        "url": "https://kind.krx.co.kr/common/stockprices.do?isurCd=26726&method=searchStockPricesMain"
+        "name": "네이버페이 증권 (넥스트레이드)",
+        "url": "https://m.stock.naver.com/domestic/stock/267260/price"
       },
-      "as_of": "2026-12-03T15:30:30+09:00",
-      "price_type": "previous_close",
-      "session": "regular",
+      "as_of": "2026-12-04T15:40+09:00",
+      "price_type": "last_trade",
+      "session": "after",
       "delay": {
-        "status": "delayed",
-        "minutes": 20
+        "status": "unknown",
+        "minutes": null
       }
     },
     "011200.KS": {
-      "price": 23150,
-      "date": "2026-12-03",
+      "price": 23300,
+      "date": "2026-12-04",
       "currency": "KRW",
       "source": {
-        "name": "KRX KIND",
-        "url": "https://kind.krx.co.kr/common/stockprices.do?isurCd=01120&method=searchStockPricesMain"
+        "name": "네이버페이 증권 (넥스트레이드)",
+        "url": "https://m.stock.naver.com/domestic/stock/011200/total"
       },
-      "as_of": "2026-12-03T15:30:20+09:00",
-      "price_type": "previous_close",
-      "session": "regular",
+      "as_of": "2026-12-04T15:40+09:00",
+      "price_type": "last_trade",
+      "session": "after",
       "delay": {
-        "status": "delayed",
-        "minutes": 20
+        "status": "unknown",
+        "minutes": null
       }
     },
     "KRW-BTC": {
