@@ -11591,6 +11591,177 @@
           "stale": true
         }
       }
+    },
+    {
+      "day": "2026-12-04",
+      "updatedAt": "2026-12-04T09:14:37+09:00",
+      "priceDates": {
+        "NVDA": "2026-12-03",
+        "TSLA": "2026-12-03",
+        "AMZN": "2026-12-03",
+        "GOOGL": "2026-12-03",
+        "KRW-BTC": "2026-12-04",
+        "034020.KS": "2026-12-03",
+        "267260.KS": "2026-12-03",
+        "011200.KS": "2026-12-03"
+      },
+      "returns": {
+        "geumseung": 15.461347,
+        "ojing": 4.642135,
+        "seongsu": -4.548315,
+        "bitna": -11.21831,
+        "eunji": -18.549172,
+        "dongmin": -18.549172,
+        "gwangil": -30.270907,
+        "jeonguk": -35.495283,
+        "yumin": -45.827096
+      },
+      "ranks": {
+        "geumseung": 1,
+        "ojing": 2,
+        "seongsu": 3,
+        "bitna": 4,
+        "eunji": 5,
+        "dongmin": 5,
+        "gwangil": 7,
+        "jeonguk": 8,
+        "yumin": 9
+      },
+      "losers": [
+        "gwangil",
+        "jeonguk",
+        "yumin"
+      ],
+      "final": false,
+      "manualInput": {
+        "path": "inputs/closing-prices.json",
+        "sha": "f2c1efc62f03ef59bff1f220b0017d71face05e8",
+        "verifiedAt": "2026-12-04T09:14:13.147000+09:00",
+        "schemaVersion": 2,
+        "commit": "16e49a4b6a201ceb2b48385a2d0688a642f4ee1f"
+      },
+      "quotes": {
+        "NVDA": {
+          "price": 150.57,
+          "date": "2026-12-03",
+          "currency": "USD",
+          "source": "Stock Analysis",
+          "sourceUrl": "https://stockanalysis.com/stocks/nvda/history/",
+          "asOf": "2026-12-04T06:00:00+09:00",
+          "priceType": "previous_close",
+          "session": "regular",
+          "delay": {
+            "status": "unknown",
+            "minutes": null
+          },
+          "stale": true
+        },
+        "TSLA": {
+          "price": 424.76,
+          "date": "2026-12-03",
+          "currency": "USD",
+          "source": "Stock Analysis",
+          "sourceUrl": "https://stockanalysis.com/stocks/tsla/history/",
+          "asOf": "2026-12-04T06:00:00+09:00",
+          "priceType": "previous_close",
+          "session": "regular",
+          "delay": {
+            "status": "unknown",
+            "minutes": null
+          },
+          "stale": true
+        },
+        "AMZN": {
+          "price": 258.78,
+          "date": "2026-12-03",
+          "currency": "USD",
+          "source": "Stock Analysis",
+          "sourceUrl": "https://stockanalysis.com/stocks/amzn/history/",
+          "asOf": "2026-12-04T06:00:00+09:00",
+          "priceType": "previous_close",
+          "session": "regular",
+          "delay": {
+            "status": "unknown",
+            "minutes": null
+          },
+          "stale": true
+        },
+        "GOOGL": {
+          "price": 291.71,
+          "date": "2026-12-03",
+          "currency": "USD",
+          "source": "Stock Analysis",
+          "sourceUrl": "https://stockanalysis.com/stocks/googl/history/",
+          "asOf": "2026-12-04T06:00:00+09:00",
+          "priceType": "previous_close",
+          "session": "regular",
+          "delay": {
+            "status": "unknown",
+            "minutes": null
+          },
+          "stale": true
+        },
+        "KRW-BTC": {
+          "price": 72375000,
+          "date": "2026-12-04",
+          "currency": "KRW",
+          "source": "Upbit",
+          "sourceUrl": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
+          "asOf": "2026-12-04T08:53:53.460000+09:00",
+          "priceType": "spot",
+          "session": "continuous",
+          "delay": {
+            "status": "unknown",
+            "minutes": null
+          },
+          "stale": true
+        },
+        "034020.KS": {
+          "price": 54700,
+          "date": "2026-12-03",
+          "currency": "KRW",
+          "source": "KRX KIND",
+          "sourceUrl": "https://kind.krx.co.kr/common/stockprices.do?isurCd=03402&method=searchStockPricesMain",
+          "asOf": "2026-12-03T15:30:10+09:00",
+          "priceType": "previous_close",
+          "session": "regular",
+          "delay": {
+            "status": "delayed",
+            "minutes": 20
+          },
+          "stale": true
+        },
+        "267260.KS": {
+          "price": 592000,
+          "date": "2026-12-03",
+          "currency": "KRW",
+          "source": "KRX KIND",
+          "sourceUrl": "https://kind.krx.co.kr/common/stockprices.do?isurCd=26726&method=searchStockPricesMain",
+          "asOf": "2026-12-03T15:30:30+09:00",
+          "priceType": "previous_close",
+          "session": "regular",
+          "delay": {
+            "status": "delayed",
+            "minutes": 20
+          },
+          "stale": true
+        },
+        "011200.KS": {
+          "price": 23150,
+          "date": "2026-12-03",
+          "currency": "KRW",
+          "source": "KRX KIND",
+          "sourceUrl": "https://kind.krx.co.kr/common/stockprices.do?isurCd=01120&method=searchStockPricesMain",
+          "asOf": "2026-12-03T15:30:20+09:00",
+          "priceType": "previous_close",
+          "session": "regular",
+          "delay": {
+            "status": "delayed",
+            "minutes": 20
+          },
+          "stale": true
+        }
+      }
     }
   ]
 }

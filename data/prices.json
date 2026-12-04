@@ -1,16 +1,16 @@
 {
   "mode": "manual",
-  "updatedAt": "2026-12-03T17:35:17+09:00",
+  "updatedAt": "2026-12-04T09:14:37+09:00",
   "locked": false,
   "markets": {
     "NVDA": {
-      "price": 151.72,
-      "date": "2026-12-02",
+      "price": 150.57,
+      "date": "2026-12-03",
       "currency": "USD",
       "source": "Stock Analysis",
       "sourceUrl": "https://stockanalysis.com/stocks/nvda/history/",
       "stale": true,
-      "asOf": "2026-12-03T06:00:00+09:00",
+      "asOf": "2026-12-04T06:00:00+09:00",
       "priceType": "previous_close",
       "session": "regular",
       "delay": {
@@ -19,13 +19,13 @@
       }
     },
     "TSLA": {
-      "price": 424.59,
-      "date": "2026-12-02",
+      "price": 424.76,
+      "date": "2026-12-03",
       "currency": "USD",
       "source": "Stock Analysis",
       "sourceUrl": "https://stockanalysis.com/stocks/tsla/history/",
       "stale": true,
-      "asOf": "2026-12-03T06:00:00+09:00",
+      "asOf": "2026-12-04T06:00:00+09:00",
       "priceType": "previous_close",
       "session": "regular",
       "delay": {
@@ -34,13 +34,13 @@
       }
     },
     "AMZN": {
-      "price": 262.47,
-      "date": "2026-12-02",
+      "price": 258.78,
+      "date": "2026-12-03",
       "currency": "USD",
       "source": "Stock Analysis",
       "sourceUrl": "https://stockanalysis.com/stocks/amzn/history/",
       "stale": true,
-      "asOf": "2026-12-03T06:00:00+09:00",
+      "asOf": "2026-12-04T06:00:00+09:00",
       "priceType": "previous_close",
       "session": "regular",
       "delay": {
@@ -49,13 +49,13 @@
       }
     },
     "GOOGL": {
-      "price": 291.63,
-      "date": "2026-12-02",
+      "price": 291.71,
+      "date": "2026-12-03",
       "currency": "USD",
       "source": "Stock Analysis",
       "sourceUrl": "https://stockanalysis.com/stocks/googl/history/",
       "stale": true,
-      "asOf": "2026-12-03T06:00:00+09:00",
+      "asOf": "2026-12-04T06:00:00+09:00",
       "priceType": "previous_close",
       "session": "regular",
       "delay": {
@@ -64,13 +64,13 @@
       }
     },
     "KRW-BTC": {
-      "price": 76201000,
-      "date": "2026-12-03",
+      "price": 72375000,
+      "date": "2026-12-04",
       "currency": "KRW",
       "source": "Upbit",
       "sourceUrl": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
       "stale": true,
-      "asOf": "2026-12-03T17:34:33.280000+09:00",
+      "asOf": "2026-12-04T08:53:53.460000+09:00",
       "priceType": "spot",
       "session": "continuous",
       "delay": {
@@ -125,12 +125,12 @@
     }
   },
   "errors": [],
-  "notes": "2026-12-03 한국시간 스냅샷입니다. 가격 기준일은 markets.date, v2 실제 시세 시각은 markets.asOf, 확인 시각은 manualInput.verifiedAt, 저장 시각은 updatedAt입니다. 시세 API를 호출하지 않았습니다.",
+  "notes": "2026-12-04 한국시간 스냅샷입니다. 가격 기준일은 markets.date, v2 실제 시세 시각은 markets.asOf, 확인 시각은 manualInput.verifiedAt, 저장 시각은 updatedAt입니다. 시세 API를 호출하지 않았습니다.",
   "manualInput": {
     "path": "inputs/closing-prices.json",
-    "sha": "dacf36ae0daadae0cc78292f8905ecbec547e18a",
-    "verifiedAt": "2026-12-03T17:34:50.363000+09:00",
+    "sha": "f2c1efc62f03ef59bff1f220b0017d71face05e8",
+    "verifiedAt": "2026-12-04T09:14:13.147000+09:00",
     "schemaVersion": 2,
-    "commit": "262d78edbb419ebd631ceae341ab850460500070"
+    "commit": "16e49a4b6a201ceb2b48385a2d0688a642f4ee1f"
   }
 }
