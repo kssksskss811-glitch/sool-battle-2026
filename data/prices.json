@@ -1,76 +1,76 @@
 {
   "mode": "manual",
-  "updatedAt": "2026-12-04T09:14:37+09:00",
+  "updatedAt": "2026-12-04T15:43:33+09:00",
   "locked": false,
   "markets": {
     "NVDA": {
-      "price": 150.57,
-      "date": "2026-12-03",
+      "price": 144.12,
+      "date": "2026-12-04",
       "currency": "USD",
-      "source": "Stock Analysis",
-      "sourceUrl": "https://stockanalysis.com/stocks/nvda/history/",
-      "stale": true,
-      "asOf": "2026-12-04T06:00:00+09:00",
-      "priceType": "previous_close",
-      "session": "regular",
+      "source": "Yahoo Finance (Blue Ocean ATS)",
+      "sourceUrl": "https://finance.yahoo.com/quote/NVDA/?guccounter=1",
+      "stale": false,
+      "asOf": "2026-12-04T15:39:32+09:00",
+      "priceType": "last_trade",
+      "session": "day",
       "delay": {
-        "status": "unknown",
-        "minutes": null
+        "status": "realtime",
+        "minutes": 0
       }
     },
     "TSLA": {
-      "price": 424.76,
-      "date": "2026-12-03",
+      "price": 414.13,
+      "date": "2026-12-04",
       "currency": "USD",
-      "source": "Stock Analysis",
-      "sourceUrl": "https://stockanalysis.com/stocks/tsla/history/",
-      "stale": true,
-      "asOf": "2026-12-04T06:00:00+09:00",
-      "priceType": "previous_close",
-      "session": "regular",
+      "source": "Yahoo Finance (Blue Ocean ATS)",
+      "sourceUrl": "https://finance.yahoo.com/quote/TSLA/",
+      "stale": false,
+      "asOf": "2026-12-04T15:39:45+09:00",
+      "priceType": "last_trade",
+      "session": "day",
       "delay": {
-        "status": "unknown",
-        "minutes": null
+        "status": "realtime",
+        "minutes": 0
       }
     },
     "AMZN": {
-      "price": 258.78,
-      "date": "2026-12-03",
+      "price": 254.19,
+      "date": "2026-12-04",
       "currency": "USD",
-      "source": "Stock Analysis",
-      "sourceUrl": "https://stockanalysis.com/stocks/amzn/history/",
-      "stale": true,
-      "asOf": "2026-12-04T06:00:00+09:00",
-      "priceType": "previous_close",
-      "session": "regular",
+      "source": "Yahoo Finance (Blue Ocean ATS)",
+      "sourceUrl": "https://finance.yahoo.com/quote/AMZN/",
+      "stale": false,
+      "asOf": "2026-12-04T15:39:31+09:00",
+      "priceType": "last_trade",
+      "session": "day",
       "delay": {
-        "status": "unknown",
-        "minutes": null
+        "status": "realtime",
+        "minutes": 0
       }
     },
     "GOOGL": {
-      "price": 291.71,
-      "date": "2026-12-03",
+      "price": 285.44,
+      "date": "2026-12-04",
       "currency": "USD",
-      "source": "Stock Analysis",
-      "sourceUrl": "https://stockanalysis.com/stocks/googl/history/",
-      "stale": true,
-      "asOf": "2026-12-04T06:00:00+09:00",
-      "priceType": "previous_close",
-      "session": "regular",
+      "source": "Yahoo Finance (Blue Ocean ATS)",
+      "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/",
+      "stale": false,
+      "asOf": "2026-12-04T15:39:37+09:00",
+      "priceType": "last_trade",
+      "session": "day",
       "delay": {
-        "status": "unknown",
-        "minutes": null
+        "status": "realtime",
+        "minutes": 0
       }
     },
     "KRW-BTC": {
-      "price": 72375000,
+      "price": 71483000,
       "date": "2026-12-04",
       "currency": "KRW",
       "source": "Upbit",
       "sourceUrl": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
       "stale": true,
-      "asOf": "2026-12-04T08:53:53.460000+09:00",
+      "asOf": "2026-12-04T15:41:01.336000+09:00",
       "priceType": "spot",
       "session": "continuous",
       "delay": {
@@ -128,9 +128,9 @@
   "notes": "2026-12-04 한국시간 스냅샷입니다. 가격 기준일은 markets.date, v2 실제 시세 시각은 markets.asOf, 확인 시각은 manualInput.verifiedAt, 저장 시각은 updatedAt입니다. 시세 API를 호출하지 않았습니다.",
   "manualInput": {
     "path": "inputs/closing-prices.json",
-    "sha": "f2c1efc62f03ef59bff1f220b0017d71face05e8",
-    "verifiedAt": "2026-12-04T09:14:13.147000+09:00",
+    "sha": "cdcaa26708ebfdf3a15e92bea48535fbbc90540a",
+    "verifiedAt": "2026-12-04T15:43:09.972000+09:00",
     "schemaVersion": 2,
-    "commit": "16e49a4b6a201ceb2b48385a2d0688a642f4ee1f"
+    "commit": "a3c5e36f313f12bf3809ec54a78070d629e6cde9"
   }
 }
