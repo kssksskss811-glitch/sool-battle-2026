@@ -1,70 +1,70 @@
 {
   "schema_version": 2,
   "trade_date": "2026-12-04",
-  "verified_at": "2026-12-04T00:14:13.147Z",
+  "verified_at": "2026-12-04T06:43:09.972Z",
   "markets": {
     "NVDA": {
-      "price": 150.57,
-      "date": "2026-12-03",
+      "price": 144.12,
+      "date": "2026-12-04",
       "currency": "USD",
       "source": {
-        "name": "Stock Analysis",
-        "url": "https://stockanalysis.com/stocks/nvda/history/"
+        "name": "Yahoo Finance (Blue Ocean ATS)",
+        "url": "https://finance.yahoo.com/quote/NVDA/?guccounter=1"
       },
-      "as_of": "2026-12-03T16:00:00-05:00",
-      "price_type": "previous_close",
-      "session": "regular",
+      "as_of": "2026-12-04T01:39:32-05:00",
+      "price_type": "last_trade",
+      "session": "day",
       "delay": {
-        "status": "unknown",
-        "minutes": null
+        "status": "realtime",
+        "minutes": 0
       }
     },
     "TSLA": {
-      "price": 424.76,
-      "date": "2026-12-03",
+      "price": 414.13,
+      "date": "2026-12-04",
       "currency": "USD",
       "source": {
-        "name": "Stock Analysis",
-        "url": "https://stockanalysis.com/stocks/tsla/history/"
+        "name": "Yahoo Finance (Blue Ocean ATS)",
+        "url": "https://finance.yahoo.com/quote/TSLA/"
       },
-      "as_of": "2026-12-03T16:00:00-05:00",
-      "price_type": "previous_close",
-      "session": "regular",
+      "as_of": "2026-12-04T01:39:45-05:00",
+      "price_type": "last_trade",
+      "session": "day",
       "delay": {
-        "status": "unknown",
-        "minutes": null
+        "status": "realtime",
+        "minutes": 0
       }
     },
     "AMZN": {
-      "price": 258.78,
-      "date": "2026-12-03",
+      "price": 254.19,
+      "date": "2026-12-04",
       "currency": "USD",
       "source": {
-        "name": "Stock Analysis",
-        "url": "https://stockanalysis.com/stocks/amzn/history/"
+        "name": "Yahoo Finance (Blue Ocean ATS)",
+        "url": "https://finance.yahoo.com/quote/AMZN/"
       },
-      "as_of": "2026-12-03T16:00:00-05:00",
-      "price_type": "previous_close",
-      "session": "regular",
+      "as_of": "2026-12-04T01:39:31-05:00",
+      "price_type": "last_trade",
+      "session": "day",
       "delay": {
-        "status": "unknown",
-        "minutes": null
+        "status": "realtime",
+        "minutes": 0
       }
     },
     "GOOGL": {
-      "price": 291.71,
-      "date": "2026-12-03",
+      "price": 285.44,
+      "date": "2026-12-04",
       "currency": "USD",
       "source": {
-        "name": "Stock Analysis",
-        "url": "https://stockanalysis.com/stocks/googl/history/"
+        "name": "Yahoo Finance (Blue Ocean ATS)",
+        "url": "https://finance.yahoo.com/quote/GOOGL/"
       },
-      "as_of": "2026-12-03T16:00:00-05:00",
-      "price_type": "previous_close",
-      "session": "regular",
+      "as_of": "2026-12-04T01:39:37-05:00",
+      "price_type": "last_trade",
+      "session": "day",
       "delay": {
-        "status": "unknown",
-        "minutes": null
+        "status": "realtime",
+        "minutes": 0
       }
     },
     "034020.KS": {
@@ -116,14 +116,14 @@
       }
     },
     "KRW-BTC": {
-      "price": 72375000,
+      "price": 71483000,
       "date": "2026-12-04",
       "currency": "KRW",
       "source": {
         "name": "Upbit",
         "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC"
       },
-      "as_of": "2026-12-03T23:53:53.460Z",
+      "as_of": "2026-12-04T06:41:01.336Z",
       "price_type": "spot",
       "session": "continuous",
       "delay": {
