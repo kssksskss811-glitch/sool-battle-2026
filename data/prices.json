@@ -1,66 +1,66 @@
 {
   "mode": "manual",
-  "updatedAt": "2026-12-05T09:10:53+09:00",
+  "updatedAt": "2026-12-05T09:12:45+09:00",
   "locked": false,
   "markets": {
     "NVDA": {
-      "price": 144.12,
+      "price": 134.15,
       "date": "2026-12-04",
       "currency": "USD",
-      "source": "Yahoo Finance (Blue Ocean ATS)",
-      "sourceUrl": "https://finance.yahoo.com/quote/NVDA/?guccounter=1",
-      "stale": false,
-      "asOf": "2026-12-04T15:39:32+09:00",
+      "source": "Stock Analysis",
+      "sourceUrl": "https://stockanalysis.com/stocks/nvda/",
+      "stale": true,
+      "asOf": "2026-12-05T08:49+09:00",
       "priceType": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
-        "status": "realtime",
-        "minutes": 0
+        "status": "unknown",
+        "minutes": null
       }
     },
     "TSLA": {
-      "price": 414.13,
+      "price": 406.3,
       "date": "2026-12-04",
       "currency": "USD",
-      "source": "Yahoo Finance (Blue Ocean ATS)",
-      "sourceUrl": "https://finance.yahoo.com/quote/TSLA/",
-      "stale": false,
-      "asOf": "2026-12-04T15:39:45+09:00",
+      "source": "Stock Analysis",
+      "sourceUrl": "https://stockanalysis.com/stocks/tsla/",
+      "stale": true,
+      "asOf": "2026-12-05T09:00+09:00",
       "priceType": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
-        "status": "realtime",
-        "minutes": 0
+        "status": "unknown",
+        "minutes": null
       }
     },
     "AMZN": {
-      "price": 254.19,
+      "price": 252.54,
       "date": "2026-12-04",
       "currency": "USD",
-      "source": "Yahoo Finance (Blue Ocean ATS)",
-      "sourceUrl": "https://finance.yahoo.com/quote/AMZN/",
-      "stale": false,
-      "asOf": "2026-12-04T15:39:31+09:00",
+      "source": "Stock Analysis",
+      "sourceUrl": "https://stockanalysis.com/stocks/amzn/",
+      "stale": true,
+      "asOf": "2026-12-05T08:54+09:00",
       "priceType": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
-        "status": "realtime",
-        "minutes": 0
+        "status": "unknown",
+        "minutes": null
       }
     },
     "GOOGL": {
-      "price": 285.44,
+      "price": 283.28,
       "date": "2026-12-04",
       "currency": "USD",
-      "source": "Yahoo Finance (Blue Ocean ATS)",
-      "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/",
-      "stale": false,
-      "asOf": "2026-12-04T15:39:37+09:00",
+      "source": "Stock Analysis",
+      "sourceUrl": "https://stockanalysis.com/stocks/googl/",
+      "stale": true,
+      "asOf": "2026-12-05T08:40+09:00",
       "priceType": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
-        "status": "realtime",
-        "minutes": 0
+        "status": "unknown",
+        "minutes": null
       }
     },
     "KRW-BTC": {
@@ -128,9 +128,9 @@
   "notes": "2026-12-05 한국시간 스냅샷입니다. 가격 기준일은 markets.date, v2 실제 시세 시각은 markets.asOf, 확인 시각은 manualInput.verifiedAt, 저장 시각은 updatedAt입니다. 시세 API를 호출하지 않았습니다.",
   "manualInput": {
     "path": "inputs/closing-prices.json",
-    "sha": "8bef4d35fff03d027d5e5bec29e07b22ea7da359",
-    "verifiedAt": "2026-12-05T09:10:34.488000+09:00",
+    "sha": "60451cd51b2a747698a40961108d1e081cc8b030",
+    "verifiedAt": "2026-12-05T09:12:28.827000+09:00",
     "schemaVersion": 2,
-    "commit": "58b89041e37df6a53d825837f802a1e3cfd7cc08"
+    "commit": "851fc038a97350f94378eece90c40870a247f4da"
   }
 }

@@ -11765,7 +11765,7 @@
     },
     {
       "day": "2026-12-05",
-      "updatedAt": "2026-12-05T09:10:53+09:00",
+      "updatedAt": "2026-12-05T09:12:45+09:00",
       "priceDates": {
         "NVDA": "2026-12-04",
         "TSLA": "2026-12-04",
@@ -11778,11 +11778,11 @@
       },
       "returns": {
         "geumseung": 16.209476,
-        "ojing": 2.78609,
-        "seongsu": -6.937079,
-        "bitna": -13.126579,
-        "eunji": -22.038299,
-        "dongmin": -22.038299,
+        "ojing": 2.118884,
+        "seongsu": -8.696629,
+        "bitna": -13.783973,
+        "eunji": -27.43157,
+        "dongmin": -27.43157,
         "gwangil": -37.338045,
         "jeonguk": -41.450472,
         "yumin": -53.193114
@@ -11806,71 +11806,71 @@
       "final": false,
       "manualInput": {
         "path": "inputs/closing-prices.json",
-        "sha": "8bef4d35fff03d027d5e5bec29e07b22ea7da359",
-        "verifiedAt": "2026-12-05T09:10:34.488000+09:00",
+        "sha": "60451cd51b2a747698a40961108d1e081cc8b030",
+        "verifiedAt": "2026-12-05T09:12:28.827000+09:00",
         "schemaVersion": 2,
-        "commit": "58b89041e37df6a53d825837f802a1e3cfd7cc08"
+        "commit": "851fc038a97350f94378eece90c40870a247f4da"
       },
       "quotes": {
         "NVDA": {
-          "price": 144.12,
+          "price": 134.15,
           "date": "2026-12-04",
           "currency": "USD",
-          "source": "Yahoo Finance (Blue Ocean ATS)",
-          "sourceUrl": "https://finance.yahoo.com/quote/NVDA/?guccounter=1",
-          "asOf": "2026-12-04T15:39:32+09:00",
+          "source": "Stock Analysis",
+          "sourceUrl": "https://stockanalysis.com/stocks/nvda/",
+          "asOf": "2026-12-05T08:49+09:00",
           "priceType": "last_trade",
-          "session": "day",
+          "session": "after",
           "delay": {
-            "status": "realtime",
-            "minutes": 0
+            "status": "unknown",
+            "minutes": null
           },
-          "stale": false
+          "stale": true
         },
         "TSLA": {
-          "price": 414.13,
+          "price": 406.3,
           "date": "2026-12-04",
           "currency": "USD",
-          "source": "Yahoo Finance (Blue Ocean ATS)",
-          "sourceUrl": "https://finance.yahoo.com/quote/TSLA/",
-          "asOf": "2026-12-04T15:39:45+09:00",
+          "source": "Stock Analysis",
+          "sourceUrl": "https://stockanalysis.com/stocks/tsla/",
+          "asOf": "2026-12-05T09:00+09:00",
           "priceType": "last_trade",
-          "session": "day",
+          "session": "after",
           "delay": {
-            "status": "realtime",
-            "minutes": 0
+            "status": "unknown",
+            "minutes": null
           },
-          "stale": false
+          "stale": true
         },
         "AMZN": {
-          "price": 254.19,
+          "price": 252.54,
           "date": "2026-12-04",
           "currency": "USD",
-          "source": "Yahoo Finance (Blue Ocean ATS)",
-          "sourceUrl": "https://finance.yahoo.com/quote/AMZN/",
-          "asOf": "2026-12-04T15:39:31+09:00",
+          "source": "Stock Analysis",
+          "sourceUrl": "https://stockanalysis.com/stocks/amzn/",
+          "asOf": "2026-12-05T08:54+09:00",
           "priceType": "last_trade",
-          "session": "day",
+          "session": "after",
           "delay": {
-            "status": "realtime",
-            "minutes": 0
+            "status": "unknown",
+            "minutes": null
           },
-          "stale": false
+          "stale": true
         },
         "GOOGL": {
-          "price": 285.44,
+          "price": 283.28,
           "date": "2026-12-04",
           "currency": "USD",
-          "source": "Yahoo Finance (Blue Ocean ATS)",
-          "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/",
-          "asOf": "2026-12-04T15:39:37+09:00",
+          "source": "Stock Analysis",
+          "sourceUrl": "https://stockanalysis.com/stocks/googl/",
+          "asOf": "2026-12-05T08:40+09:00",
           "priceType": "last_trade",
-          "session": "day",
+          "session": "after",
           "delay": {
-            "status": "realtime",
-            "minutes": 0
+            "status": "unknown",
+            "minutes": null
           },
-          "stale": false
+          "stale": true
         },
         "KRW-BTC": {
           "price": 62534000,
