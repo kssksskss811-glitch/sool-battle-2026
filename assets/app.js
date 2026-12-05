@@ -67,14 +67,6 @@ function bitcoinCloseLabel(day){
   parsed.setUTCDate(parsed.getUTCDate()+1);
   return parsed.toISOString().slice(0,10).replaceAll("-",".")+" 09:00 KST";
 }
-function dataUpdateLabel(iso){
-  if(typeof iso!=="string"||!/^\d{4}-\d{2}-\d{2}T/.test(iso))return "갱신 시각 미확인";
-  const date=new Date(iso);
-  if(Number.isNaN(+date))return "갱신 시각 미확인";
-  const parts={};
-  for(const part of new Intl.DateTimeFormat("en-US",{timeZone:"Asia/Seoul",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(date))parts[part.type]=part.value;
-  return `데이터 갱신 ${parts.year}.${parts.month}.${parts.day} ${parts.hour}:${parts.minute} KST`;
-}
 function quoteTimeLabel(iso){
   if(typeof iso!=="string"||!/^\d{4}-\d{2}-\d{2}T.*(?:Z|[+-]\d{2}:\d{2})$/.test(iso)||Number.isNaN(+new Date(iso)))return "실제 시각 미확인";
   const parts={};
@@ -96,10 +88,6 @@ function quoteBasisLabel(quote,symbol){
   const sessions={day:"데이장",pre:"프리장",regular:"정규장",after:"시간외",continuous:"연속거래",daily:"일봉"};
   const types={last_trade:(sessions[quote.session]||"세션 미확인")+" 거래가격",previous_close:"직전 정규장 종가",spot:"BTC 현물",daily_close:"완료 일봉"};
   return (types[quote.priceType]||"가격 유형 미확인")+" · "+quoteTimeLabel(quote.asOf)+source;
-}
-function marketQuoteLabel(markets,symbols){
-  const labels=symbols.map(symbol=>quoteBasisLabel(markets?.[symbol],symbol));
-  return labels.every(label=>label===labels[0])?labels[0]:symbols.map((symbol,i)=>symbol.replace(".KS","")+" "+labels[i]).join(" / ");
 }
 function quoteRowLabel(quote,symbol){
   if(quote?.priceType==="user_override")return "사용자 지정 가격";
@@ -154,12 +142,7 @@ function renderRisk() {
     </div>`).join("");
 }
 function renderHeader(){
-  $("asOf").textContent=dataUpdateLabel(priceData?.updatedAt);
   $("rankMarketDates").textContent=rankMarketDateText(priceData?.markets);
-  $("krCloseDay").textContent=marketQuoteLabel(priceData?.markets,["034020.KS","267260.KS","011200.KS"]);
-  $("usCloseDay").textContent=marketQuoteLabel(priceData?.markets,["NVDA","TSLA","AMZN","GOOGL"]);
-  $("btcCandleClose").textContent=quoteBasisLabel(priceData?.markets?.["KRW-BTC"],"KRW-BTC");
-  $("verifiedAt").textContent=priceData?.manualInput?.verifiedAt?"입력 확인 "+quoteTimeLabel(priceData.manualInput.verifiedAt):"입력 확인 시각 미기록";
   const label=$("dataStatus");
   const custom=Object.values(priceData?.markets||{}).some(q=>q.priceType==="user_override");
   const stale=ranked.some(p=>p.stale||p.price===null||!sourceDayDate(p.sourceDay)) || Object.values(priceData?.markets||{}).some(q=>q.asOf&&(!["realtime"].includes(q.delay?.status)||quoteTimeLabel(q.asOf)==="실제 시각 미확인")) || !["live","manual"].includes(priceData?.mode);

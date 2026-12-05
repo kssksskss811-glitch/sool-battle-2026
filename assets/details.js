@@ -87,7 +87,7 @@
       Object.assign(document.body.style,{position:"fixed",top:-scrollState.y+"px",left:"0",right:"0",width:"100%"});
       dialog.showModal();
     }
-    selected=id;$("detailPerson").value=id;$("detailPeriod").value="30";$("detailMetric").value="return";
+    selected=id;$("detailPerson").value=id;$("detailPeriod").value="all";$("detailMetric").value="return";
     refresh();dialog.scrollTop=0;$("detailClose").focus({preventScroll:true});
   }
   function quoteDate(p){
