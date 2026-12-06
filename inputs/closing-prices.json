@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "trade_date": "2026-12-05",
-  "verified_at": "2026-12-05T06:46:11.356Z",
+  "trade_date": "2026-12-06",
+  "verified_at": "2026-12-06T00:10:00.096Z",
   "markets": {
     "NVDA": {
       "price": 134.15,
@@ -116,14 +116,14 @@
       }
     },
     "KRW-BTC": {
-      "price": 61560000,
-      "date": "2026-12-05",
+      "price": 59700000,
+      "date": "2026-12-06",
       "currency": "KRW",
       "source": {
         "name": "Upbit",
         "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC"
       },
-      "as_of": "2026-12-05T06:45:53.532Z",
+      "as_of": "2026-12-06T00:09:16.297Z",
       "price_type": "spot",
       "session": "continuous",
       "delay": {
