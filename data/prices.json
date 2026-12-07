@@ -1,6 +1,6 @@
 {
   "mode": "manual",
-  "updatedAt": "2026-12-06T15:44:51+09:00",
+  "updatedAt": "2026-12-07T09:15:33+09:00",
   "locked": false,
   "markets": {
     "NVDA": {
@@ -64,13 +64,13 @@
       }
     },
     "KRW-BTC": {
-      "price": 60417000,
-      "date": "2026-12-06",
+      "price": 63454000,
+      "date": "2026-12-07",
       "currency": "KRW",
       "source": "Upbit",
       "sourceUrl": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
       "stale": true,
-      "asOf": "2026-12-06T15:44:23.214000+09:00",
+      "asOf": "2026-12-07T09:02:39.169000+09:00",
       "priceType": "spot",
       "session": "continuous",
       "delay": {
@@ -79,15 +79,15 @@
       }
     },
     "034020.KS": {
-      "price": 49650,
-      "date": "2026-12-04",
+      "price": 50200,
+      "date": "2026-12-07",
       "currency": "KRW",
-      "source": "네이버페이 증권 (넥스트레이드)",
+      "source": "네이버페이 증권",
       "sourceUrl": "https://m.stock.naver.com/domestic/stock/034020/total",
       "stale": true,
-      "asOf": "2026-12-04T15:40+09:00",
+      "asOf": "2026-12-07T09:03+09:00",
       "priceType": "last_trade",
-      "session": "after",
+      "session": "regular",
       "delay": {
         "status": "unknown",
         "minutes": null
@@ -109,15 +109,15 @@
       }
     },
     "011200.KS": {
-      "price": 23300,
-      "date": "2026-12-04",
+      "price": 23500,
+      "date": "2026-12-07",
       "currency": "KRW",
-      "source": "네이버페이 증권 (넥스트레이드)",
+      "source": "네이버페이 증권",
       "sourceUrl": "https://m.stock.naver.com/domestic/stock/011200/total",
       "stale": true,
-      "asOf": "2026-12-04T15:40+09:00",
+      "asOf": "2026-12-07T08:49+09:00",
       "priceType": "last_trade",
-      "session": "after",
+      "session": "pre",
       "delay": {
         "status": "unknown",
         "minutes": null
@@ -125,12 +125,12 @@
     }
   },
   "errors": [],
-  "notes": "2026-12-06 한국시간 스냅샷입니다. 가격 기준일은 markets.date, v2 실제 시세 시각은 markets.asOf, 확인 시각은 manualInput.verifiedAt, 저장 시각은 updatedAt입니다. 시세 API를 호출하지 않았습니다.",
+  "notes": "2026-12-07 한국시간 스냅샷입니다. 가격 기준일은 markets.date, v2 실제 시세 시각은 markets.asOf, 확인 시각은 manualInput.verifiedAt, 저장 시각은 updatedAt입니다. 시세 API를 호출하지 않았습니다.",
   "manualInput": {
     "path": "inputs/closing-prices.json",
-    "sha": "01c1dc2d781c8ee0f5bf3699ebb33cf9616e41b8",
-    "verifiedAt": "2026-12-06T15:44:33.718000+09:00",
+    "sha": "33dc26ecf5e2dd8b641cf052f89f9990d63b6c9f",
+    "verifiedAt": "2026-12-07T09:15:09+09:00",
     "schemaVersion": 2,
-    "commit": "3be5c83d55b05c6baf225b8586d974dbceb86e2b"
+    "commit": "2ab500f45e7416ac510421a3b1bb3efdabc4a82e"
   }
 }
