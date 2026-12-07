@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "trade_date": "2026-12-06",
-  "verified_at": "2026-12-06T06:44:33.718Z",
+  "trade_date": "2026-12-07",
+  "verified_at": "2026-12-07T00:15:09Z",
   "markets": {
     "NVDA": {
       "price": 134.15,
@@ -68,16 +68,16 @@
       }
     },
     "034020.KS": {
-      "price": 49650,
-      "date": "2026-12-04",
+      "price": 50200,
+      "date": "2026-12-07",
       "currency": "KRW",
       "source": {
-        "name": "네이버페이 증권 (넥스트레이드)",
+        "name": "네이버페이 증권",
         "url": "https://m.stock.naver.com/domestic/stock/034020/total"
       },
-      "as_of": "2026-12-04T15:40+09:00",
+      "as_of": "2026-12-07T09:03+09:00",
       "price_type": "last_trade",
-      "session": "after",
+      "session": "regular",
       "delay": {
         "status": "unknown",
         "minutes": null
@@ -100,30 +100,30 @@
       }
     },
     "011200.KS": {
-      "price": 23300,
-      "date": "2026-12-04",
+      "price": 23500,
+      "date": "2026-12-07",
       "currency": "KRW",
       "source": {
-        "name": "네이버페이 증권 (넥스트레이드)",
+        "name": "네이버페이 증권",
         "url": "https://m.stock.naver.com/domestic/stock/011200/total"
       },
-      "as_of": "2026-12-04T15:40+09:00",
+      "as_of": "2026-12-07T08:49+09:00",
       "price_type": "last_trade",
-      "session": "after",
+      "session": "pre",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "KRW-BTC": {
-      "price": 60417000,
-      "date": "2026-12-06",
+      "price": 63454000,
+      "date": "2026-12-07",
       "currency": "KRW",
       "source": {
         "name": "Upbit",
         "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC"
       },
-      "as_of": "2026-12-06T06:44:23.214Z",
+      "as_of": "2026-12-07T00:02:39.169Z",
       "price_type": "spot",
       "session": "continuous",
       "delay": {
