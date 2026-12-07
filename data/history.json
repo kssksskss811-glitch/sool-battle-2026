@@ -12107,12 +12107,12 @@
     },
     {
       "day": "2026-12-07",
-      "updatedAt": "2026-12-07T15:47:04+09:00",
+      "updatedAt": "2026-12-07T16:02:27+09:00",
       "priceDates": {
-        "NVDA": "2026-12-04",
-        "TSLA": "2026-12-04",
-        "AMZN": "2026-12-04",
-        "GOOGL": "2026-12-04",
+        "NVDA": "2026-12-07",
+        "TSLA": "2026-12-07",
+        "AMZN": "2026-12-07",
+        "GOOGL": "2026-12-07",
         "KRW-BTC": "2026-12-07",
         "034020.KS": "2026-12-07",
         "267260.KS": "2026-12-07",
@@ -12120,11 +12120,11 @@
       },
       "returns": {
         "geumseung": 22.194514,
-        "ojing": 2.118884,
-        "seongsu": -8.696629,
-        "bitna": -13.783973,
-        "eunji": -27.43157,
-        "dongmin": -27.43157,
+        "ojing": 2.604125,
+        "seongsu": -7.788764,
+        "bitna": -12.919621,
+        "eunji": -25.91691,
+        "dongmin": -25.91691,
         "gwangil": -35.453475,
         "jeonguk": -41.804245,
         "yumin": -51.068862
@@ -12148,71 +12148,71 @@
       "final": false,
       "manualInput": {
         "path": "inputs/closing-prices.json",
-        "sha": "3747bb7d7d535ca78aaed066c19c1ebd070221ad",
-        "verifiedAt": "2026-12-07T15:46:35+09:00",
+        "sha": "2b1ed99291ea579920c0c8a2f2f89bb61eb0605e",
+        "verifiedAt": "2026-12-07T16:02:15.824000+09:00",
         "schemaVersion": 2,
-        "commit": "8f3f14e605bd5d064130d54fc41458bb27912f5f"
+        "commit": "08061ba1fb4534bc31f75c9b012e6bd6d78d39c1"
       },
       "quotes": {
         "NVDA": {
-          "price": 134.15,
-          "date": "2026-12-04",
+          "price": 136.95,
+          "date": "2026-12-07",
           "currency": "USD",
-          "source": "Stock Analysis",
-          "sourceUrl": "https://stockanalysis.com/stocks/nvda/",
-          "asOf": "2026-12-05T08:49+09:00",
+          "source": "Yahoo Finance (Blue Ocean ATS)",
+          "sourceUrl": "https://finance.yahoo.com/quote/NVDA/",
+          "asOf": "2026-12-07T16:01:21+09:00",
           "priceType": "last_trade",
-          "session": "after",
+          "session": "day",
           "delay": {
-            "status": "unknown",
-            "minutes": null
+            "status": "realtime",
+            "minutes": 0
           },
-          "stale": true
+          "stale": false
         },
         "TSLA": {
-          "price": 406.3,
-          "date": "2026-12-04",
+          "price": 410.34,
+          "date": "2026-12-07",
           "currency": "USD",
-          "source": "Stock Analysis",
-          "sourceUrl": "https://stockanalysis.com/stocks/tsla/",
-          "asOf": "2026-12-05T09:00+09:00",
+          "source": "Yahoo Finance (Blue Ocean ATS)",
+          "sourceUrl": "https://finance.yahoo.com/quote/TSLA/",
+          "asOf": "2026-12-07T16:01:24+09:00",
           "priceType": "last_trade",
-          "session": "after",
+          "session": "day",
           "delay": {
-            "status": "unknown",
-            "minutes": null
+            "status": "realtime",
+            "minutes": 0
           },
-          "stale": true
+          "stale": false
         },
         "AMZN": {
-          "price": 252.54,
-          "date": "2026-12-04",
+          "price": 253.74,
+          "date": "2026-12-07",
           "currency": "USD",
-          "source": "Stock Analysis",
-          "sourceUrl": "https://stockanalysis.com/stocks/amzn/",
-          "asOf": "2026-12-05T08:54+09:00",
+          "source": "Yahoo Finance (Blue Ocean ATS)",
+          "sourceUrl": "https://finance.yahoo.com/quote/AMZN/",
+          "asOf": "2026-12-07T16:01:10+09:00",
           "priceType": "last_trade",
-          "session": "after",
+          "session": "day",
           "delay": {
-            "status": "unknown",
-            "minutes": null
+            "status": "realtime",
+            "minutes": 0
           },
-          "stale": true
+          "stale": false
         },
         "GOOGL": {
-          "price": 283.28,
-          "date": "2026-12-04",
+          "price": 286.12,
+          "date": "2026-12-07",
           "currency": "USD",
-          "source": "Stock Analysis",
-          "sourceUrl": "https://stockanalysis.com/stocks/googl/",
-          "asOf": "2026-12-05T08:40+09:00",
+          "source": "Yahoo Finance (Blue Ocean ATS)",
+          "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/",
+          "asOf": "2026-12-07T16:01:10+09:00",
           "priceType": "last_trade",
-          "session": "after",
+          "session": "day",
           "delay": {
-            "status": "unknown",
-            "minutes": null
+            "status": "realtime",
+            "minutes": 0
           },
-          "stale": true
+          "stale": false
         },
         "KRW-BTC": {
           "price": 65372000,
