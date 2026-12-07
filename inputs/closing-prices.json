@@ -1,70 +1,70 @@
 {
   "schema_version": 2,
   "trade_date": "2026-12-07",
-  "verified_at": "2026-12-07T06:46:35Z",
+  "verified_at": "2026-12-07T07:02:15.824Z",
   "markets": {
     "NVDA": {
-      "price": 134.15,
-      "date": "2026-12-04",
+      "price": 136.95,
+      "date": "2026-12-07",
       "currency": "USD",
       "source": {
-        "name": "Stock Analysis",
-        "url": "https://stockanalysis.com/stocks/nvda/"
+        "name": "Yahoo Finance (Blue Ocean ATS)",
+        "url": "https://finance.yahoo.com/quote/NVDA/"
       },
-      "as_of": "2026-12-04T18:49-05:00",
+      "as_of": "2026-12-07T02:01:21-05:00",
       "price_type": "last_trade",
-      "session": "after",
+      "session": "day",
       "delay": {
-        "status": "unknown",
-        "minutes": null
+        "status": "realtime",
+        "minutes": 0
       }
     },
     "TSLA": {
-      "price": 406.3,
-      "date": "2026-12-04",
+      "price": 410.34,
+      "date": "2026-12-07",
       "currency": "USD",
       "source": {
-        "name": "Stock Analysis",
-        "url": "https://stockanalysis.com/stocks/tsla/"
+        "name": "Yahoo Finance (Blue Ocean ATS)",
+        "url": "https://finance.yahoo.com/quote/TSLA/"
       },
-      "as_of": "2026-12-04T19:00-05:00",
+      "as_of": "2026-12-07T02:01:24-05:00",
       "price_type": "last_trade",
-      "session": "after",
+      "session": "day",
       "delay": {
-        "status": "unknown",
-        "minutes": null
+        "status": "realtime",
+        "minutes": 0
       }
     },
     "AMZN": {
-      "price": 252.54,
-      "date": "2026-12-04",
+      "price": 253.74,
+      "date": "2026-12-07",
       "currency": "USD",
       "source": {
-        "name": "Stock Analysis",
-        "url": "https://stockanalysis.com/stocks/amzn/"
+        "name": "Yahoo Finance (Blue Ocean ATS)",
+        "url": "https://finance.yahoo.com/quote/AMZN/"
       },
-      "as_of": "2026-12-04T18:54-05:00",
+      "as_of": "2026-12-07T02:01:10-05:00",
       "price_type": "last_trade",
-      "session": "after",
+      "session": "day",
       "delay": {
-        "status": "unknown",
-        "minutes": null
+        "status": "realtime",
+        "minutes": 0
       }
     },
     "GOOGL": {
-      "price": 283.28,
-      "date": "2026-12-04",
+      "price": 286.12,
+      "date": "2026-12-07",
       "currency": "USD",
       "source": {
-        "name": "Stock Analysis",
-        "url": "https://stockanalysis.com/stocks/googl/"
+        "name": "Yahoo Finance (Blue Ocean ATS)",
+        "url": "https://finance.yahoo.com/quote/GOOGL/"
       },
-      "as_of": "2026-12-04T18:40-05:00",
+      "as_of": "2026-12-07T02:01:10-05:00",
       "price_type": "last_trade",
-      "session": "after",
+      "session": "day",
       "delay": {
-        "status": "unknown",
-        "minutes": null
+        "status": "realtime",
+        "minutes": 0
       }
     },
     "034020.KS": {
