@@ -1,6 +1,6 @@
 {
   "mode": "manual",
-  "updatedAt": "2026-12-07T09:15:33+09:00",
+  "updatedAt": "2026-12-07T15:47:04+09:00",
   "locked": false,
   "markets": {
     "NVDA": {
@@ -64,13 +64,13 @@
       }
     },
     "KRW-BTC": {
-      "price": 63454000,
+      "price": 65372000,
       "date": "2026-12-07",
       "currency": "KRW",
       "source": "Upbit",
       "sourceUrl": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
       "stale": true,
-      "asOf": "2026-12-07T09:02:39.169000+09:00",
+      "asOf": "2026-12-07T15:34:18.052000+09:00",
       "priceType": "spot",
       "session": "continuous",
       "delay": {
@@ -79,13 +79,28 @@
       }
     },
     "034020.KS": {
-      "price": 50200,
+      "price": 49350,
+      "date": "2026-12-07",
+      "currency": "KRW",
+      "source": "한국거래소 KIND",
+      "sourceUrl": "https://kind.krx.co.kr/common/stockprices.do?isurCd=03402&method=searchStockPricesMain",
+      "stale": true,
+      "asOf": "2026-12-07T15:10:00+09:00",
+      "priceType": "last_trade",
+      "session": "regular",
+      "delay": {
+        "status": "delayed",
+        "minutes": 20
+      }
+    },
+    "267260.KS": {
+      "price": 548000,
       "date": "2026-12-07",
       "currency": "KRW",
       "source": "네이버페이 증권",
-      "sourceUrl": "https://m.stock.naver.com/domestic/stock/034020/total",
+      "sourceUrl": "https://m.stock.naver.com/domestic/stock/267260/total",
       "stale": true,
-      "asOf": "2026-12-07T09:03+09:00",
+      "asOf": "2026-12-07T15:11+09:00",
       "priceType": "last_trade",
       "session": "regular",
       "delay": {
@@ -93,34 +108,19 @@
         "minutes": null
       }
     },
-    "267260.KS": {
-      "price": 532000,
-      "date": "2026-12-04",
-      "currency": "KRW",
-      "source": "네이버페이 증권 (넥스트레이드)",
-      "sourceUrl": "https://m.stock.naver.com/domestic/stock/267260/price",
-      "stale": true,
-      "asOf": "2026-12-04T15:40+09:00",
-      "priceType": "last_trade",
-      "session": "after",
-      "delay": {
-        "status": "unknown",
-        "minutes": null
-      }
-    },
     "011200.KS": {
-      "price": 23500,
+      "price": 24500,
       "date": "2026-12-07",
       "currency": "KRW",
-      "source": "네이버페이 증권",
-      "sourceUrl": "https://m.stock.naver.com/domestic/stock/011200/total",
+      "source": "한국거래소 KIND",
+      "sourceUrl": "https://kind.krx.co.kr/common/stockprices.do?isurCd=01120&method=searchStockPricesMain",
       "stale": true,
-      "asOf": "2026-12-07T08:49+09:00",
+      "asOf": "2026-12-07T15:20:00+09:00",
       "priceType": "last_trade",
-      "session": "pre",
+      "session": "regular",
       "delay": {
-        "status": "unknown",
-        "minutes": null
+        "status": "delayed",
+        "minutes": 20
       }
     }
   },
@@ -128,9 +128,9 @@
   "notes": "2026-12-07 한국시간 스냅샷입니다. 가격 기준일은 markets.date, v2 실제 시세 시각은 markets.asOf, 확인 시각은 manualInput.verifiedAt, 저장 시각은 updatedAt입니다. 시세 API를 호출하지 않았습니다.",
   "manualInput": {
     "path": "inputs/closing-prices.json",
-    "sha": "33dc26ecf5e2dd8b641cf052f89f9990d63b6c9f",
-    "verifiedAt": "2026-12-07T09:15:09+09:00",
+    "sha": "3747bb7d7d535ca78aaed066c19c1ebd070221ad",
+    "verifiedAt": "2026-12-07T15:46:35+09:00",
     "schemaVersion": 2,
-    "commit": "2ab500f45e7416ac510421a3b1bb3efdabc4a82e"
+    "commit": "8f3f14e605bd5d064130d54fc41458bb27912f5f"
   }
 }
