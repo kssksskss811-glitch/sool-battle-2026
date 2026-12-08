@@ -1,76 +1,76 @@
 {
   "mode": "manual",
-  "updatedAt": "2026-12-07T16:02:27+09:00",
+  "updatedAt": "2026-12-08T09:11:46+09:00",
   "locked": false,
   "markets": {
     "NVDA": {
-      "price": 136.95,
+      "price": 130.3,
       "date": "2026-12-07",
       "currency": "USD",
-      "source": "Yahoo Finance (Blue Ocean ATS)",
+      "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/NVDA/",
-      "stale": false,
-      "asOf": "2026-12-07T16:01:21+09:00",
+      "stale": true,
+      "asOf": "2026-12-08T09:08:53+09:00",
       "priceType": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
-        "status": "realtime",
-        "minutes": 0
+        "status": "unknown",
+        "minutes": null
       }
     },
     "TSLA": {
-      "price": 410.34,
+      "price": 365.86,
       "date": "2026-12-07",
       "currency": "USD",
-      "source": "Yahoo Finance (Blue Ocean ATS)",
+      "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/TSLA/",
-      "stale": false,
-      "asOf": "2026-12-07T16:01:24+09:00",
+      "stale": true,
+      "asOf": "2026-12-08T09:08:58+09:00",
       "priceType": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
-        "status": "realtime",
-        "minutes": 0
+        "status": "unknown",
+        "minutes": null
       }
     },
     "AMZN": {
-      "price": 253.74,
+      "price": 254.7,
       "date": "2026-12-07",
       "currency": "USD",
-      "source": "Yahoo Finance (Blue Ocean ATS)",
+      "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/AMZN/",
-      "stale": false,
-      "asOf": "2026-12-07T16:01:10+09:00",
+      "stale": true,
+      "asOf": "2026-12-08T09:08:29+09:00",
       "priceType": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
-        "status": "realtime",
-        "minutes": 0
+        "status": "unknown",
+        "minutes": null
       }
     },
     "GOOGL": {
-      "price": 286.12,
+      "price": 287.67,
       "date": "2026-12-07",
       "currency": "USD",
-      "source": "Yahoo Finance (Blue Ocean ATS)",
+      "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/",
-      "stale": false,
-      "asOf": "2026-12-07T16:01:10+09:00",
+      "stale": true,
+      "asOf": "2026-12-08T09:08:17+09:00",
       "priceType": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
-        "status": "realtime",
-        "minutes": 0
+        "status": "unknown",
+        "minutes": null
       }
     },
     "KRW-BTC": {
-      "price": 65372000,
-      "date": "2026-12-07",
+      "price": 64436000,
+      "date": "2026-12-08",
       "currency": "KRW",
       "source": "Upbit",
       "sourceUrl": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
       "stale": true,
-      "asOf": "2026-12-07T15:34:18.052000+09:00",
+      "asOf": "2026-12-08T09:09:39.309000+09:00",
       "priceType": "spot",
       "session": "continuous",
       "delay": {
@@ -79,28 +79,28 @@
       }
     },
     "034020.KS": {
-      "price": 49350,
-      "date": "2026-12-07",
+      "price": 48700,
+      "date": "2026-12-08",
       "currency": "KRW",
-      "source": "한국거래소 KIND",
-      "sourceUrl": "https://kind.krx.co.kr/common/stockprices.do?isurCd=03402&method=searchStockPricesMain",
+      "source": "네이버페이 증권",
+      "sourceUrl": "https://m.stock.naver.com/domestic/stock/034020/total?domesticStockExchange=KRX",
       "stale": true,
-      "asOf": "2026-12-07T15:10:00+09:00",
+      "asOf": "2026-12-08T09:11+09:00",
       "priceType": "last_trade",
       "session": "regular",
       "delay": {
-        "status": "delayed",
-        "minutes": 20
+        "status": "unknown",
+        "minutes": null
       }
     },
     "267260.KS": {
-      "price": 548000,
-      "date": "2026-12-07",
+      "price": 527000,
+      "date": "2026-12-08",
       "currency": "KRW",
       "source": "네이버페이 증권",
-      "sourceUrl": "https://m.stock.naver.com/domestic/stock/267260/total",
+      "sourceUrl": "https://m.stock.naver.com/domestic/stock/267260/total?domesticStockExchange=KRX",
       "stale": true,
-      "asOf": "2026-12-07T15:11+09:00",
+      "asOf": "2026-12-08T09:11+09:00",
       "priceType": "last_trade",
       "session": "regular",
       "delay": {
@@ -109,28 +109,28 @@
       }
     },
     "011200.KS": {
-      "price": 24500,
-      "date": "2026-12-07",
+      "price": 24250,
+      "date": "2026-12-08",
       "currency": "KRW",
-      "source": "한국거래소 KIND",
-      "sourceUrl": "https://kind.krx.co.kr/common/stockprices.do?isurCd=01120&method=searchStockPricesMain",
+      "source": "네이버페이 증권",
+      "sourceUrl": "https://m.stock.naver.com/domestic/stock/011200/total?domesticStockExchange=KRX",
       "stale": true,
-      "asOf": "2026-12-07T15:20:00+09:00",
+      "asOf": "2026-12-08T09:11+09:00",
       "priceType": "last_trade",
       "session": "regular",
       "delay": {
-        "status": "delayed",
-        "minutes": 20
+        "status": "unknown",
+        "minutes": null
       }
     }
   },
   "errors": [],
-  "notes": "2026-12-07 한국시간 스냅샷입니다. 가격 기준일은 markets.date, v2 실제 시세 시각은 markets.asOf, 확인 시각은 manualInput.verifiedAt, 저장 시각은 updatedAt입니다. 시세 API를 호출하지 않았습니다.",
+  "notes": "2026-12-08 한국시간 스냅샷입니다. 가격 기준일은 markets.date, v2 실제 시세 시각은 markets.asOf, 확인 시각은 manualInput.verifiedAt, 저장 시각은 updatedAt입니다. 시세 API를 호출하지 않았습니다.",
   "manualInput": {
     "path": "inputs/closing-prices.json",
-    "sha": "2b1ed99291ea579920c0c8a2f2f89bb61eb0605e",
-    "verifiedAt": "2026-12-07T16:02:15.824000+09:00",
+    "sha": "1dc863e0a5a35803f8a9cf7ab9b29e06b7a6b922",
+    "verifiedAt": "2026-12-08T09:11:33.576000+09:00",
     "schemaVersion": 2,
-    "commit": "08061ba1fb4534bc31f75c9b012e6bd6d78d39c1"
+    "commit": "287e08c868d8032022f170f45b730e1923070a61"
   }
 }
