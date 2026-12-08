@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "trade_date": "2026-12-08",
-  "verified_at": "2026-12-08T06:38:41.774Z",
+  "verified_at": "2026-12-08T06:44:55.009Z",
   "markets": {
     "NVDA": {
       "price": 134.08,
@@ -68,48 +68,48 @@
       }
     },
     "034020.KS": {
-      "price": 48700,
+      "price": 49750,
       "date": "2026-12-08",
       "currency": "KRW",
       "source": {
-        "name": "네이버페이 증권",
-        "url": "https://m.stock.naver.com/domestic/stock/034020/total?domesticStockExchange=KRX"
+        "name": "네이버페이 증권 · NXT",
+        "url": "https://m.stock.naver.com/domestic/stock/034020/total?domesticStockExchange=NXT"
       },
-      "as_of": "2026-12-08T09:11+09:00",
+      "as_of": "2026-12-08T15:44+09:00",
       "price_type": "last_trade",
-      "session": "regular",
+      "session": "after",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "267260.KS": {
-      "price": 527000,
+      "price": 545000,
       "date": "2026-12-08",
       "currency": "KRW",
       "source": {
-        "name": "네이버페이 증권",
-        "url": "https://m.stock.naver.com/domestic/stock/267260/total?domesticStockExchange=KRX"
+        "name": "네이버페이 증권 · NXT",
+        "url": "https://m.stock.naver.com/domestic/stock/267260/total?domesticStockExchange=NXT"
       },
-      "as_of": "2026-12-08T09:11+09:00",
+      "as_of": "2026-12-08T15:44+09:00",
       "price_type": "last_trade",
-      "session": "regular",
+      "session": "after",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "011200.KS": {
-      "price": 24250,
+      "price": 24050,
       "date": "2026-12-08",
       "currency": "KRW",
       "source": {
-        "name": "네이버페이 증권",
-        "url": "https://m.stock.naver.com/domestic/stock/011200/total?domesticStockExchange=KRX"
+        "name": "네이버페이 증권 · NXT",
+        "url": "https://m.stock.naver.com/domestic/stock/011200/total?domesticStockExchange=NXT"
       },
-      "as_of": "2026-12-08T09:11+09:00",
+      "as_of": "2026-12-08T15:44+09:00",
       "price_type": "last_trade",
-      "session": "regular",
+      "session": "after",
       "delay": {
         "status": "unknown",
         "minutes": null
