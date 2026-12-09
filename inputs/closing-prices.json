@@ -1,129 +1,129 @@
 {
   "schema_version": 2,
-  "trade_date": "2026-12-08",
-  "verified_at": "2026-12-08T06:44:55.009Z",
+  "trade_date": "2026-12-09",
+  "verified_at": "2026-12-09T00:10:22.424Z",
   "markets": {
     "NVDA": {
-      "price": 134.08,
+      "price": 129.86,
       "date": "2026-12-08",
       "currency": "USD",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NVDA/"
       },
-      "as_of": "2026-12-08T01:36:19-05:00",
+      "as_of": "2026-12-08T19:07:28-05:00",
       "price_type": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
-        "status": "realtime",
-        "minutes": 0
+        "status": "unknown",
+        "minutes": null
       }
     },
     "TSLA": {
-      "price": 368.87,
+      "price": 361.7,
       "date": "2026-12-08",
       "currency": "USD",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/TSLA/"
       },
-      "as_of": "2026-12-08T01:34:14-05:00",
+      "as_of": "2026-12-08T19:07:11-05:00",
       "price_type": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
-        "status": "realtime",
-        "minutes": 0
+        "status": "unknown",
+        "minutes": null
       }
     },
     "AMZN": {
-      "price": 256.5,
+      "price": 258.2,
       "date": "2026-12-08",
       "currency": "USD",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/AMZN/"
       },
-      "as_of": "2026-12-08T01:34:16-05:00",
+      "as_of": "2026-12-08T19:07:03-05:00",
       "price_type": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
-        "status": "realtime",
-        "minutes": 0
+        "status": "unknown",
+        "minutes": null
       }
     },
     "GOOGL": {
-      "price": 289.46,
+      "price": 284.07,
       "date": "2026-12-08",
       "currency": "USD",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GOOGL/"
       },
-      "as_of": "2026-12-08T01:36:02-05:00",
+      "as_of": "2026-12-08T19:06:30-05:00",
       "price_type": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
-        "status": "realtime",
-        "minutes": 0
+        "status": "unknown",
+        "minutes": null
       }
     },
     "034020.KS": {
-      "price": 49750,
-      "date": "2026-12-08",
+      "price": 49250,
+      "date": "2026-12-09",
       "currency": "KRW",
       "source": {
-        "name": "네이버페이 증권 · NXT",
+        "name": "네이버페이 증권",
         "url": "https://m.stock.naver.com/domestic/stock/034020/total?domesticStockExchange=NXT"
       },
-      "as_of": "2026-12-08T15:44+09:00",
+      "as_of": "2026-12-09T09:09+09:00",
       "price_type": "last_trade",
-      "session": "after",
+      "session": "regular",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "267260.KS": {
-      "price": 545000,
-      "date": "2026-12-08",
+      "price": 516000,
+      "date": "2026-12-09",
       "currency": "KRW",
       "source": {
-        "name": "네이버페이 증권 · NXT",
+        "name": "네이버페이 증권",
         "url": "https://m.stock.naver.com/domestic/stock/267260/total?domesticStockExchange=NXT"
       },
-      "as_of": "2026-12-08T15:44+09:00",
+      "as_of": "2026-12-09T09:09+09:00",
       "price_type": "last_trade",
-      "session": "after",
+      "session": "regular",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "011200.KS": {
-      "price": 24050,
-      "date": "2026-12-08",
+      "price": 24450,
+      "date": "2026-12-09",
       "currency": "KRW",
       "source": {
-        "name": "네이버페이 증권 · NXT",
+        "name": "네이버페이 증권",
         "url": "https://m.stock.naver.com/domestic/stock/011200/total?domesticStockExchange=NXT"
       },
-      "as_of": "2026-12-08T15:44+09:00",
+      "as_of": "2026-12-09T09:09+09:00",
       "price_type": "last_trade",
-      "session": "after",
+      "session": "regular",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "KRW-BTC": {
-      "price": 64382000,
-      "date": "2026-12-08",
+      "price": 63871000,
+      "date": "2026-12-09",
       "currency": "KRW",
       "source": {
         "name": "Upbit",
         "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC"
       },
-      "as_of": "2026-12-08T06:37:06.739Z",
+      "as_of": "2026-12-09T09:10:07.806+09:00",
       "price_type": "spot",
       "session": "continuous",
       "delay": {
