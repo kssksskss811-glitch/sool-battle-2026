@@ -1,76 +1,76 @@
 {
   "mode": "manual",
-  "updatedAt": "2026-12-10T15:45:28+09:00",
+  "updatedAt": "2026-12-11T09:18:01+09:00",
   "locked": false,
   "markets": {
     "NVDA": {
-      "price": 132.8,
+      "price": 124.53,
       "date": "2026-12-10",
       "currency": "USD",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/NVDA/",
-      "stale": false,
-      "asOf": "2026-12-10T15:42:24+09:00",
+      "stale": true,
+      "asOf": "2026-12-11T09:16:42+09:00",
       "priceType": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
-        "status": "realtime",
-        "minutes": 0
+        "status": "unknown",
+        "minutes": null
       }
     },
     "TSLA": {
-      "price": 350.31,
+      "price": 345.58,
       "date": "2026-12-10",
       "currency": "USD",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/TSLA/",
-      "stale": false,
-      "asOf": "2026-12-10T15:43:19+09:00",
+      "stale": true,
+      "asOf": "2026-12-11T09:16:44+09:00",
       "priceType": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
-        "status": "realtime",
-        "minutes": 0
+        "status": "unknown",
+        "minutes": null
       }
     },
     "AMZN": {
-      "price": 254.49,
+      "price": 249.35,
       "date": "2026-12-10",
       "currency": "USD",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/AMZN/",
-      "stale": false,
-      "asOf": "2026-12-10T15:43:25+09:00",
+      "stale": true,
+      "asOf": "2026-12-11T09:16:20+09:00",
       "priceType": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
-        "status": "realtime",
-        "minutes": 0
+        "status": "unknown",
+        "minutes": null
       }
     },
     "GOOGL": {
-      "price": 280.13,
+      "price": 269.85,
       "date": "2026-12-10",
       "currency": "USD",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/",
-      "stale": false,
-      "asOf": "2026-12-10T15:43:24+09:00",
+      "stale": true,
+      "asOf": "2026-12-11T09:16:46+09:00",
       "priceType": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
-        "status": "realtime",
-        "minutes": 0
+        "status": "unknown",
+        "minutes": null
       }
     },
     "KRW-BTC": {
-      "price": 65666000,
-      "date": "2026-12-10",
+      "price": 63712000,
+      "date": "2026-12-11",
       "currency": "KRW",
       "source": "업비트",
       "sourceUrl": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
       "stale": false,
-      "asOf": "2026-12-10T15:44:13.163000+09:00",
+      "asOf": "2026-12-11T09:17:21.478000+09:00",
       "priceType": "spot",
       "session": "continuous",
       "delay": {
@@ -79,45 +79,45 @@
       }
     },
     "034020.KS": {
-      "price": 49800,
-      "date": "2026-12-10",
+      "price": 48350,
+      "date": "2026-12-11",
       "currency": "KRW",
       "source": "네이버페이 증권",
       "sourceUrl": "https://m.stock.naver.com/domestic/stock/034020/total?domesticStockExchange=NXT",
       "stale": true,
-      "asOf": "2026-12-10T15:44+09:00",
+      "asOf": "2026-12-11T09:17+09:00",
       "priceType": "last_trade",
-      "session": "after",
+      "session": "regular",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "267260.KS": {
-      "price": 531000,
-      "date": "2026-12-10",
+      "price": 514000,
+      "date": "2026-12-11",
       "currency": "KRW",
       "source": "네이버페이 증권",
       "sourceUrl": "https://m.stock.naver.com/domestic/stock/267260/total?domesticStockExchange=NXT",
       "stale": true,
-      "asOf": "2026-12-10T15:44+09:00",
+      "asOf": "2026-12-11T09:17+09:00",
       "priceType": "last_trade",
-      "session": "after",
+      "session": "regular",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "011200.KS": {
-      "price": 24850,
-      "date": "2026-12-10",
+      "price": 24500,
+      "date": "2026-12-11",
       "currency": "KRW",
       "source": "네이버페이 증권",
       "sourceUrl": "https://m.stock.naver.com/domestic/stock/011200/total?domesticStockExchange=NXT",
       "stale": true,
-      "asOf": "2026-12-10T15:44+09:00",
+      "asOf": "2026-12-11T09:17+09:00",
       "priceType": "last_trade",
-      "session": "after",
+      "session": "regular",
       "delay": {
         "status": "unknown",
         "minutes": null
@@ -125,12 +125,12 @@
     }
   },
   "errors": [],
-  "notes": "2026-12-10 한국시간 스냅샷입니다. 가격 기준일은 markets.date, v2 실제 시세 시각은 markets.asOf, 확인 시각은 manualInput.verifiedAt, 저장 시각은 updatedAt입니다. 시세 API를 호출하지 않았습니다.",
+  "notes": "2026-12-11 한국시간 스냅샷입니다. 가격 기준일은 markets.date, v2 실제 시세 시각은 markets.asOf, 확인 시각은 manualInput.verifiedAt, 저장 시각은 updatedAt입니다. 시세 API를 호출하지 않았습니다.",
   "manualInput": {
     "path": "inputs/closing-prices.json",
-    "sha": "69fdadd1d66793a16587117e86c010216631022a",
-    "verifiedAt": "2026-12-10T15:45:09.777000+09:00",
+    "sha": "3541cab934ca021d4df74aacd70704cabc014b02",
+    "verifiedAt": "2026-12-11T09:17:47.501000+09:00",
     "schemaVersion": 2,
-    "commit": "1a503d4cf147cb14144d7016a2a9fa161ff4bcfc"
+    "commit": "cfb45d45efe7a67b65fe35d2845f9b14ad50c86b"
   }
 }
