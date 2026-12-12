@@ -1,76 +1,76 @@
 {
   "mode": "manual",
-  "updatedAt": "2026-12-11T15:43:30+09:00",
+  "updatedAt": "2026-12-12T09:15:47+09:00",
   "locked": false,
   "markets": {
     "NVDA": {
-      "price": 124.33,
+      "price": 127.94,
       "date": "2026-12-11",
       "currency": "USD",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/NVDA/",
-      "stale": false,
-      "asOf": "2026-12-11T15:39:01+09:00",
+      "stale": true,
+      "asOf": "2026-12-12T09:13:55+09:00",
       "priceType": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
-        "status": "realtime",
-        "minutes": 0
+        "status": "unknown",
+        "minutes": null
       }
     },
     "TSLA": {
-      "price": 344.8,
+      "price": 350.35,
       "date": "2026-12-11",
       "currency": "USD",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/TSLA/",
-      "stale": false,
-      "asOf": "2026-12-11T15:38:39+09:00",
+      "stale": true,
+      "asOf": "2026-12-12T09:13:02+09:00",
       "priceType": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
-        "status": "realtime",
-        "minutes": 0
+        "status": "unknown",
+        "minutes": null
       }
     },
     "AMZN": {
-      "price": 248.69,
+      "price": 252.7,
       "date": "2026-12-11",
       "currency": "USD",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/AMZN/",
-      "stale": false,
-      "asOf": "2026-12-11T15:32:23+09:00",
+      "stale": true,
+      "asOf": "2026-12-12T09:12:52+09:00",
       "priceType": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
-        "status": "realtime",
-        "minutes": 0
+        "status": "unknown",
+        "minutes": null
       }
     },
     "GOOGL": {
-      "price": 268.3,
+      "price": 270,
       "date": "2026-12-11",
       "currency": "USD",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/",
-      "stale": false,
-      "asOf": "2026-12-11T15:38:11+09:00",
+      "stale": true,
+      "asOf": "2026-12-12T09:12:59+09:00",
       "priceType": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
-        "status": "realtime",
-        "minutes": 0
+        "status": "unknown",
+        "minutes": null
       }
     },
     "KRW-BTC": {
-      "price": 63354000,
-      "date": "2026-12-11",
+      "price": 63860000,
+      "date": "2026-12-12",
       "currency": "KRW",
       "source": "업비트",
       "sourceUrl": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
       "stale": false,
-      "asOf": "2026-12-11T15:42:25.228000+09:00",
+      "asOf": "2026-12-12T09:14:52.330000+09:00",
       "priceType": "spot",
       "session": "continuous",
       "delay": {
@@ -125,12 +125,12 @@
     }
   },
   "errors": [],
-  "notes": "2026-12-11 한국시간 스냅샷입니다. 가격 기준일은 markets.date, v2 실제 시세 시각은 markets.asOf, 확인 시각은 manualInput.verifiedAt, 저장 시각은 updatedAt입니다. 시세 API를 호출하지 않았습니다.",
+  "notes": "2026-12-12 한국시간 스냅샷입니다. 가격 기준일은 markets.date, v2 실제 시세 시각은 markets.asOf, 확인 시각은 manualInput.verifiedAt, 저장 시각은 updatedAt입니다. 시세 API를 호출하지 않았습니다.",
   "manualInput": {
     "path": "inputs/closing-prices.json",
-    "sha": "144b6fbb6fff68cfc8697c44cca56775ead5aba0",
-    "verifiedAt": "2026-12-11T15:43:18.955000+09:00",
+    "sha": "fff0acbd12153c3f4bb02816a96f1792aceea87b",
+    "verifiedAt": "2026-12-12T09:15:28+09:00",
     "schemaVersion": 2,
-    "commit": "2e219ded04d7b02927c911ed9aebce56e68b3a1f"
+    "commit": "21c5893c8ec8c65ba42299b865523a7e1c07c3e6"
   }
 }
