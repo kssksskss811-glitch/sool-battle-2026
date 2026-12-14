@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "trade_date": "2026-12-13",
-  "verified_at": "2026-12-13T06:45:27Z",
+  "trade_date": "2026-12-14",
+  "verified_at": "2026-12-14T00:08:18Z",
   "markets": {
     "NVDA": {
       "price": 127.94,
@@ -68,62 +68,62 @@
       }
     },
     "034020.KS": {
-      "price": 47750,
-      "date": "2026-12-11",
+      "price": 48900,
+      "date": "2026-12-14",
       "currency": "KRW",
       "source": {
         "name": "네이버페이 증권",
-        "url": "https://m.stock.naver.com/domestic/stock/034020/total?domesticStockExchange=NXT"
+        "url": "https://m.stock.naver.com/domestic/stock/034020/total"
       },
-      "as_of": "2026-12-11T15:42+09:00",
+      "as_of": "2026-12-14T09:07+09:00",
       "price_type": "last_trade",
-      "session": "after",
+      "session": "regular",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "267260.KS": {
-      "price": 512000,
-      "date": "2026-12-11",
+      "price": 514000,
+      "date": "2026-12-14",
       "currency": "KRW",
       "source": {
         "name": "네이버페이 증권",
-        "url": "https://m.stock.naver.com/domestic/stock/267260/total?domesticStockExchange=NXT"
+        "url": "https://m.stock.naver.com/domestic/stock/267260/total"
       },
-      "as_of": "2026-12-11T15:42+09:00",
+      "as_of": "2026-12-14T09:07+09:00",
       "price_type": "last_trade",
-      "session": "after",
+      "session": "regular",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "011200.KS": {
-      "price": 23750,
-      "date": "2026-12-11",
+      "price": 23450,
+      "date": "2026-12-14",
       "currency": "KRW",
       "source": {
         "name": "네이버페이 증권",
-        "url": "https://m.stock.naver.com/domestic/stock/011200/total?domesticStockExchange=NXT"
+        "url": "https://m.stock.naver.com/domestic/stock/011200/total"
       },
-      "as_of": "2026-12-11T15:42+09:00",
+      "as_of": "2026-12-14T09:07+09:00",
       "price_type": "last_trade",
-      "session": "after",
+      "session": "regular",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "KRW-BTC": {
-      "price": 65528000,
-      "date": "2026-12-13",
+      "price": 64359000,
+      "date": "2026-12-14",
       "currency": "KRW",
       "source": {
         "name": "업비트",
         "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC"
       },
-      "as_of": "2026-12-13T06:43:37.725Z",
+      "as_of": "2026-12-14T00:08:12.810Z",
       "price_type": "spot",
       "session": "continuous",
       "delay": {
