@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
   "trade_date": "2026-12-15",
-  "verified_at": "2026-12-15T00:13:48.971Z",
+  "verified_at": "2026-12-15T02:05:15.636Z",
   "markets": {
     "NVDA": {
-      "price": 127.96,
+      "price": 123.75,
       "date": "2026-12-14",
       "currency": "USD",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NVDA/"
       },
-      "as_of": "2026-12-14T01:39:00-05:00",
+      "as_of": "2026-12-14T21:03:34-05:00",
       "price_type": "last_trade",
       "session": "day",
       "delay": {
@@ -68,14 +68,14 @@
       }
     },
     "034020.KS": {
-      "price": 48650,
-      "date": "2026-12-14",
+      "price": 46450,
+      "date": "2026-12-15",
       "currency": "KRW",
       "source": {
         "name": "네이버페이 증권",
         "url": "https://m.stock.naver.com/domestic/stock/034020/total"
       },
-      "as_of": "2026-12-14T15:12+09:00",
+      "as_of": "2026-12-15T11:00+09:00",
       "price_type": "last_trade",
       "session": "regular",
       "delay": {
