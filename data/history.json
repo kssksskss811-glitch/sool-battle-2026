@@ -13475,14 +13475,14 @@
     },
     {
       "day": "2026-12-15",
-      "updatedAt": "2026-12-15T09:14:00+09:00",
+      "updatedAt": "2026-12-15T11:05:28+09:00",
       "priceDates": {
         "NVDA": "2026-12-14",
         "TSLA": "2026-12-14",
         "AMZN": "2026-12-14",
         "GOOGL": "2026-12-14",
         "KRW-BTC": "2026-12-15",
-        "034020.KS": "2026-12-14",
+        "034020.KS": "2026-12-15",
         "267260.KS": "2026-12-15",
         "011200.KS": "2026-12-15"
       },
@@ -13491,10 +13491,10 @@
         "ojing": 2.838658,
         "seongsu": -18.314607,
         "bitna": -18.333993,
-        "eunji": -30.78005,
-        "dongmin": -30.78005,
+        "eunji": -33.057449,
+        "dongmin": -33.057449,
         "gwangil": -39.458186,
-        "jeonguk": -42.629717,
+        "jeonguk": -45.224057,
         "yumin": -53.687874
       },
       "ranks": {
@@ -13516,19 +13516,19 @@
       "final": false,
       "manualInput": {
         "path": "inputs/closing-prices.json",
-        "sha": "1bdaea97b72b5e8662d7184dcdd24c87b46a0917",
-        "verifiedAt": "2026-12-15T09:13:48.971000+09:00",
+        "sha": "faa46e75e287e8ca41b55e694837014416e65fbe",
+        "verifiedAt": "2026-12-15T11:05:15.636000+09:00",
         "schemaVersion": 2,
-        "commit": "d42ab26c92cbe0614bb020499d4860ae9b367184"
+        "commit": "de3a7fdc176d87cd135bb68984924b0aed086826"
       },
       "quotes": {
         "NVDA": {
-          "price": 127.96,
+          "price": 123.75,
           "date": "2026-12-14",
           "currency": "USD",
           "source": "Yahoo Finance",
           "sourceUrl": "https://finance.yahoo.com/quote/NVDA/",
-          "asOf": "2026-12-14T15:39:00+09:00",
+          "asOf": "2026-12-15T11:03:34+09:00",
           "priceType": "last_trade",
           "session": "day",
           "delay": {
@@ -13598,12 +13598,12 @@
           "stale": false
         },
         "034020.KS": {
-          "price": 48650,
-          "date": "2026-12-14",
+          "price": 46450,
+          "date": "2026-12-15",
           "currency": "KRW",
           "source": "네이버페이 증권",
           "sourceUrl": "https://m.stock.naver.com/domestic/stock/034020/total",
-          "asOf": "2026-12-14T15:12+09:00",
+          "asOf": "2026-12-15T11:00+09:00",
           "priceType": "last_trade",
           "session": "regular",
           "delay": {

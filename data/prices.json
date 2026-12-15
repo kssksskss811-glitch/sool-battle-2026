@@ -1,16 +1,16 @@
 {
   "mode": "manual",
-  "updatedAt": "2026-12-15T09:14:00+09:00",
+  "updatedAt": "2026-12-15T11:05:28+09:00",
   "locked": false,
   "markets": {
     "NVDA": {
-      "price": 127.96,
+      "price": 123.75,
       "date": "2026-12-14",
       "currency": "USD",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/NVDA/",
       "stale": false,
-      "asOf": "2026-12-14T15:39:00+09:00",
+      "asOf": "2026-12-15T11:03:34+09:00",
       "priceType": "last_trade",
       "session": "day",
       "delay": {
@@ -79,13 +79,13 @@
       }
     },
     "034020.KS": {
-      "price": 48650,
-      "date": "2026-12-14",
+      "price": 46450,
+      "date": "2026-12-15",
       "currency": "KRW",
       "source": "네이버페이 증권",
       "sourceUrl": "https://m.stock.naver.com/domestic/stock/034020/total",
       "stale": true,
-      "asOf": "2026-12-14T15:12+09:00",
+      "asOf": "2026-12-15T11:00+09:00",
       "priceType": "last_trade",
       "session": "regular",
       "delay": {
@@ -128,9 +128,9 @@
   "notes": "2026-12-15 한국시간 스냅샷입니다. 가격 기준일은 markets.date, v2 실제 시세 시각은 markets.asOf, 확인 시각은 manualInput.verifiedAt, 저장 시각은 updatedAt입니다. 시세 API를 호출하지 않았습니다.",
   "manualInput": {
     "path": "inputs/closing-prices.json",
-    "sha": "1bdaea97b72b5e8662d7184dcdd24c87b46a0917",
-    "verifiedAt": "2026-12-15T09:13:48.971000+09:00",
+    "sha": "faa46e75e287e8ca41b55e694837014416e65fbe",
+    "verifiedAt": "2026-12-15T11:05:15.636000+09:00",
     "schemaVersion": 2,
-    "commit": "d42ab26c92cbe0614bb020499d4860ae9b367184"
+    "commit": "de3a7fdc176d87cd135bb68984924b0aed086826"
   }
 }
