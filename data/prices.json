@@ -1,6 +1,6 @@
 {
   "mode": "manual",
-  "updatedAt": "2026-12-18T15:40:30+09:00",
+  "updatedAt": "2026-12-18T15:44:25+09:00",
   "locked": false,
   "markets": {
     "NVDA": {
@@ -79,45 +79,45 @@
       }
     },
     "034020.KS": {
-      "price": 51500,
+      "price": 50700,
       "date": "2026-12-18",
       "currency": "KRW",
-      "source": "네이버페이 증권 (KRX)",
-      "sourceUrl": "https://m.stock.naver.com/domestic/stock/034020/total?domesticStockExchange=KRX",
+      "source": "NPay Securities NXT",
+      "sourceUrl": "https://m.stock.naver.com/domestic/stock/034020/total?domesticStockExchange=NXT",
       "stale": true,
-      "asOf": "2026-12-18T09:53+09:00",
+      "asOf": "2026-12-18T15:42+09:00",
       "priceType": "last_trade",
-      "session": "regular",
+      "session": "after",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "267260.KS": {
-      "price": 560000,
+      "price": 549000,
       "date": "2026-12-18",
       "currency": "KRW",
-      "source": "네이버페이 증권 (KRX)",
-      "sourceUrl": "https://m.stock.naver.com/domestic/stock/267260/total?domesticStockExchange=KRX",
+      "source": "NPay Securities NXT",
+      "sourceUrl": "https://m.stock.naver.com/domestic/stock/267260/total?domesticStockExchange=NXT",
       "stale": true,
-      "asOf": "2026-12-18T09:53+09:00",
+      "asOf": "2026-12-18T15:42+09:00",
       "priceType": "last_trade",
-      "session": "regular",
+      "session": "after",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "011200.KS": {
-      "price": 22550,
+      "price": 22600,
       "date": "2026-12-18",
       "currency": "KRW",
-      "source": "네이버페이 증권 (KRX)",
-      "sourceUrl": "https://m.stock.naver.com/domestic/stock/011200/total?domesticStockExchange=KRX",
+      "source": "NPay Securities NXT",
+      "sourceUrl": "https://m.stock.naver.com/domestic/stock/011200/total?domesticStockExchange=NXT",
       "stale": true,
-      "asOf": "2026-12-18T09:53+09:00",
+      "asOf": "2026-12-18T15:42+09:00",
       "priceType": "last_trade",
-      "session": "regular",
+      "session": "after",
       "delay": {
         "status": "unknown",
         "minutes": null
@@ -128,9 +128,9 @@
   "notes": "2026-12-18 한국시간 스냅샷입니다. 가격 기준일은 markets.date, v2 실제 시세 시각은 markets.asOf, 확인 시각은 manualInput.verifiedAt, 저장 시각은 updatedAt입니다. 시세 API를 호출하지 않았습니다.",
   "manualInput": {
     "path": "inputs/closing-prices.json",
-    "sha": "3afa5f58737a96f8eaac7ae3fffafa6a354f5ec0",
-    "verifiedAt": "2026-12-18T15:40:00+09:00",
+    "sha": "37250c2b3c3b5e4585b156b4c685a1635771ac78",
+    "verifiedAt": "2026-12-18T15:44:11.389000+09:00",
     "schemaVersion": 2,
-    "commit": "f68006f064bfaf9069ff95ec44868851865bd578"
+    "commit": "1b659d4e620a844f7c2a54545fb58ada2f003640"
   }
 }

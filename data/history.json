@@ -13988,7 +13988,7 @@
     },
     {
       "day": "2026-12-18",
-      "updatedAt": "2026-12-18T15:40:30+09:00",
+      "updatedAt": "2026-12-18T15:44:25+09:00",
       "priceDates": {
         "NVDA": "2026-12-18",
         "TSLA": "2026-12-18",
@@ -14000,14 +14000,14 @@
         "011200.KS": "2026-12-18"
       },
       "returns": {
-        "geumseung": 12.468828,
+        "geumseung": 12.718204,
         "ojing": 4.650222,
         "bitna": -16.097027,
         "seongsu": -16.170787,
         "eunji": -27.669588,
         "dongmin": -27.669588,
-        "gwangil": -34.040047,
-        "jeonguk": -39.268868,
+        "gwangil": -35.335689,
+        "jeonguk": -40.212264,
         "yumin": -54.511976
       },
       "ranks": {
@@ -14029,10 +14029,10 @@
       "final": false,
       "manualInput": {
         "path": "inputs/closing-prices.json",
-        "sha": "3afa5f58737a96f8eaac7ae3fffafa6a354f5ec0",
-        "verifiedAt": "2026-12-18T15:40:00+09:00",
+        "sha": "37250c2b3c3b5e4585b156b4c685a1635771ac78",
+        "verifiedAt": "2026-12-18T15:44:11.389000+09:00",
         "schemaVersion": 2,
-        "commit": "f68006f064bfaf9069ff95ec44868851865bd578"
+        "commit": "1b659d4e620a844f7c2a54545fb58ada2f003640"
       },
       "quotes": {
         "NVDA": {
@@ -14111,14 +14111,14 @@
           "stale": false
         },
         "034020.KS": {
-          "price": 51500,
+          "price": 50700,
           "date": "2026-12-18",
           "currency": "KRW",
-          "source": "네이버페이 증권 (KRX)",
-          "sourceUrl": "https://m.stock.naver.com/domestic/stock/034020/total?domesticStockExchange=KRX",
-          "asOf": "2026-12-18T09:53+09:00",
+          "source": "NPay Securities NXT",
+          "sourceUrl": "https://m.stock.naver.com/domestic/stock/034020/total?domesticStockExchange=NXT",
+          "asOf": "2026-12-18T15:42+09:00",
           "priceType": "last_trade",
-          "session": "regular",
+          "session": "after",
           "delay": {
             "status": "unknown",
             "minutes": null
@@ -14126,14 +14126,14 @@
           "stale": true
         },
         "267260.KS": {
-          "price": 560000,
+          "price": 549000,
           "date": "2026-12-18",
           "currency": "KRW",
-          "source": "네이버페이 증권 (KRX)",
-          "sourceUrl": "https://m.stock.naver.com/domestic/stock/267260/total?domesticStockExchange=KRX",
-          "asOf": "2026-12-18T09:53+09:00",
+          "source": "NPay Securities NXT",
+          "sourceUrl": "https://m.stock.naver.com/domestic/stock/267260/total?domesticStockExchange=NXT",
+          "asOf": "2026-12-18T15:42+09:00",
           "priceType": "last_trade",
-          "session": "regular",
+          "session": "after",
           "delay": {
             "status": "unknown",
             "minutes": null
@@ -14141,14 +14141,14 @@
           "stale": true
         },
         "011200.KS": {
-          "price": 22550,
+          "price": 22600,
           "date": "2026-12-18",
           "currency": "KRW",
-          "source": "네이버페이 증권 (KRX)",
-          "sourceUrl": "https://m.stock.naver.com/domestic/stock/011200/total?domesticStockExchange=KRX",
-          "asOf": "2026-12-18T09:53+09:00",
+          "source": "NPay Securities NXT",
+          "sourceUrl": "https://m.stock.naver.com/domestic/stock/011200/total?domesticStockExchange=NXT",
+          "asOf": "2026-12-18T15:42+09:00",
           "priceType": "last_trade",
-          "session": "regular",
+          "session": "after",
           "delay": {
             "status": "unknown",
             "minutes": null
