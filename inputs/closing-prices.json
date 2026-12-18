@@ -1,67 +1,67 @@
 {
   "schema_version": 2,
   "trade_date": "2026-12-18",
-  "verified_at": "2026-12-18T00:55:47.343Z",
+  "verified_at": "2026-12-18T06:40:00Z",
   "markets": {
     "NVDA": {
-      "price": 135.22,
-      "date": "2026-12-17",
+      "price": 133.71,
+      "date": "2026-12-18",
       "currency": "USD",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NVDA/"
       },
-      "as_of": "2026-12-17T19:54:21-05:00",
+      "as_of": "2026-12-18T01:35:40-05:00",
       "price_type": "last_trade",
-      "session": "after",
+      "session": "day",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "TSLA": {
-      "price": 374.35,
-      "date": "2026-12-17",
+      "price": 373.04,
+      "date": "2026-12-18",
       "currency": "USD",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/TSLA/"
       },
-      "as_of": "2026-12-17T19:53:14-05:00",
+      "as_of": "2026-12-18T01:35:44-05:00",
       "price_type": "last_trade",
-      "session": "after",
+      "session": "day",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "AMZN": {
-      "price": 258.84,
-      "date": "2026-12-17",
+      "price": 258.8,
+      "date": "2026-12-18",
       "currency": "USD",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/AMZN/"
       },
-      "as_of": "2026-12-17T19:53:55-05:00",
+      "as_of": "2026-12-18T01:32:55-05:00",
       "price_type": "last_trade",
-      "session": "after",
+      "session": "day",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "GOOGL": {
-      "price": 277.07,
-      "date": "2026-12-17",
+      "price": 275.68,
+      "date": "2026-12-18",
       "currency": "USD",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GOOGL/"
       },
-      "as_of": "2026-12-17T19:53:44-05:00",
+      "as_of": "2026-12-18T01:34:02-05:00",
       "price_type": "last_trade",
-      "session": "after",
+      "session": "day",
       "delay": {
         "status": "unknown",
         "minutes": null
@@ -116,14 +116,14 @@
       }
     },
     "KRW-BTC": {
-      "price": 61265000,
+      "price": 60772000,
       "date": "2026-12-18",
       "currency": "KRW",
       "source": {
         "name": "업비트",
         "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC"
       },
-      "as_of": "2026-12-18T00:54:06.738Z",
+      "as_of": "2026-12-18T06:36:46.152Z",
       "price_type": "spot",
       "session": "continuous",
       "delay": {
