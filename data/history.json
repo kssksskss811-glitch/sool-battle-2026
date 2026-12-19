@@ -14159,7 +14159,7 @@
     },
     {
       "day": "2026-12-19",
-      "updatedAt": "2026-12-19T09:13:57+09:00",
+      "updatedAt": "2026-12-19T09:36:30+09:00",
       "priceDates": {
         "NVDA": "2026-12-18",
         "TSLA": "2026-12-18",
@@ -14172,11 +14172,11 @@
       },
       "returns": {
         "geumseung": 12.718204,
-        "ojing": 4.650222,
-        "bitna": -16.097027,
-        "seongsu": -16.170787,
-        "eunji": -27.669588,
-        "dongmin": -27.669588,
+        "ojing": 7.642539,
+        "seongsu": -11.649438,
+        "bitna": -13.403537,
+        "eunji": -23.423131,
+        "dongmin": -23.423131,
         "gwangil": -35.335689,
         "jeonguk": -40.212264,
         "yumin": -53.507485
@@ -14184,8 +14184,8 @@
       "ranks": {
         "geumseung": 1,
         "ojing": 2,
-        "bitna": 3,
-        "seongsu": 4,
+        "seongsu": 3,
+        "bitna": 4,
         "eunji": 5,
         "dongmin": 5,
         "gwangil": 7,
@@ -14200,21 +14200,21 @@
       "final": false,
       "manualInput": {
         "path": "inputs/closing-prices.json",
-        "sha": "4dd6e53462bee53402e145fd525acbacd217e26d",
-        "verifiedAt": "2026-12-19T09:13:20.693000+09:00",
+        "sha": "4aba846a9e25a13980647597096d5a16504d144d",
+        "verifiedAt": "2026-12-19T09:36:13.323000+09:00",
         "schemaVersion": 2,
-        "commit": "2a16cac0b3f8d2f1a0ed13fd517dcf37576f0146"
+        "commit": "7b10b7ffda78a812e8a20ac66de607a2c58d3509"
       },
       "quotes": {
         "NVDA": {
-          "price": 133.71,
+          "price": 141.56,
           "date": "2026-12-18",
           "currency": "USD",
           "source": "Yahoo Finance",
           "sourceUrl": "https://finance.yahoo.com/quote/NVDA/",
-          "asOf": "2026-12-18T15:35:40+09:00",
+          "asOf": "2026-12-19T09:35:27+09:00",
           "priceType": "last_trade",
-          "session": "day",
+          "session": "after",
           "delay": {
             "status": "unknown",
             "minutes": null
@@ -14222,14 +14222,14 @@
           "stale": true
         },
         "TSLA": {
-          "price": 373.04,
+          "price": 393.16,
           "date": "2026-12-18",
           "currency": "USD",
           "source": "Yahoo Finance",
           "sourceUrl": "https://finance.yahoo.com/quote/TSLA/",
-          "asOf": "2026-12-18T15:35:44+09:00",
+          "asOf": "2026-12-19T09:34:44+09:00",
           "priceType": "last_trade",
-          "session": "day",
+          "session": "after",
           "delay": {
             "status": "unknown",
             "minutes": null
@@ -14237,14 +14237,14 @@
           "stale": true
         },
         "AMZN": {
-          "price": 258.8,
+          "price": 266.2,
           "date": "2026-12-18",
           "currency": "USD",
           "source": "Yahoo Finance",
           "sourceUrl": "https://finance.yahoo.com/quote/AMZN/",
-          "asOf": "2026-12-18T15:32:55+09:00",
+          "asOf": "2026-12-19T09:35:05+09:00",
           "priceType": "last_trade",
-          "session": "day",
+          "session": "after",
           "delay": {
             "status": "unknown",
             "minutes": null
@@ -14252,14 +14252,14 @@
           "stale": true
         },
         "GOOGL": {
-          "price": 275.68,
+          "price": 284.53,
           "date": "2026-12-18",
           "currency": "USD",
           "source": "Yahoo Finance",
           "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/",
-          "asOf": "2026-12-18T15:34:02+09:00",
+          "asOf": "2026-12-19T09:35:03+09:00",
           "priceType": "last_trade",
-          "session": "day",
+          "session": "after",
           "delay": {
             "status": "unknown",
             "minutes": null
