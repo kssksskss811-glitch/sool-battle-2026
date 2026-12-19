@@ -1,67 +1,67 @@
 {
   "schema_version": 2,
   "trade_date": "2026-12-19",
-  "verified_at": "2026-12-19T00:13:20.693Z",
+  "verified_at": "2026-12-19T00:36:13.323Z",
   "markets": {
     "NVDA": {
-      "price": 133.71,
+      "price": 141.56,
       "date": "2026-12-18",
       "currency": "USD",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NVDA/"
       },
-      "as_of": "2026-12-18T01:35:40-05:00",
+      "as_of": "2026-12-18T19:35:27-05:00",
       "price_type": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "TSLA": {
-      "price": 373.04,
+      "price": 393.16,
       "date": "2026-12-18",
       "currency": "USD",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/TSLA/"
       },
-      "as_of": "2026-12-18T01:35:44-05:00",
+      "as_of": "2026-12-18T19:34:44-05:00",
       "price_type": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "AMZN": {
-      "price": 258.8,
+      "price": 266.2,
       "date": "2026-12-18",
       "currency": "USD",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/AMZN/"
       },
-      "as_of": "2026-12-18T01:32:55-05:00",
+      "as_of": "2026-12-18T19:35:05-05:00",
       "price_type": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "GOOGL": {
-      "price": 275.68,
+      "price": 284.53,
       "date": "2026-12-18",
       "currency": "USD",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GOOGL/"
       },
-      "as_of": "2026-12-18T01:34:02-05:00",
+      "as_of": "2026-12-18T19:35:03-05:00",
       "price_type": "last_trade",
-      "session": "day",
+      "session": "after",
       "delay": {
         "status": "unknown",
         "minutes": null
