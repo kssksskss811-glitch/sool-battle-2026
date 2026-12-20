@@ -14327,6 +14327,177 @@
           "stale": true
         }
       }
+    },
+    {
+      "day": "2026-12-20",
+      "updatedAt": "2026-12-20T09:10:39+09:00",
+      "priceDates": {
+        "NVDA": "2026-12-18",
+        "TSLA": "2026-12-18",
+        "AMZN": "2026-12-18",
+        "GOOGL": "2026-12-18",
+        "KRW-BTC": "2026-12-20",
+        "034020.KS": "2026-12-18",
+        "267260.KS": "2026-12-18",
+        "011200.KS": "2026-12-18"
+      },
+      "returns": {
+        "geumseung": 12.718204,
+        "ojing": 7.642539,
+        "seongsu": -11.649438,
+        "bitna": -13.403537,
+        "eunji": -23.423131,
+        "dongmin": -23.423131,
+        "gwangil": -35.335689,
+        "jeonguk": -40.212264,
+        "yumin": -52.286677
+      },
+      "ranks": {
+        "geumseung": 1,
+        "ojing": 2,
+        "seongsu": 3,
+        "bitna": 4,
+        "eunji": 5,
+        "dongmin": 5,
+        "gwangil": 7,
+        "jeonguk": 8,
+        "yumin": 9
+      },
+      "losers": [
+        "gwangil",
+        "jeonguk",
+        "yumin"
+      ],
+      "final": false,
+      "manualInput": {
+        "path": "inputs/closing-prices.json",
+        "sha": "bd65142259e985fb47a6a20440867894bb5b6636",
+        "verifiedAt": "2026-12-20T09:10:13.970000+09:00",
+        "schemaVersion": 2,
+        "commit": "5d37d5fe1acdb8524e88f359de31aa00cd0f4658"
+      },
+      "quotes": {
+        "NVDA": {
+          "price": 141.56,
+          "date": "2026-12-18",
+          "currency": "USD",
+          "source": "Yahoo Finance",
+          "sourceUrl": "https://finance.yahoo.com/quote/NVDA/",
+          "asOf": "2026-12-19T09:35:27+09:00",
+          "priceType": "last_trade",
+          "session": "after",
+          "delay": {
+            "status": "unknown",
+            "minutes": null
+          },
+          "stale": true
+        },
+        "TSLA": {
+          "price": 393.16,
+          "date": "2026-12-18",
+          "currency": "USD",
+          "source": "Yahoo Finance",
+          "sourceUrl": "https://finance.yahoo.com/quote/TSLA/",
+          "asOf": "2026-12-19T09:34:44+09:00",
+          "priceType": "last_trade",
+          "session": "after",
+          "delay": {
+            "status": "unknown",
+            "minutes": null
+          },
+          "stale": true
+        },
+        "AMZN": {
+          "price": 266.2,
+          "date": "2026-12-18",
+          "currency": "USD",
+          "source": "Yahoo Finance",
+          "sourceUrl": "https://finance.yahoo.com/quote/AMZN/",
+          "asOf": "2026-12-19T09:35:05+09:00",
+          "priceType": "last_trade",
+          "session": "after",
+          "delay": {
+            "status": "unknown",
+            "minutes": null
+          },
+          "stale": true
+        },
+        "GOOGL": {
+          "price": 284.53,
+          "date": "2026-12-18",
+          "currency": "USD",
+          "source": "Yahoo Finance",
+          "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/",
+          "asOf": "2026-12-19T09:35:03+09:00",
+          "priceType": "last_trade",
+          "session": "after",
+          "delay": {
+            "status": "unknown",
+            "minutes": null
+          },
+          "stale": true
+        },
+        "KRW-BTC": {
+          "price": 63745000,
+          "date": "2026-12-20",
+          "currency": "KRW",
+          "source": "업비트",
+          "sourceUrl": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
+          "asOf": "2026-12-20T09:08:37.670000+09:00",
+          "priceType": "spot",
+          "session": "continuous",
+          "delay": {
+            "status": "realtime",
+            "minutes": 0
+          },
+          "stale": false
+        },
+        "034020.KS": {
+          "price": 50700,
+          "date": "2026-12-18",
+          "currency": "KRW",
+          "source": "NPay Securities NXT",
+          "sourceUrl": "https://m.stock.naver.com/domestic/stock/034020/total?domesticStockExchange=NXT",
+          "asOf": "2026-12-18T15:42+09:00",
+          "priceType": "last_trade",
+          "session": "after",
+          "delay": {
+            "status": "unknown",
+            "minutes": null
+          },
+          "stale": true
+        },
+        "267260.KS": {
+          "price": 549000,
+          "date": "2026-12-18",
+          "currency": "KRW",
+          "source": "NPay Securities NXT",
+          "sourceUrl": "https://m.stock.naver.com/domestic/stock/267260/total?domesticStockExchange=NXT",
+          "asOf": "2026-12-18T15:42+09:00",
+          "priceType": "last_trade",
+          "session": "after",
+          "delay": {
+            "status": "unknown",
+            "minutes": null
+          },
+          "stale": true
+        },
+        "011200.KS": {
+          "price": 22600,
+          "date": "2026-12-18",
+          "currency": "KRW",
+          "source": "NPay Securities NXT",
+          "sourceUrl": "https://m.stock.naver.com/domestic/stock/011200/total?domesticStockExchange=NXT",
+          "asOf": "2026-12-18T15:42+09:00",
+          "priceType": "last_trade",
+          "session": "after",
+          "delay": {
+            "status": "unknown",
+            "minutes": null
+          },
+          "stale": true
+        }
+      }
     }
   ]
 }
