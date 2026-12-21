@@ -1,6 +1,6 @@
 {
   "mode": "manual",
-  "updatedAt": "2026-12-20T15:40:19+09:00",
+  "updatedAt": "2026-12-21T09:10:07+09:00",
   "locked": false,
   "markets": {
     "NVDA": {
@@ -64,13 +64,13 @@
       }
     },
     "KRW-BTC": {
-      "price": 63236000,
-      "date": "2026-12-20",
+      "price": 63050000,
+      "date": "2026-12-21",
       "currency": "KRW",
       "source": "업비트",
       "sourceUrl": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
       "stale": false,
-      "asOf": "2026-12-20T15:39:44.504000+09:00",
+      "asOf": "2026-12-21T09:08:16.171000+09:00",
       "priceType": "spot",
       "session": "continuous",
       "delay": {
@@ -79,45 +79,45 @@
       }
     },
     "034020.KS": {
-      "price": 50700,
-      "date": "2026-12-18",
+      "price": 52600,
+      "date": "2026-12-21",
       "currency": "KRW",
-      "source": "NPay Securities NXT",
-      "sourceUrl": "https://m.stock.naver.com/domestic/stock/034020/total?domesticStockExchange=NXT",
+      "source": "네이버페이 증권",
+      "sourceUrl": "https://m.stock.naver.com/domestic/stock/034020/price",
       "stale": true,
-      "asOf": "2026-12-18T15:42+09:00",
+      "asOf": "2026-12-21T09:08+09:00",
       "priceType": "last_trade",
-      "session": "after",
+      "session": "regular",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "267260.KS": {
-      "price": 549000,
-      "date": "2026-12-18",
+      "price": 564000,
+      "date": "2026-12-21",
       "currency": "KRW",
-      "source": "NPay Securities NXT",
-      "sourceUrl": "https://m.stock.naver.com/domestic/stock/267260/total?domesticStockExchange=NXT",
+      "source": "네이버페이 증권",
+      "sourceUrl": "https://m.stock.naver.com/domestic/stock/267260/price",
       "stale": true,
-      "asOf": "2026-12-18T15:42+09:00",
+      "asOf": "2026-12-21T09:08+09:00",
       "priceType": "last_trade",
-      "session": "after",
+      "session": "regular",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "011200.KS": {
-      "price": 22600,
-      "date": "2026-12-18",
+      "price": 23250,
+      "date": "2026-12-21",
       "currency": "KRW",
-      "source": "NPay Securities NXT",
-      "sourceUrl": "https://m.stock.naver.com/domestic/stock/011200/total?domesticStockExchange=NXT",
+      "source": "네이버페이 증권",
+      "sourceUrl": "https://m.stock.naver.com/domestic/stock/011200/price",
       "stale": true,
-      "asOf": "2026-12-18T15:42+09:00",
+      "asOf": "2026-12-21T09:08+09:00",
       "priceType": "last_trade",
-      "session": "after",
+      "session": "regular",
       "delay": {
         "status": "unknown",
         "minutes": null
@@ -125,12 +125,12 @@
     }
   },
   "errors": [],
-  "notes": "2026-12-20 한국시간 스냅샷입니다. 가격 기준일은 markets.date, v2 실제 시세 시각은 markets.asOf, 확인 시각은 manualInput.verifiedAt, 저장 시각은 updatedAt입니다. 시세 API를 호출하지 않았습니다.",
+  "notes": "2026-12-21 한국시간 스냅샷입니다. 가격 기준일은 markets.date, v2 실제 시세 시각은 markets.asOf, 확인 시각은 manualInput.verifiedAt, 저장 시각은 updatedAt입니다. 시세 API를 호출하지 않았습니다.",
   "manualInput": {
     "path": "inputs/closing-prices.json",
-    "sha": "979618d5fab0c28ca6bfabebaf2387479797fd01",
-    "verifiedAt": "2026-12-20T15:40:04.056000+09:00",
+    "sha": "7b3bf6367f9e91514391013b9c0eb13029dd53f1",
+    "verifiedAt": "2026-12-21T09:09:35.257000+09:00",
     "schemaVersion": 2,
-    "commit": "1cfc5972038c8550dad6f2151845a4a9cb664249"
+    "commit": "1d6d93913dfb706a718822e8a264c976106d5444"
   }
 }
