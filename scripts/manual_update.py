@@ -208,10 +208,129 @@ def load_input(path,now):
   audit["commit"]=os.environ["INPUT_COMMIT"]
  return day,markets,audit
 
+
+# Final settlement is separate from ordinary snapshots and only accepts proven last trades.
+FINAL_CUTOFFS={
+ "034020.KS":("2026-12-30",datetime(2026,12,30,20,0,tzinfo=KST)),
+ "267260.KS":("2026-12-30",datetime(2026,12,30,20,0,tzinfo=KST)),
+ "011200.KS":("2026-12-30",datetime(2026,12,30,20,0,tzinfo=KST)),
+ "KRW-BTC":("2026-12-31",datetime(2027,1,1,0,0,tzinfo=KST)),
+ **{s:("2026-12-31",datetime(2027,1,1,10,0,tzinfo=KST)) for s in ("NVDA","TSLA","AMZN","GOOGL")},
+}
+
+def load_final(payload,raw,now):
+ exact_keys(payload,{"schema_version","verified_at","markets"},"최종 입력")
+ verified=parse_instant(payload["verified_at"],"verified_at",precise=True)
+ if verified>now or now-verified>timedelta(hours=36):
+  raise ValueError("최종 입력 확인 시각이 미래이거나 오래되었습니다.")
+ incoming=payload["markets"]
+ if not isinstance(incoming,dict) or not incoming or not set(incoming)<=set(FINAL_CUTOFFS):
+  raise ValueError("최종 입력에는 검증한 종목만 포함합니다.")
+ quotes={}
+ for symbol,quote in incoming.items():
+  exact_keys(quote,{"price","date","currency","source","as_of","price_type","session","delay","evidence"},symbol)
+  last_day,cutoff=FINAL_CUTOFFS[symbol]
+  if verified<cutoff or quote["date"]!=last_day:
+   raise ValueError(f"{symbol}: 마감 이후의 확인 및 마지막 거래일이 필요합니다.")
+  price=quote["price"]
+  if type(price) not in (int,float) or not math.isfinite(price) or price<=0:
+   raise ValueError(f"{symbol}: 유한한 양수 가격 필요")
+  usd=symbol in ("NVDA","TSLA","AMZN","GOOGL")
+  btc=symbol=="KRW-BTC"
+  if quote["currency"]!=("USD" if usd else "KRW"):
+   raise ValueError(f"{symbol}: 잘못된 통화")
+  src=quote["source"]
+  exact_keys(src,{"name","url"},symbol+" source")
+  if not isinstance(src["name"],str) or not src["name"].strip() or len(src["name"])>100 or not isinstance(src["url"],str) or len(src["url"])>2048:
+   raise ValueError(f"{symbol}: 유효한 출처 필요")
+  url=urlsplit(src["url"])
+  hosts={"api.upbit.com"} if btc else USD_HOSTS if usd else KR_HOSTS
+  if url.scheme!="https" or url.hostname not in hosts or url.username or url.password or url.port not in (None,443):
+   raise ValueError(f"{symbol}: 허용 공개 출처 필요")
+  evidence=quote["evidence"]
+  if not isinstance(evidence,str) or not 10<=len(evidence.strip())<=1500:
+   raise ValueError(f"{symbol}: 최종 실제 체결 근거 필요")
+  minute=btc and quote["price_type"]=="minute_close"
+  if minute:
+   # asOf is the start of the completed last minute candle, not a fabricated trade timestamp.
+   instant=parse_instant(quote["as_of"],symbol)
+   if not MINUTE_QUOTE_TIME.fullmatch(quote["as_of"]) or instant.second or instant.microsecond or instant+timedelta(minutes=1)>cutoff or instant.date().isoformat()!=last_day or quote["session"]!="continuous":
+    raise ValueError("BTC: 자정 이전 마지막 완료 분봉의 시작 시각 필요")
+   query=parse_qs(url.query,keep_blank_values=True)
+   if url.path!="/v1/candles/minutes/1" or query!={"market":["KRW-BTC"],"to":["2026-12-31T15:00:00Z"],"count":["1"]}:
+    raise ValueError("BTC: 자정 직전 공식 분봉 URL 필요")
+   exact_keys(quote["delay"],{"status","minutes"},symbol+" delay")
+   if quote["delay"]!={"status":"unknown","minutes":None}:
+    raise ValueError("BTC: 후행 분봉 확인은 지연시간 미확인")
+   metadata={"asOf":instant.isoformat(timespec="minutes"),"priceType":"minute_close","session":"continuous","delay":quote["delay"],"stale":False}
+  else:
+   if (quote["price_type"],quote["session"])!= (("spot","continuous") if btc else ("last_trade","after")):
+    raise ValueError(f"{symbol}: 마지막 시간외 또는 BTC 실제 현물 체결만 가능")
+   metadata=validate_metadata(quote,symbol,date.fromisoformat(last_day),verified)
+   instant=parse_instant(metadata["asOf"],symbol)
+   if (btc and instant>=cutoff) or (not btc and instant>cutoff):
+    raise ValueError(f"{symbol}: 결산 이후 체결 금지")
+   if not btc:
+    session_start=cutoff-timedelta(hours=4 if usd else 4,minutes=0 if usd else 20)
+    if instant<session_start:
+     raise ValueError(f"{symbol}: 마감일 시간외 세션 체결 필요")
+   if btc:
+    query=parse_qs(url.query,keep_blank_values=True)
+    if url.path!="/v1/trades/ticks" or query.get("market")!=["KRW-BTC"] or query.get("to") not in (["150000"],["15:00:00"]):
+     raise ValueError("BTC: 공식 자정 직전 체결 내역 URL 필요")
+   elif symbol.split(".")[0].lower() not in unquote(url.path+"?"+url.query).lower():
+    raise ValueError(f"{symbol}: 출처 종목 코드 불일치")
+   if not usd and not btc and (url.hostname!="m.stock.naver.com" or parse_qs(url.query).get("domesticStockExchange")!=["NXT"]):
+    raise ValueError(f"{symbol}: NXT 선택된 종목 직접 시세 근거 필요")
+  quotes[symbol]={"price":price,"date":last_day,"currency":quote["currency"],
+    "source":src["name"].strip(),"sourceUrl":src["url"],**metadata,"stale":False,
+    "settled":True,"settlementCutoff":cutoff.isoformat(),"settlementVerifiedAt":verified.isoformat(),"settlementEvidence":evidence.strip()}
+ audit={"path":INPUT_PATH,"sha":hashlib.sha1(b"blob "+str(len(raw)).encode("ascii")+b"\0"+raw).hexdigest(),"verifiedAt":verified.isoformat(),"schemaVersion":3}
+ if os.environ.get("INPUT_COMMIT"):
+  audit["commit"]=os.environ["INPUT_COMMIT"]
+ return quotes,audit
+
+def apply_final(payload,raw,now,check):
+ quotes,audit=load_final(payload,raw,now)
+ prior=read(PRICE,{})
+ hist=read(HISTORY,{"history":[]})
+ if prior.get("mode")!="manual" or not isinstance(prior.get("markets"),dict) or set(prior["markets"])!=set(FINAL_CUTOFFS):
+  raise ValueError("검증된 기존 8종목 스냅샷이 필요합니다.")
+ if not isinstance(hist.get("history"),list) or not all(isinstance(r,dict) for r in hist["history"]):
+  raise ValueError("기존 이력 형식 오류")
+ markets=dict(prior["markets"])
+ if prior.get("locked") and not all(q.get("settled") for q in markets.values()):
+  raise ValueError("기존 최종 잠금 상태를 변경할 수 없습니다.")
+ changed=False
+ for symbol,quote in quotes.items():
+  old=markets[symbol]
+  if old.get("settled"):
+   if any(old.get(k)!=quote.get(k) for k in ("price","date","asOf","priceType","session","settlementCutoff")):
+    raise ValueError(f"{symbol}: 이미 확정된 체결가 변경 금지")
+   continue
+  if old.get("asOf") and parse_instant(quote["asOf"],symbol)<parse_instant(old["asOf"],symbol) and not (quote["priceType"]=="minute_close" and parse_instant(old["asOf"],symbol)<parse_instant(quote["asOf"],symbol)+timedelta(minutes=1)):
+   raise ValueError(f"{symbol}: 기존 체결보다 과거 값으로 최종화 금지")
+  markets[symbol]=quote
+  changed=True
+ if not changed:
+  print("[FINAL] 이미 동일 시세 확정 / 저장 생략")
+  return False
+ if check:
+  print("[FINAL] 검증 완료 / 확인 전용")
+  return True
+ # Cross-year Korean publication still belongs to competition year 2026.
+ day=min(now.date(),date(2026,12,31))
+ return save_snapshot(day,markets,hist,now,audit)
+
 def main(now=None,check=False,input_file=None):
  now=(now or datetime.now(KST)).astimezone(KST)
  audit=None
  if input_file is not None:
+  raw=Path(input_file).read_bytes()
+  if len(raw)<=65536:
+   payload=json.loads(raw.decode("utf-8"),object_pairs_hook=unique_keys)
+   if isinstance(payload,dict) and type(payload.get("schema_version")) is int and payload["schema_version"]==3:
+    return apply_final(payload,raw,now,check)
   day,markets,audit=load_input(Path(input_file),now)
  else:
   day,markets=load_environment(now)
@@ -225,6 +344,10 @@ def main(now=None,check=False,input_file=None):
  if prior.get("locked") is True:
   raise ValueError("최종 결과가 잠겨 있어 수동 입력으로 변경할 수 없습니다.")
  old_markets=prior.get("markets",{})
+ # The ordinary writer cannot replace finalized market prices, even with a newer quote.
+ for symbol,old in old_markets.items():
+  if isinstance(old,dict) and old.get("settled") is True:
+   markets[symbol]=old
  if prior.get("mode")!="demo" and (audit or any(q.get("asOf") for q in old_markets.values() if isinstance(q,dict))):
   previous_verified=(prior.get("manualInput") or {}).get("verifiedAt") or prior.get("updatedAt")
   if previous_verified and parse_instant(previous_verified,"기존 verifiedAt").date()>day:
@@ -288,7 +411,8 @@ def save_snapshot(day,markets,hist,now,audit):
  returns={p:round(roi,6) for p,roi,_ in rows}
  losers=[p for p,_,_ in rows[-3:]]
  updated_at=now.isoformat(timespec="seconds")
- result={"mode":"manual","updatedAt":updated_at,"locked":False,"markets":markets,
+ final=all(q.get("settled") is True for q in markets.values()) and set(markets)==set(FINAL_CUTOFFS)
+ result={"mode":"manual","updatedAt":updated_at,"locked":final,"markets":markets,
    "errors":[],"notes":f"{day.isoformat()} 한국시간 스냅샷입니다. 가격 기준일은 markets.date, v2 실제 시세 시각은 markets.asOf, 확인 시각은 manualInput.verifiedAt, 저장 시각은 updatedAt입니다. 시세 API를 호출하지 않았습니다."}
  if audit:
   result["manualInput"]=audit
@@ -297,11 +421,11 @@ def save_snapshot(day,markets,hist,now,audit):
  recs=[r for r in recs if r.get("day")!=day.isoformat()]
  recs.append({"day":day.isoformat(),"updatedAt":updated_at,
               "priceDates":{symbol:quote["date"] for symbol,quote in markets.items()},"returns":returns,
-              "ranks":ranks,"losers":losers,"final":False})
+              "ranks":ranks,"losers":losers,"final":final})
  if audit:
   recs[-1]["manualInput"]=audit
- if audit and audit.get("schemaVersion")==2:
-  recs[-1]["quotes"]={symbol:{key:quote[key] for key in ("price","date","currency","source","sourceUrl","asOf","priceType","session","delay","stale")} for symbol,quote in markets.items()}
+ if audit and audit.get("schemaVersion") in (2,3):
+  recs[-1]["quotes"]={symbol:{key:quote[key] for key in ("price","date","currency","source","sourceUrl","asOf","priceType","session","delay","stale","settled","settlementCutoff","settlementVerifiedAt","settlementEvidence") if key in quote} for symbol,quote in markets.items()}
  recs.sort(key=lambda r:r.get("day",""))
  write(PRICE,result)
  write(HISTORY,{**hist,"history":recs})
