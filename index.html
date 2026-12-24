@@ -11,15 +11,24 @@
   <script defer src="./assets/details.js?v=all-period-20261206"></script>
   <script defer src="./assets/app.js?v=all-period-20261206"></script>
   <style>
-    /* 결산 시계: 거래일 수와 실제 남은 총 시:분:초를 나란히 표시. */
-    .market-clock{font-variant-numeric:tabular-nums;letter-spacing:.1px;font-size:12px;font-weight:850;border-left:1px solid currentColor;padding-left:7px;opacity:.9;min-width:64px;text-align:center}
+    /* 마감 조건을 각 시장 카드 안에 한눈에 표시한다. */
+    .market-countdowns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;width:min(570px,100%)}
+    .market-day{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:0;padding:7px 8px;text-align:center;white-space:normal}
+    .market-count-label{display:flex;align-items:baseline;justify-content:center;gap:4px;white-space:nowrap}
+    .market-clock{font-variant-numeric:tabular-nums;letter-spacing:.15px;font-size:15px;font-weight:900;white-space:nowrap}
+    .market-deadline{font-size:11px;line-height:1.2;font-weight:800}
+    .market-day .market-condition{font-size:9px;line-height:1.4;color:inherit;opacity:.85;white-space:normal;overflow-wrap:anywhere;font-weight:600}
     .market-btc{background:#fff7e8;border-color:#f4dfb7;color:#805615}
     .market-btc strong{color:#a1660a}
+    #dataStatus{display:none!important}
     @media(max-width:600px){
-      .market-countdowns{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
-      .market-day{flex-wrap:wrap;justify-content:center;gap:3px;padding:5px 3px;min-width:0}
-      .market-day small{font-size:8px}
-      .market-clock{flex-basis:100%;padding-left:0;border-left:0;min-width:0;font-size:12px}
+      .market-countdowns{width:100%;gap:5px}
+      .market-day{gap:3px;padding:6px 3px}
+      .market-count-label{gap:2px;font-size:10px}
+      .market-day .market-count-label small{font-size:8px}
+      .market-clock{font-size:13px}
+      .market-deadline{font-size:10px}
+      .market-day .market-condition{font-size:8px}
     }
   </style>
 </head>
@@ -30,14 +39,23 @@
       <div class="brand-line">
         <div class="brand"><span aria-hidden="true">🍻</span> 술값배틀 <em>2026</em></div>
         <div class="market-countdowns" aria-label="2026년 결산까지 남은 거래일과 실제 시간">
-          <span class="market-day market-us" title="미국 정규장 마감: 한국시간 2027년 1월 1일 오전 6시 · 주말·휴장일 제외 · 총 시간:분:초">
-            🇺🇸 미장 <strong id="usTradingDays">D-계산 중</strong><small>거래일</small><span class="market-clock" id="usTimeLeft">--:--:--</span>
+          <span class="market-day market-us" title="미국 12월 31일 애프터마켓 종료 · 한국시간 1월 1일 오전 10시 · 총 시간:분:초">
+            <span class="market-count-label">🇺🇸 미장 <strong id="usTradingDays">D-계산 중</strong><small>거래일</small></span>
+            <span class="market-clock" id="usTimeLeft">--:--:--</span>
+            <span class="market-deadline">1/1 오전 10:00</span>
+            <small class="market-condition">(미국 12/31 애프터마켓 종료)</small>
           </span>
-          <span class="market-day market-kr" title="한국 정규장 마감: 2026년 12월 30일 오후 3시 30분 · 주말·휴장일 제외 · 총 시간:분:초">
-            🇰🇷 국장 <strong id="krTradingDays">D-계산 중</strong><small>거래일</small><span class="market-clock" id="krTimeLeft">--:--:--</span>
+          <span class="market-day market-kr" title="한국 12월 30일 NXT 애프터마켓 종료 · 총 시간:분:초">
+            <span class="market-count-label">🇰🇷 국장 <strong id="krTradingDays">D-계산 중</strong><small>거래일</small></span>
+            <span class="market-clock" id="krTimeLeft">--:--:--</span>
+            <span class="market-deadline">12/30 오후 8:00</span>
+            <small class="market-condition">(12/30 NXT 애프터마켓 종료)</small>
           </span>
           <span class="market-day market-btc" title="비트코인 대회 마감: 한국시간 2027년 1월 1일 자정 · 휴장 없음 · 총 시간:분:초">
-            ₿ 비트코인 <strong id="btcTradingDays">D-계산 중</strong><small>일</small><span class="market-clock" id="btcTimeLeft">--:--:--</span>
+            <span class="market-count-label">₿ 비트코인 <strong id="btcTradingDays">D-계산 중</strong><small>일</small></span>
+            <span class="market-clock" id="btcTimeLeft">--:--:--</span>
+            <span class="market-deadline">1/1 자정 00:00</span>
+            <small class="market-condition">(업비트 자정 직전 체결가)</small>
           </span>
         </div>
       </div>
@@ -131,8 +149,8 @@
 </dialog>
 
 <script>
-/* 2026년 미장/국장 남은 실제 정규장 거래일 수: 거래소 현지 날짜·시각 기준.
-   오늘 정규장 종료 전이면 오늘 세션을 포함, 종료 후에는 제외.
+/* 2026년 미장/국장 남은 거래일 수(시간외 포함): 거래소 현지 날짜·시각 기준.
+   오늘 애프터마켓 종료 전이면 오늘 세션을 포함, 종료 후에는 제외.
    주말/정규 휴장일을 제외하되 조기 폐장일은 거래일로 셉니다.
    2026년 이후 임시 휴장이 발표되면 아래 달력 보정이 필요합니다. */
 (() => {
@@ -178,7 +196,7 @@
       const weekday = d.getUTCDay();
       const open = weekday !== 0 && weekday !== 6 && !holidays.has(iso);
       if (open) {
-        const closeMinutes = us ? (EARLY_CLOSE_NYSE.has(iso) ? 13*60 : 16*60) : 15*60+30;
+        const closeMinutes = us ? (EARLY_CLOSE_NYSE.has(iso) ? 17*60 : 20*60) : 20*60;
         if (iso !== today.day || today.minutes < closeMinutes) count++;
       }
       d.setUTCDate(d.getUTCDate()+1);
@@ -186,10 +204,10 @@
     return count;
   }
 
-  // 대회 확정 시각(KST). 미장·국장은 실제 정규장 마감, BTC는 사용자 지정 자정.
+  // 대회 확정 시각(KST). 미장·국장은 마지막 애프터마켓 마감, BTC는 사용자 지정 자정.
   const DEADLINES = {
-    us: {at: Date.parse("2027-01-01T06:00:00+09:00"), label: "미장"},
-    kr: {at: Date.parse("2026-12-30T15:30:00+09:00"), label: "국장"},
+    us: {at: Date.parse("2027-01-01T10:00:00+09:00"), label: "미장"},
+    kr: {at: Date.parse("2026-12-30T20:00:00+09:00"), label: "국장"},
     btc: {at: Date.parse("2027-01-01T00:00:00+09:00"), label: "비트코인"}
   };
   function refreshMarketCountdown() {
