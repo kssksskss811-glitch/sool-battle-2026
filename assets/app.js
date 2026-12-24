@@ -55,6 +55,7 @@ function rankMarketDateText(markets){
     return known.every(day=>day===known[0])?short(known[0]):"혼합";
   };
   const btc=markets?.["KRW-BTC"];
+  if(btc?.settled && btc.date)return "미장 "+market(["NVDA","TSLA","AMZN","GOOGL"])+" · 국장 "+market(["034020.KS","267260.KS","011200.KS"])+" · 비트코인 "+short(btc.date);
   const close=btc?.asOf&&btc?.priceType==="spot"
     ? (quoteTimeLabel(btc.asOf).match(/^\d{4}\.\d{2}\.\d{2}/)?.[0]??"")
     : bitcoinCloseLabel(btc?.date);
@@ -81,6 +82,7 @@ function quoteBasisLabel(quote,symbol){
     return "사용자 지정 현재가 · 실제 체결시각·세션 미확인 · 사용자 지정 시각 미기록 · 지정값 기록 "+quoteTimeLabel(custom.recordedAt)+" (체결시각 아님) · 보존 종가 "+custom.referenceClose.date+" "+fmtPrice(custom.referenceClose.price,quote.currency)+" · 이후 거래일의 정규장 종가 반영 시 자동 해제";
   }
   const source=quote.source?" · 출처 "+quote.source:" · 출처 미확인";
+  if(quote.settled)return (quote.priceType==="minute_close"?"최종 체결가 (분봉 시작)":"최종 체결가")+" · "+quoteTimeLabel(quote.asOf)+source;
   if(!quote.asOf){
     const basis=symbol==="KRW-BTC"?"완료 일봉 · 일봉 마감 "+bitcoinCloseLabel(quote.date):"확정 종가 · "+(sourceDayDate(quote.date)?quote.date.replaceAll("-","."):"기준일 미확인");
     return basis+(quote.stale?" · 이전 값 / 확인 필요":"")+source;
@@ -151,7 +153,15 @@ function renderHeader(){
   const cut=ranked.length>=4 && Math.abs((ranked[5]?.roi??1e99)-(ranked[6]?.roi??-1e99))<1e-9;
   const cautions=[];
   if(custom)cautions.push("GOOGL은 사용자 지정 현재가 $291.70으로 평가합니다. 검증된 실시간 체결값이나 종가가 아니며, 저장된 종가·히스토리는 유지됩니다.");
-  if(Object.values(priceData?.markets||{}).some(q=>q.asOf))cautions.push("가격 유형·세션·기준시각이 다를 수 있습니다. 세션 중 순위는 잠정입니다.");
+  const settled=Object.values(priceData?.markets||{}).filter(q=>q.settled===true).length;
+  const final=priceData?.locked===true&&settled===8;
+  $("leaderTitle").innerHTML=final?'<span aria-hidden="true">🏆</span> 최종 수익률 순위':'<span aria-hidden="true">🏆</span> 수익률 랭킹';
+  $("riskTitle").innerHTML=final?'<span aria-hidden="true">🍺</span> 최종 술값 3명':'<span aria-hidden="true">🍺</span> 오늘의 술값 후보 3명';
+  const riskText=$("riskTitle").parentElement.querySelector("p");
+  if(riskText)riskText.textContent=final?"2026년 결산 완료 ㅋㅋ":"지금 종료된다면 계산할 사람들 ㅋㅋ";
+  if(final)cautions.push("8종목 최종 체결가 확정 · 2027년 가격 미반영.");
+  else if(settled)cautions.push("최종 체결가 "+settled+"/8 확정 · 나머지 시세 확인 중.");
+  else if(Object.values(priceData?.markets||{}).some(q=>q.asOf))cautions.push("가격 유형·세션·기준시각이 다를 수 있습니다. 세션 중 순위는 잠정입니다.");
   if(cut)cautions.push("술값 커트라인에 동률이 있습니다. 실제 내기 규칙을 정해야 합니다.");
   $("rankFoot").textContent="수익률 = ("+(custom?"평가 가격":"확인된 가격")+" ÷ 시작 단가 − 1) × 100 · 공동 순위 인정"+(cautions.length?" · "+cautions.join(" "):"");
 }
@@ -207,7 +217,7 @@ function weeklyHistory(){
   }
   return [...grouped.values()]
     .sort((a,b)=>a.sat.localeCompare(b.sat))
-    .map(e=>({...e.record||e.sundayOnly,weekEnd:e.sat,complete:(e.record?.day===e.sat)}))
+    .map(e=>({...e.record||e.sundayOnly,weekEnd:e.sat,complete:(e.record?.day===e.sat||e.record?.final===true)}))
     .filter(e=>e.day);
 }
 function selectHistory(){
@@ -333,7 +343,7 @@ async function loadData(){
     if(!quoteRes.ok)throw Error("prices.json HTTP "+quoteRes.status);
     const price=await quoteRes.json();
     if(!price?.markets)throw Error("가격 JSON 형식 오류");
-    priceData=globalThis.UserPriceOverride?globalThis.UserPriceOverride.apply(price):price;
+    priceData=globalThis.UserPriceOverride&&!Object.values(price.markets).some(q=>q.settled)?globalThis.UserPriceOverride.apply(price):price;
     if(histRes.ok){
       const hist=await histRes.json();
       if(Array.isArray(hist.history))history=hist.history;
@@ -362,6 +372,14 @@ function init(){
   });
   $("share").addEventListener("click",share);
   loadData();
-  setInterval(()=>{if(!document.hidden)loadData();},15*60*1000);
+  // While a cutoff has passed but its final price has not been published, refresh faster.
+  let lastPoll=Date.now();
+  setInterval(()=>{
+    if(document.hidden||priceData?.locked)return;
+    const now=Date.now();
+    const cutoffs=[["2026-12-30T20:00:00+09:00",["034020.KS","267260.KS","011200.KS"]],["2027-01-01T00:00:00+09:00",["KRW-BTC"]],["2027-01-01T10:00:00+09:00",["NVDA","TSLA","AMZN","GOOGL"]]];
+    const waiting=cutoffs.some(([cut,ids])=>now>=Date.parse(cut)&&ids.some(id=>!priceData?.markets?.[id]?.settled));
+    if(waiting||now-lastPoll>=15*60*1000){lastPoll=now;loadData();}
+  },60*1000);
 }
 document.addEventListener("DOMContentLoaded",init);
