@@ -10,6 +10,18 @@
   <link rel="stylesheet" href="./assets/style.css?v=rank-market-dates-20261122-r2">
   <script defer src="./assets/details.js?v=all-period-20261206"></script>
   <script defer src="./assets/app.js?v=all-period-20261206"></script>
+  <style>
+    /* 결산 시계: 거래일 수와 실제 남은 총 시:분:초를 나란히 표시. */
+    .market-clock{font-variant-numeric:tabular-nums;letter-spacing:.1px;font-size:12px;font-weight:850;border-left:1px solid currentColor;padding-left:7px;opacity:.9;min-width:64px;text-align:center}
+    .market-btc{background:#fff7e8;border-color:#f4dfb7;color:#805615}
+    .market-btc strong{color:#a1660a}
+    @media(max-width:600px){
+      .market-countdowns{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+      .market-day{flex-wrap:wrap;justify-content:center;gap:3px;padding:5px 3px;min-width:0}
+      .market-day small{font-size:8px}
+      .market-clock{flex-basis:100%;padding-left:0;border-left:0;min-width:0;font-size:12px}
+    }
+  </style>
 </head>
 <body>
 <div class="app">
@@ -17,12 +29,15 @@
     <div class="header-main">
       <div class="brand-line">
         <div class="brand"><span aria-hidden="true">🍻</span> 술값배틀 <em>2026</em></div>
-        <div class="market-countdowns" aria-label="2026년 결산까지 남은 실제 주식시장 거래일 수">
-          <span class="market-day market-us" title="미국 증시: NYSE 정규장 최종 2026년 12월 31일 · 주말과 휴장일 제외">
-            🇺🇸 미장 <strong id="usTradingDays">D-계산 중</strong><small>거래일</small>
+        <div class="market-countdowns" aria-label="2026년 결산까지 남은 거래일과 실제 시간">
+          <span class="market-day market-us" title="미국 정규장 마감: 한국시간 2027년 1월 1일 오전 6시 · 주말·휴장일 제외 · 총 시간:분:초">
+            🇺🇸 미장 <strong id="usTradingDays">D-계산 중</strong><small>거래일</small><span class="market-clock" id="usTimeLeft">--:--:--</span>
           </span>
-          <span class="market-day market-kr" title="한국 증시: 2026년 마지막 개장일 12월 30일 · 주말과 휴장일 제외">
-            🇰🇷 국장 <strong id="krTradingDays">D-계산 중</strong><small>거래일</small>
+          <span class="market-day market-kr" title="한국 정규장 마감: 2026년 12월 30일 오후 3시 30분 · 주말·휴장일 제외 · 총 시간:분:초">
+            🇰🇷 국장 <strong id="krTradingDays">D-계산 중</strong><small>거래일</small><span class="market-clock" id="krTimeLeft">--:--:--</span>
+          </span>
+          <span class="market-day market-btc" title="비트코인 대회 마감: 한국시간 2027년 1월 1일 자정 · 휴장 없음 · 총 시간:분:초">
+            ₿ 비트코인 <strong id="btcTradingDays">D-계산 중</strong><small>일</small><span class="market-clock" id="btcTimeLeft">--:--:--</span>
           </span>
         </div>
       </div>
@@ -171,18 +186,37 @@
     return count;
   }
 
+  // 대회 확정 시각(KST). 미장·국장은 실제 정규장 마감, BTC는 사용자 지정 자정.
+  const DEADLINES = {
+    us: {at: Date.parse("2027-01-01T06:00:00+09:00"), label: "미장"},
+    kr: {at: Date.parse("2026-12-30T15:30:00+09:00"), label: "국장"},
+    btc: {at: Date.parse("2027-01-01T00:00:00+09:00"), label: "비트코인"}
+  };
   function refreshMarketCountdown() {
     const now = new Date();
-    for (const [id, market] of [["usTradingDays","us"],["krTradingDays","kr"]]) {
-      const el = document.getElementById(id);
-      if (!el) continue;
-      const remaining = countRemainingSessions(now,market);
-      el.textContent = remaining ? `D-${remaining}` : "D-DAY 종료";
-      el.setAttribute("aria-label", `${market === "us" ? "미국" : "한국"} 주식시장 남은 거래일 ${remaining}일`);
+    for (const [market, target] of Object.entries(DEADLINES)) {
+      const count = document.getElementById(market+"TradingDays");
+      const clock = document.getElementById(market+"TimeLeft");
+      const ms = Math.max(0, target.at-now.getTime());
+      const seconds = Math.ceil(ms/1000);
+      const h = Math.floor(seconds/3600);
+      const m = Math.floor(seconds%3600/60);
+      const s = seconds%60;
+      const pad = n => String(n).padStart(2,"0");
+      const remaining = market === "btc" ? Math.ceil(ms/86400000) : countRemainingSessions(now, market);
+      if (count) {
+        count.textContent = remaining ? `D-${remaining}` : "마감";
+        if (count.nextElementSibling) count.nextElementSibling.hidden = !remaining;
+        count.setAttribute("aria-label", `${target.label} 남은 ${market === "btc" ? "날짜" : "거래일"} ${remaining}일`);
+      }
+      if (clock) {
+        clock.textContent = `${pad(h)}:${pad(m)}:${pad(s)}`;
+        clock.setAttribute("aria-label", `${target.label} 마감까지 ${h}시간 ${m}분 ${s}초`);
+      }
     }
   }
   refreshMarketCountdown();
-  setInterval(refreshMarketCountdown, 60000);
+  setInterval(refreshMarketCountdown, 1000);
   window.addEventListener("pageshow", refreshMarketCountdown);
   document.addEventListener("visibilitychange", () => {
     if (!document.hidden) refreshMarketCountdown();
