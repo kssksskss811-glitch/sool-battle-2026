@@ -20,7 +20,9 @@
     .market-day .market-condition{font-size:9px;line-height:1.4;color:inherit;opacity:.85;white-space:normal;overflow-wrap:anywhere;font-weight:600}
     .market-btc{background:#fff7e8;border-color:#f4dfb7;color:#805615}
     .market-btc strong{color:#a1660a}
-    #dataStatus{display:none!important}
+    /* 상태·공유 영역을 접어 빈 줄 없이 랭킹을 바로 배치한다. */
+    .topbar{grid-template-columns:minmax(0,1fr);min-height:0;gap:0}
+    .topbar .header-right{display:none!important}
     @media(max-width:600px){
       .market-countdowns{width:100%;gap:5px}
       .market-day{gap:3px;padding:6px 3px}
