@@ -15185,7 +15185,7 @@
     },
     {
       "day": "2026-12-25",
-      "updatedAt": "2026-12-25T09:11:38+09:00",
+      "updatedAt": "2026-12-25T15:40:29+09:00",
       "priceDates": {
         "NVDA": "2026-12-24",
         "TSLA": "2026-12-24",
@@ -15205,7 +15205,7 @@
         "dongmin": -23.277075,
         "gwangil": -34.982332,
         "jeonguk": -35.141509,
-        "yumin": -50.449102
+        "yumin": -49.82485
       },
       "ranks": {
         "geumseung": 1,
@@ -15226,10 +15226,10 @@
       "final": false,
       "manualInput": {
         "path": "inputs/closing-prices.json",
-        "sha": "a1f34323b69b976c8b5791610c271719dd69a280",
-        "verifiedAt": "2026-12-25T09:11:17.664000+09:00",
+        "sha": "1268a212720d489709ea8db295adc2efde7b9acb",
+        "verifiedAt": "2026-12-25T15:40:10.210000+09:00",
         "schemaVersion": 2,
-        "commit": "ddbe682bcee073c2e7876b6e535b62ae0d8eef3b"
+        "commit": "0059ae872bfee6032a193a7eca22ecf586c871fe"
       },
       "quotes": {
         "NVDA": {
@@ -15293,12 +15293,12 @@
           "stale": false
         },
         "KRW-BTC": {
-          "price": 66200000,
+          "price": 67034000,
           "date": "2026-12-25",
           "currency": "KRW",
           "source": "업비트",
           "sourceUrl": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
-          "asOf": "2026-12-25T09:10:55.516000+09:00",
+          "asOf": "2026-12-25T15:40:04.211000+09:00",
           "priceType": "spot",
           "session": "continuous",
           "delay": {
