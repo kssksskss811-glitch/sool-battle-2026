@@ -1,67 +1,67 @@
 {
   "schema_version": 2,
-  "trade_date": "2026-12-24",
-  "verified_at": "2026-12-24T06:42:06.929Z",
+  "trade_date": "2026-12-25",
+  "verified_at": "2026-12-25T00:11:17.664Z",
   "markets": {
     "NVDA": {
-      "price": 140.35,
+      "price": 141.83,
       "date": "2026-12-24",
       "currency": "USD",
       "source": {
-        "name": "Yahoo Finance",
+        "name": "Yahoo Finance · Dec 24 regular close",
         "url": "https://finance.yahoo.com/quote/NVDA/"
       },
-      "as_of": "2026-12-24T01:39:06-05:00",
-      "price_type": "last_trade",
-      "session": "day",
+      "as_of": "2026-12-24T13:00:00-05:00",
+      "price_type": "previous_close",
+      "session": "regular",
       "delay": {
         "status": "realtime",
         "minutes": 0
       }
     },
     "TSLA": {
-      "price": 395.16,
+      "price": 393.52,
       "date": "2026-12-24",
       "currency": "USD",
       "source": {
-        "name": "Yahoo Finance",
+        "name": "Yahoo Finance · Dec 24 regular close",
         "url": "https://finance.yahoo.com/quote/TSLA/"
       },
-      "as_of": "2026-12-24T01:37:54-05:00",
-      "price_type": "last_trade",
-      "session": "day",
+      "as_of": "2026-12-24T13:00:00-05:00",
+      "price_type": "previous_close",
+      "session": "regular",
       "delay": {
         "status": "realtime",
         "minutes": 0
       }
     },
     "AMZN": {
-      "price": 274.27,
+      "price": 274.21,
       "date": "2026-12-24",
       "currency": "USD",
       "source": {
-        "name": "Yahoo Finance",
+        "name": "Yahoo Finance · Dec 24 regular close",
         "url": "https://finance.yahoo.com/quote/AMZN/"
       },
-      "as_of": "2026-12-24T01:38:55-05:00",
-      "price_type": "last_trade",
-      "session": "day",
+      "as_of": "2026-12-24T13:00:01-05:00",
+      "price_type": "previous_close",
+      "session": "regular",
       "delay": {
         "status": "realtime",
         "minutes": 0
       }
     },
     "GOOGL": {
-      "price": 289.34,
+      "price": 292.91,
       "date": "2026-12-24",
       "currency": "USD",
       "source": {
-        "name": "Yahoo Finance",
+        "name": "Yahoo Finance · Dec 24 regular close",
         "url": "https://finance.yahoo.com/quote/GOOGL/"
       },
-      "as_of": "2026-12-24T01:36:07-05:00",
-      "price_type": "last_trade",
-      "session": "day",
+      "as_of": "2026-12-24T13:00:01-05:00",
+      "price_type": "previous_close",
+      "session": "regular",
       "delay": {
         "status": "realtime",
         "minutes": 0
@@ -116,14 +116,14 @@
       }
     },
     "KRW-BTC": {
-      "price": 64648000,
-      "date": "2026-12-24",
+      "price": 66200000,
+      "date": "2026-12-25",
       "currency": "KRW",
       "source": {
         "name": "업비트",
         "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC"
       },
-      "as_of": "2026-12-24T06:41:29.576Z",
+      "as_of": "2026-12-25T00:10:55.516Z",
       "price_type": "spot",
       "session": "continuous",
       "delay": {
