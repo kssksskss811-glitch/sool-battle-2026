@@ -1,6 +1,6 @@
 {
   "mode": "manual",
-  "updatedAt": "2026-12-26T15:40:33+09:00",
+  "updatedAt": "2026-12-27T09:15:36+09:00",
   "locked": false,
   "markets": {
     "NVDA": {
@@ -64,13 +64,13 @@
       }
     },
     "KRW-BTC": {
-      "price": 66130000,
-      "date": "2026-12-26",
+      "price": 66753000,
+      "date": "2026-12-27",
       "currency": "KRW",
       "source": "업비트",
       "sourceUrl": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
       "stale": false,
-      "asOf": "2026-12-26T15:40:05.108000+09:00",
+      "asOf": "2026-12-27T09:14:00.730000+09:00",
       "priceType": "spot",
       "session": "continuous",
       "delay": {
@@ -125,12 +125,12 @@
     }
   },
   "errors": [],
-  "notes": "2026-12-26 한국시간 스냅샷입니다. 가격 기준일은 markets.date, v2 실제 시세 시각은 markets.asOf, 확인 시각은 manualInput.verifiedAt, 저장 시각은 updatedAt입니다. 시세 API를 호출하지 않았습니다.",
+  "notes": "2026-12-27 한국시간 스냅샷입니다. 가격 기준일은 markets.date, v2 실제 시세 시각은 markets.asOf, 확인 시각은 manualInput.verifiedAt, 저장 시각은 updatedAt입니다. 시세 API를 호출하지 않았습니다.",
   "manualInput": {
     "path": "inputs/closing-prices.json",
-    "sha": "9ad54f5178a0d24f42a1fcb7756ab4b5ba0f616d",
-    "verifiedAt": "2026-12-26T15:40:09+09:00",
+    "sha": "f8318e5f700e6233fe9fccd14fbef1bbf1bc25b3",
+    "verifiedAt": "2026-12-27T09:15:18.615000+09:00",
     "schemaVersion": 2,
-    "commit": "dcd3de149594539f2b6ac198a5909a203baeeceb"
+    "commit": "05a1fbef92dff27b85c32a1de7e3c4a0ffa0352a"
   }
 }
