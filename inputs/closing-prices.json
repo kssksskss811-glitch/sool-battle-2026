@@ -1,129 +1,129 @@
 {
   "schema_version": 2,
   "trade_date": "2026-12-28",
-  "verified_at": "2026-12-28T00:14:56.540Z",
+  "verified_at": "2026-12-28T06:45:11+00:00",
   "markets": {
     "NVDA": {
-      "price": 141.83,
-      "date": "2026-12-24",
+      "price": 138.51,
+      "date": "2026-12-28",
       "currency": "USD",
       "source": {
-        "name": "Yahoo Finance · Dec 24 regular close",
+        "name": "Yahoo Finance · BOATS Overnight",
         "url": "https://finance.yahoo.com/quote/NVDA/"
       },
-      "as_of": "2026-12-24T13:00:00-05:00",
-      "price_type": "previous_close",
-      "session": "regular",
+      "as_of": "2026-12-28T01:43:33-05:00",
+      "price_type": "last_trade",
+      "session": "day",
       "delay": {
         "status": "realtime",
         "minutes": 0
       }
     },
     "TSLA": {
-      "price": 393.52,
-      "date": "2026-12-24",
+      "price": 388.05,
+      "date": "2026-12-28",
       "currency": "USD",
       "source": {
-        "name": "Yahoo Finance · Dec 24 regular close",
+        "name": "Yahoo Finance · BOATS Overnight",
         "url": "https://finance.yahoo.com/quote/TSLA/"
       },
-      "as_of": "2026-12-24T13:00:00-05:00",
-      "price_type": "previous_close",
-      "session": "regular",
+      "as_of": "2026-12-28T01:43:24-05:00",
+      "price_type": "last_trade",
+      "session": "day",
       "delay": {
         "status": "realtime",
         "minutes": 0
       }
     },
     "AMZN": {
-      "price": 274.21,
-      "date": "2026-12-24",
+      "price": 272.77,
+      "date": "2026-12-28",
       "currency": "USD",
       "source": {
-        "name": "Yahoo Finance · Dec 24 regular close",
+        "name": "Yahoo Finance · BOATS Overnight",
         "url": "https://finance.yahoo.com/quote/AMZN/"
       },
-      "as_of": "2026-12-24T13:00:01-05:00",
-      "price_type": "previous_close",
-      "session": "regular",
+      "as_of": "2026-12-28T01:43:28-05:00",
+      "price_type": "last_trade",
+      "session": "day",
       "delay": {
         "status": "realtime",
         "minutes": 0
       }
     },
     "GOOGL": {
-      "price": 292.91,
-      "date": "2026-12-24",
+      "price": 290.13,
+      "date": "2026-12-28",
       "currency": "USD",
       "source": {
-        "name": "Yahoo Finance · Dec 24 regular close",
+        "name": "Yahoo Finance · BOATS Overnight",
         "url": "https://finance.yahoo.com/quote/GOOGL/"
       },
-      "as_of": "2026-12-24T13:00:01-05:00",
-      "price_type": "previous_close",
-      "session": "regular",
+      "as_of": "2026-12-28T01:43:05-05:00",
+      "price_type": "last_trade",
+      "session": "day",
       "delay": {
         "status": "realtime",
         "minutes": 0
       }
     },
     "034020.KS": {
-      "price": 54300,
+      "price": 53300,
       "date": "2026-12-28",
       "currency": "KRW",
       "source": {
         "name": "네이버페이 증권 · NXT",
         "url": "https://m.stock.naver.com/domestic/stock/034020/price?domesticStockExchange=NXT"
       },
-      "as_of": "2026-12-28T09:14+09:00",
+      "as_of": "2026-12-28T15:44+09:00",
       "price_type": "last_trade",
-      "session": "regular",
+      "session": "after",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "267260.KS": {
-      "price": 547000,
+      "price": 539000,
       "date": "2026-12-28",
       "currency": "KRW",
       "source": {
         "name": "네이버페이 증권 · NXT",
         "url": "https://m.stock.naver.com/domestic/stock/267260/price?domesticStockExchange=NXT"
       },
-      "as_of": "2026-12-28T09:14+09:00",
+      "as_of": "2026-12-28T15:44+09:00",
       "price_type": "last_trade",
-      "session": "regular",
+      "session": "after",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "011200.KS": {
-      "price": 23550,
+      "price": 23600,
       "date": "2026-12-28",
       "currency": "KRW",
       "source": {
         "name": "네이버페이 증권 · NXT",
         "url": "https://m.stock.naver.com/domestic/stock/011200/price?domesticStockExchange=NXT"
       },
-      "as_of": "2026-12-28T09:14+09:00",
+      "as_of": "2026-12-28T15:44+09:00",
       "price_type": "last_trade",
-      "session": "regular",
+      "session": "after",
       "delay": {
         "status": "unknown",
         "minutes": null
       }
     },
     "KRW-BTC": {
-      "price": 66116000,
+      "price": 65056000,
       "date": "2026-12-28",
       "currency": "KRW",
       "source": {
         "name": "업비트",
         "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC"
       },
-      "as_of": "2026-12-28T00:13:52.307Z",
+      "as_of": "2026-12-28T06:41:45.853Z",
       "price_type": "spot",
       "session": "continuous",
       "delay": {
