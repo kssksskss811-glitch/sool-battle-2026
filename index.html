@@ -40,7 +40,7 @@
     <div class="header-main">
       <div class="brand-line">
         <div class="brand"><span aria-hidden="true">🍻</span> 술값배틀 <em>2026</em></div>
-        <div class="market-countdowns" aria-label="2026년 결산까지 남은 거래일과 실제 시간">
+        <div class="market-countdowns" aria-label="2026년 마지막 거래일까지 D-day와 마감까지 실제 시간">
           <span class="market-day market-us" title="미국 12월 31일 애프터마켓 종료 · 한국시간 1월 1일 오전 10시 · 총 시간:분:초">
             <span class="market-count-label">🇺🇸 미장 <strong id="usTradingDays">D-계산 중</strong><small>거래일</small></span>
             <span class="market-clock" id="usTimeLeft">--:--:--</span>
@@ -151,67 +151,24 @@
 </dialog>
 
 <script>
-/* 2026년 미장/국장 남은 거래일 수(시간외 포함): 거래소 현지 날짜·시각 기준.
-   오늘 애프터마켓 종료 전이면 오늘 세션을 포함, 종료 후에는 제외.
-   주말/정규 휴장일을 제외하되 조기 폐장일은 거래일로 셉니다.
-   2026년 이후 임시 휴장이 발표되면 아래 달력 보정이 필요합니다. */
+/* 마지막 거래일 기준 D-day(거래소 현지 날짜)와 정확한 KST 마감 시각을 별도로 표시한다.
+   비트코인은 12/31 24:00 KST 마감이므로 12/31을 D-DAY로 표시한다. */
 (() => {
   "use strict";
-  const NYSE_HOLIDAYS = new Set([
-    "2026-01-01","2026-01-19","2026-02-16","2026-04-03",
-    "2026-05-25","2026-06-19","2026-07-03","2026-09-07",
-    "2026-11-26","2026-12-25"
-  ]);
-  const KRX_HOLIDAYS = new Set([
-    "2026-01-01","2026-02-16","2026-02-17","2026-02-18",
-    "2026-03-02","2026-05-01","2026-05-05","2026-05-25",
-    "2026-06-03","2026-07-17","2026-08-17",
-    "2026-09-24","2026-09-25","2026-10-05","2026-10-09",
-    "2026-12-25","2026-12-31"
-  ]);
-  const EARLY_CLOSE_NYSE = new Set(["2026-11-27","2026-12-24"]);
-
-  function localClock(now, timeZone) {
-    const pieces = new Intl.DateTimeFormat("en-US", {
-      timeZone, year:"numeric", month:"2-digit", day:"2-digit",
-      hour:"2-digit", minute:"2-digit", hourCycle:"h23"
-    }).formatToParts(now);
-    const fields = {};
-    for (const p of pieces) if (p.type !== "literal") fields[p.type] = p.value;
-    return {day:`${fields.year}-${fields.month}-${fields.day}`,
-      minutes:Number(fields.hour)*60+Number(fields.minute)};
-  }
-
-  function countRemainingSessions(now, market) {
-    const us = market === "us";
-    const zone = us ? "America/New_York" : "Asia/Seoul";
-    const today = localClock(now, zone);
-    const endDay = us ? "2026-12-31" : "2026-12-30";
-    const holidays = us ? NYSE_HOLIDAYS : KRX_HOLIDAYS;
-    if (today.day > endDay) return 0;
-    // UTC의 정오를 이용해 날짜만 세므로 브라우저 지역·서머타임에 영향을 받지 않습니다.
-    let d = new Date(today.day+"T12:00:00Z");
-    const end = new Date(endDay+"T12:00:00Z");
-    let count = 0;
-    while (d <= end) {
-      const iso = d.toISOString().slice(0, 10);
-      const weekday = d.getUTCDay();
-      const open = weekday !== 0 && weekday !== 6 && !holidays.has(iso);
-      if (open) {
-        const closeMinutes = us ? (EARLY_CLOSE_NYSE.has(iso) ? 17*60 : 20*60) : 20*60;
-        if (iso !== today.day || today.minutes < closeMinutes) count++;
-      }
-      d.setUTCDate(d.getUTCDate()+1);
-    }
-    return count;
-  }
-
-  // 대회 확정 시각(KST). 미장·국장은 마지막 애프터마켓 마감, BTC는 사용자 지정 자정.
   const DEADLINES = {
-    us: {at: Date.parse("2027-01-01T10:00:00+09:00"), label: "미장"},
-    kr: {at: Date.parse("2026-12-30T20:00:00+09:00"), label: "국장"},
-    btc: {at: Date.parse("2027-01-01T00:00:00+09:00"), label: "비트코인"}
+    us: {at: Date.parse("2027-01-01T10:00:00+09:00"), day:"2026-12-31", zone:"America/New_York", label:"미장"},
+    kr: {at: Date.parse("2026-12-30T20:00:00+09:00"), day:"2026-12-30", zone:"Asia/Seoul", label:"국장"},
+    btc: {at: Date.parse("2027-01-01T00:00:00+09:00"), day:"2026-12-31", zone:"Asia/Seoul", label:"비트코인"}
   };
+  function calendarDay(now, zone) {
+    const p = new Intl.DateTimeFormat("en-US", {timeZone:zone,year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(now);
+    const f = Object.fromEntries(p.filter(x=>x.type!=="literal").map(x=>[x.type,x.value]));
+    return `${f.year}-${f.month}-${f.day}`;
+  }
+  function daysUntilFinal(now,target) {
+    return Math.max(0,(Date.parse(target.day+"T00:00:00Z")-Date.parse(calendarDay(now,target.zone)+"T00:00:00Z"))/86400000);
+  }
+
   function refreshMarketCountdown() {
     const now = new Date();
     for (const [market, target] of Object.entries(DEADLINES)) {
@@ -223,11 +180,11 @@
       const m = Math.floor(seconds%3600/60);
       const s = seconds%60;
       const pad = n => String(n).padStart(2,"0");
-      const remaining = market === "btc" ? Math.ceil(ms/86400000) : countRemainingSessions(now, market);
+      const remaining = daysUntilFinal(now,target);
       if (count) {
-        count.textContent = remaining ? `D-${remaining}` : "마감";
-        if (count.nextElementSibling) count.nextElementSibling.hidden = !remaining;
-        count.setAttribute("aria-label", `${target.label} 남은 ${market === "btc" ? "날짜" : "거래일"} ${remaining}일`);
+        count.textContent = ms === 0 ? "마감" : remaining === 0 ? "D-DAY" : `D-${remaining}`;
+        if (count.nextElementSibling) count.nextElementSibling.hidden = true;
+        count.setAttribute("aria-label", ms === 0 ? `${target.label} 마감` : remaining === 0 ? `${target.label} 마지막 거래일 오늘` : `${target.label} 마지막 거래일까지 ${remaining}일`);
       }
       if (clock) {
         clock.textContent = `${pad(h)}:${pad(m)}:${pad(s)}`;
