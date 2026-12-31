@@ -16223,12 +16223,12 @@
     },
     {
       "day": "2026-12-31",
-      "updatedAt": "2026-12-31T09:16:24+09:00",
+      "updatedAt": "2026-12-31T15:43:01+09:00",
       "priceDates": {
-        "NVDA": "2026-12-30",
-        "TSLA": "2026-12-30",
-        "AMZN": "2026-12-30",
-        "GOOGL": "2026-12-30",
+        "NVDA": "2026-12-31",
+        "TSLA": "2026-12-31",
+        "AMZN": "2026-12-31",
+        "GOOGL": "2026-12-31",
         "KRW-BTC": "2026-12-31",
         "034020.KS": "2026-12-30",
         "267260.KS": "2026-12-30",
@@ -16236,14 +16236,14 @@
       },
       "returns": {
         "geumseung": 22.693267,
-        "ojing": 9.902952,
-        "seongsu": -13.110112,
-        "bitna": -14.17354,
-        "eunji": -26.533593,
-        "dongmin": -26.533593,
+        "ojing": 9.490497,
+        "seongsu": -13.157303,
+        "bitna": -14.538759,
+        "eunji": -26.338851,
+        "dongmin": -26.338851,
         "gwangil": -32.391048,
         "jeonguk": -33.84434,
-        "yumin": -49.649701
+        "yumin": -48.649701
       },
       "ranks": {
         "geumseung": 1,
@@ -16264,21 +16264,21 @@
       "final": false,
       "manualInput": {
         "path": "inputs/closing-prices.json",
-        "sha": "13d61b305a2f9537ed3ef09975908eaa4df4ab1b",
-        "verifiedAt": "2026-12-31T09:15:41+09:00",
+        "sha": "1bde050cf5c0d3d6d21267d054daa4fb9b1945c0",
+        "verifiedAt": "2026-12-31T15:42:33+09:00",
         "schemaVersion": 2,
-        "commit": "ed185d8ed67f7b2a9374c824271f6724689d9ee5"
+        "commit": "3f80d7e284c492069cc579db177e6104c82480e9"
       },
       "quotes": {
         "NVDA": {
-          "price": 135.81,
-          "date": "2026-12-30",
+          "price": 136.17,
+          "date": "2026-12-31",
           "currency": "USD",
-          "source": "Yahoo Finance · After Hours",
+          "source": "Yahoo Finance · BOATS Overnight",
           "sourceUrl": "https://finance.yahoo.com/quote/NVDA/",
-          "asOf": "2026-12-31T09:12:16+09:00",
+          "asOf": "2026-12-31T15:41:23+09:00",
           "priceType": "last_trade",
-          "session": "after",
+          "session": "day",
           "delay": {
             "status": "realtime",
             "minutes": 0
@@ -16286,14 +16286,14 @@
           "stale": false
         },
         "TSLA": {
-          "price": 386.66,
-          "date": "2026-12-30",
+          "price": 386.45,
+          "date": "2026-12-31",
           "currency": "USD",
-          "source": "Yahoo Finance · After Hours",
+          "source": "Yahoo Finance · BOATS Overnight",
           "sourceUrl": "https://finance.yahoo.com/quote/TSLA/",
-          "asOf": "2026-12-31T09:11:48+09:00",
+          "asOf": "2026-12-31T15:40:42+09:00",
           "priceType": "last_trade",
-          "session": "after",
+          "session": "day",
           "delay": {
             "status": "realtime",
             "minutes": 0
@@ -16301,14 +16301,14 @@
           "stale": false
         },
         "AMZN": {
-          "price": 271.79,
-          "date": "2026-12-30",
+          "price": 270.77,
+          "date": "2026-12-31",
           "currency": "USD",
-          "source": "Yahoo Finance · After Hours",
+          "source": "Yahoo Finance · BOATS Overnight",
           "sourceUrl": "https://finance.yahoo.com/quote/AMZN/",
-          "asOf": "2026-12-31T09:07:01+09:00",
+          "asOf": "2026-12-31T15:37:10+09:00",
           "priceType": "last_trade",
-          "session": "after",
+          "session": "day",
           "delay": {
             "status": "realtime",
             "minutes": 0
@@ -16316,14 +16316,14 @@
           "stale": false
         },
         "GOOGL": {
-          "price": 282,
-          "date": "2026-12-30",
+          "price": 280.8,
+          "date": "2026-12-31",
           "currency": "USD",
-          "source": "Yahoo Finance · After Hours",
+          "source": "Yahoo Finance · BOATS Overnight",
           "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/",
-          "asOf": "2026-12-31T09:09:04+09:00",
+          "asOf": "2026-12-31T15:38:46+09:00",
           "priceType": "last_trade",
-          "session": "after",
+          "session": "day",
           "delay": {
             "status": "realtime",
             "minutes": 0
@@ -16331,12 +16331,12 @@
           "stale": false
         },
         "KRW-BTC": {
-          "price": 67268000,
+          "price": 68604000,
           "date": "2026-12-31",
           "currency": "KRW",
           "source": "업비트",
           "sourceUrl": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
-          "asOf": "2026-12-31T09:13:08.897000+09:00",
+          "asOf": "2026-12-31T15:41:34.597000+09:00",
           "priceType": "spot",
           "session": "continuous",
           "delay": {
