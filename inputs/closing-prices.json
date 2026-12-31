@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "trade_date": "2026-12-31",
-  "verified_at": "2026-12-31T09:15:41+09:00",
+  "verified_at": "2026-12-31T15:42:33+09:00",
   "markets": {
     "034020.KS": {
       "price": 56100,
@@ -52,78 +52,78 @@
       }
     },
     "NVDA": {
-      "price": 135.81,
-      "date": "2026-12-30",
+      "price": 136.17,
+      "date": "2026-12-31",
       "currency": "USD",
       "source": {
-        "name": "Yahoo Finance · After Hours",
+        "name": "Yahoo Finance · BOATS Overnight",
         "url": "https://finance.yahoo.com/quote/NVDA/"
       },
-      "as_of": "2026-12-30T19:12:16-05:00",
+      "as_of": "2026-12-31T01:41:23-05:00",
       "price_type": "last_trade",
-      "session": "after",
+      "session": "day",
       "delay": {
         "status": "realtime",
         "minutes": 0
       }
     },
     "TSLA": {
-      "price": 386.66,
-      "date": "2026-12-30",
+      "price": 386.45,
+      "date": "2026-12-31",
       "currency": "USD",
       "source": {
-        "name": "Yahoo Finance · After Hours",
+        "name": "Yahoo Finance · BOATS Overnight",
         "url": "https://finance.yahoo.com/quote/TSLA/"
       },
-      "as_of": "2026-12-30T19:11:48-05:00",
+      "as_of": "2026-12-31T01:40:42-05:00",
       "price_type": "last_trade",
-      "session": "after",
+      "session": "day",
       "delay": {
         "status": "realtime",
         "minutes": 0
       }
     },
     "AMZN": {
-      "price": 271.79,
-      "date": "2026-12-30",
+      "price": 270.77,
+      "date": "2026-12-31",
       "currency": "USD",
       "source": {
-        "name": "Yahoo Finance · After Hours",
+        "name": "Yahoo Finance · BOATS Overnight",
         "url": "https://finance.yahoo.com/quote/AMZN/"
       },
-      "as_of": "2026-12-30T19:07:01-05:00",
+      "as_of": "2026-12-31T01:37:10-05:00",
       "price_type": "last_trade",
-      "session": "after",
+      "session": "day",
       "delay": {
         "status": "realtime",
         "minutes": 0
       }
     },
     "GOOGL": {
-      "price": 282,
-      "date": "2026-12-30",
+      "price": 280.8,
+      "date": "2026-12-31",
       "currency": "USD",
       "source": {
-        "name": "Yahoo Finance · After Hours",
+        "name": "Yahoo Finance · BOATS Overnight",
         "url": "https://finance.yahoo.com/quote/GOOGL/"
       },
-      "as_of": "2026-12-30T19:09:04-05:00",
+      "as_of": "2026-12-31T01:38:46-05:00",
       "price_type": "last_trade",
-      "session": "after",
+      "session": "day",
       "delay": {
         "status": "realtime",
         "minutes": 0
       }
     },
     "KRW-BTC": {
-      "price": 67268000,
+      "price": 68604000,
       "date": "2026-12-31",
       "currency": "KRW",
       "source": {
         "name": "업비트",
         "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC"
       },
-      "as_of": "2026-12-31T09:13:08.897+09:00",
+      "as_of": "2026-12-31T15:41:34.597+09:00",
       "price_type": "spot",
       "session": "continuous",
       "delay": {
