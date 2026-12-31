@@ -16220,6 +16220,189 @@
           "settlementEvidence": "2026-12-30 NPay 애프터마켓 마감 및 NXT 1분 차트 마지막 19:59 KST 분봉 종가 24,600원 확인(초 단위 미제공). https://m.stock.naver.com/fchart/domestic/stock/011200?exchangeCode=nxt ; NXT 공식 정규시장 거래현황 20:05 기준(20분 지연), 가격 일치 및 거래량 651,434주. https://www.nextrade.co.kr/menu/transactionStatusMain/menuList.do ; 20:27–20:28 KST 확인. NPay 일별시세와 헤더 불일치는 공식 NXT 및 마지막 분봉이 24,600원 일치하여 해소."
         }
       }
+    },
+    {
+      "day": "2026-12-31",
+      "updatedAt": "2026-12-31T09:16:24+09:00",
+      "priceDates": {
+        "NVDA": "2026-12-30",
+        "TSLA": "2026-12-30",
+        "AMZN": "2026-12-30",
+        "GOOGL": "2026-12-30",
+        "KRW-BTC": "2026-12-31",
+        "034020.KS": "2026-12-30",
+        "267260.KS": "2026-12-30",
+        "011200.KS": "2026-12-30"
+      },
+      "returns": {
+        "geumseung": 22.693267,
+        "ojing": 9.902952,
+        "seongsu": -13.110112,
+        "bitna": -14.17354,
+        "eunji": -26.533593,
+        "dongmin": -26.533593,
+        "gwangil": -32.391048,
+        "jeonguk": -33.84434,
+        "yumin": -49.649701
+      },
+      "ranks": {
+        "geumseung": 1,
+        "ojing": 2,
+        "seongsu": 3,
+        "bitna": 4,
+        "eunji": 5,
+        "dongmin": 5,
+        "gwangil": 7,
+        "jeonguk": 8,
+        "yumin": 9
+      },
+      "losers": [
+        "gwangil",
+        "jeonguk",
+        "yumin"
+      ],
+      "final": false,
+      "manualInput": {
+        "path": "inputs/closing-prices.json",
+        "sha": "13d61b305a2f9537ed3ef09975908eaa4df4ab1b",
+        "verifiedAt": "2026-12-31T09:15:41+09:00",
+        "schemaVersion": 2,
+        "commit": "ed185d8ed67f7b2a9374c824271f6724689d9ee5"
+      },
+      "quotes": {
+        "NVDA": {
+          "price": 135.81,
+          "date": "2026-12-30",
+          "currency": "USD",
+          "source": "Yahoo Finance · After Hours",
+          "sourceUrl": "https://finance.yahoo.com/quote/NVDA/",
+          "asOf": "2026-12-31T09:12:16+09:00",
+          "priceType": "last_trade",
+          "session": "after",
+          "delay": {
+            "status": "realtime",
+            "minutes": 0
+          },
+          "stale": false
+        },
+        "TSLA": {
+          "price": 386.66,
+          "date": "2026-12-30",
+          "currency": "USD",
+          "source": "Yahoo Finance · After Hours",
+          "sourceUrl": "https://finance.yahoo.com/quote/TSLA/",
+          "asOf": "2026-12-31T09:11:48+09:00",
+          "priceType": "last_trade",
+          "session": "after",
+          "delay": {
+            "status": "realtime",
+            "minutes": 0
+          },
+          "stale": false
+        },
+        "AMZN": {
+          "price": 271.79,
+          "date": "2026-12-30",
+          "currency": "USD",
+          "source": "Yahoo Finance · After Hours",
+          "sourceUrl": "https://finance.yahoo.com/quote/AMZN/",
+          "asOf": "2026-12-31T09:07:01+09:00",
+          "priceType": "last_trade",
+          "session": "after",
+          "delay": {
+            "status": "realtime",
+            "minutes": 0
+          },
+          "stale": false
+        },
+        "GOOGL": {
+          "price": 282,
+          "date": "2026-12-30",
+          "currency": "USD",
+          "source": "Yahoo Finance · After Hours",
+          "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/",
+          "asOf": "2026-12-31T09:09:04+09:00",
+          "priceType": "last_trade",
+          "session": "after",
+          "delay": {
+            "status": "realtime",
+            "minutes": 0
+          },
+          "stale": false
+        },
+        "KRW-BTC": {
+          "price": 67268000,
+          "date": "2026-12-31",
+          "currency": "KRW",
+          "source": "업비트",
+          "sourceUrl": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
+          "asOf": "2026-12-31T09:13:08.897000+09:00",
+          "priceType": "spot",
+          "session": "continuous",
+          "delay": {
+            "status": "realtime",
+            "minutes": 0
+          },
+          "stale": false
+        },
+        "034020.KS": {
+          "price": 56100,
+          "date": "2026-12-30",
+          "currency": "KRW",
+          "source": "네이버페이 증권 · NXT 애프터마켓",
+          "sourceUrl": "https://m.stock.naver.com/domestic/stock/034020/price?domesticStockExchange=NXT",
+          "asOf": "2026-12-30T19:59+09:00",
+          "priceType": "last_trade",
+          "session": "after",
+          "delay": {
+            "status": "unknown",
+            "minutes": null
+          },
+          "stale": false,
+          "settled": true,
+          "settlementCutoff": "2026-12-30T20:00:00+09:00",
+          "settlementVerifiedAt": "2026-12-30T20:28:56+09:00",
+          "settlementEvidence": "2026-12-30 NPay 애프터마켓 마감 및 NXT 1분 차트 마지막 19:59 KST 분봉 종가 56,100원 확인(초 단위 미제공). https://m.stock.naver.com/fchart/domestic/stock/034020?exchangeCode=nxt ; NXT 공식 정규시장 거래현황 20:05 기준(20분 지연), 가격 일치 및 거래량 1,241,487주. https://www.nextrade.co.kr/menu/transactionStatusMain/menuList.do ; 20:27–20:28 KST 확인."
+        },
+        "267260.KS": {
+          "price": 574000,
+          "date": "2026-12-30",
+          "currency": "KRW",
+          "source": "네이버페이 증권 · NXT 애프터마켓",
+          "sourceUrl": "https://m.stock.naver.com/domestic/stock/267260/price?domesticStockExchange=NXT",
+          "asOf": "2026-12-30T19:59+09:00",
+          "priceType": "last_trade",
+          "session": "after",
+          "delay": {
+            "status": "unknown",
+            "minutes": null
+          },
+          "stale": false,
+          "settled": true,
+          "settlementCutoff": "2026-12-30T20:00:00+09:00",
+          "settlementVerifiedAt": "2026-12-30T20:28:56+09:00",
+          "settlementEvidence": "2026-12-30 NPay 애프터마켓 마감 및 NXT 1분 차트 마지막 19:59 KST 분봉 종가 574,000원 확인(초 단위 미제공). https://m.stock.naver.com/fchart/domestic/stock/267260?exchangeCode=nxt ; NXT 공식 정규시장 거래현황 20:05 기준(20분 지연), 가격 일치 및 거래량 37,143주. https://www.nextrade.co.kr/menu/transactionStatusMain/menuList.do ; 20:27–20:28 KST 확인."
+        },
+        "011200.KS": {
+          "price": 24600,
+          "date": "2026-12-30",
+          "currency": "KRW",
+          "source": "네이버페이 증권 · NXT 애프터마켓",
+          "sourceUrl": "https://m.stock.naver.com/domestic/stock/011200/price?domesticStockExchange=NXT",
+          "asOf": "2026-12-30T19:59+09:00",
+          "priceType": "last_trade",
+          "session": "after",
+          "delay": {
+            "status": "unknown",
+            "minutes": null
+          },
+          "stale": false,
+          "settled": true,
+          "settlementCutoff": "2026-12-30T20:00:00+09:00",
+          "settlementVerifiedAt": "2026-12-30T20:28:56+09:00",
+          "settlementEvidence": "2026-12-30 NPay 애프터마켓 마감 및 NXT 1분 차트 마지막 19:59 KST 분봉 종가 24,600원 확인(초 단위 미제공). https://m.stock.naver.com/fchart/domestic/stock/011200?exchangeCode=nxt ; NXT 공식 정규시장 거래현황 20:05 기준(20분 지연), 가격 일치 및 거래량 651,434주. https://www.nextrade.co.kr/menu/transactionStatusMain/menuList.do ; 20:27–20:28 KST 확인. NPay 일별시세와 헤더 불일치는 공식 NXT 및 마지막 분봉이 24,600원 일치하여 해소."
+        }
+      }
     }
   ]
 }
