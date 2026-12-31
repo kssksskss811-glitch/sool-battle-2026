@@ -16223,7 +16223,7 @@
     },
     {
       "day": "2026-12-31",
-      "updatedAt": "2026-12-31T15:43:01+09:00",
+      "updatedAt": "2027-01-01T00:03:36+09:00",
       "priceDates": {
         "NVDA": "2026-12-31",
         "TSLA": "2026-12-31",
@@ -16243,7 +16243,7 @@
         "dongmin": -26.338851,
         "gwangil": -32.391048,
         "jeonguk": -33.84434,
-        "yumin": -48.649701
+        "yumin": -48.952096
       },
       "ranks": {
         "geumseung": 1,
@@ -16264,10 +16264,10 @@
       "final": false,
       "manualInput": {
         "path": "inputs/closing-prices.json",
-        "sha": "1bde050cf5c0d3d6d21267d054daa4fb9b1945c0",
-        "verifiedAt": "2026-12-31T15:42:33+09:00",
-        "schemaVersion": 2,
-        "commit": "3f80d7e284c492069cc579db177e6104c82480e9"
+        "sha": "547e42eb31f64a8c90cc74306073c8a960f32317",
+        "verifiedAt": "2027-01-01T00:03:20.426000+09:00",
+        "schemaVersion": 3,
+        "commit": "9475dc52a411218e4f9e8dcc03fd51d5a677ba87"
       },
       "quotes": {
         "NVDA": {
@@ -16331,19 +16331,23 @@
           "stale": false
         },
         "KRW-BTC": {
-          "price": 68604000,
+          "price": 68200000,
           "date": "2026-12-31",
           "currency": "KRW",
-          "source": "업비트",
-          "sourceUrl": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
-          "asOf": "2026-12-31T15:41:34.597000+09:00",
+          "source": "업비트 · 자정 직전 실제 체결",
+          "sourceUrl": "https://api.upbit.com/v1/trades/ticks?market=KRW-BTC&to=150000&count=1",
+          "asOf": "2026-12-31T23:59:56.795000+09:00",
           "priceType": "spot",
           "session": "continuous",
           "delay": {
-            "status": "realtime",
-            "minutes": 0
+            "status": "unknown",
+            "minutes": null
           },
-          "stale": false
+          "stale": false,
+          "settled": true,
+          "settlementCutoff": "2027-01-01T00:00:00+09:00",
+          "settlementVerifiedAt": "2027-01-01T00:03:20.426000+09:00",
+          "settlementEvidence": "업비트 KRW-BTC 공식 체결 목록 UTC 2026-12-31 14:59:56, timestamp=1798729196795ms (KST 23:59:56.795), trade_price=68200000 KRW, sequential_id=17987291967950000 (원문 정수 문자열 보존), 자정 컷오프 직전 마지막 체결. 2027-01-01 00:02:59 KST 공식 API 직접 확인. 공식 완료 1분봉 UTC 14:59/KST 23:59 종가 68,200,000원과 일치: https://api.upbit.com/v1/candles/minutes/1?market=KRW-BTC&to=2026-12-31T15%3A00%3A00Z&count=1. 분봉 timestamp 1798729196849는 체결시각으로 사용하지 않음."
         },
         "034020.KS": {
           "price": 56100,
