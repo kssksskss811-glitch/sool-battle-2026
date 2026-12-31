@@ -1,135 +1,23 @@
 {
-  "schema_version": 2,
-  "trade_date": "2026-12-31",
-  "verified_at": "2026-12-31T15:42:33+09:00",
+  "schema_version": 3,
+  "verified_at": "2026-12-31T15:03:20.426Z",
   "markets": {
-    "034020.KS": {
-      "price": 56100,
-      "date": "2026-12-30",
-      "currency": "KRW",
-      "source": {
-        "name": "네이버페이 증권 · NXT 애프터마켓",
-        "url": "https://m.stock.naver.com/domestic/stock/034020/price?domesticStockExchange=NXT"
-      },
-      "as_of": "2026-12-30T19:59+09:00",
-      "price_type": "last_trade",
-      "session": "after",
-      "delay": {
-        "status": "unknown",
-        "minutes": null
-      }
-    },
-    "267260.KS": {
-      "price": 574000,
-      "date": "2026-12-30",
-      "currency": "KRW",
-      "source": {
-        "name": "네이버페이 증권 · NXT 애프터마켓",
-        "url": "https://m.stock.naver.com/domestic/stock/267260/price?domesticStockExchange=NXT"
-      },
-      "as_of": "2026-12-30T19:59+09:00",
-      "price_type": "last_trade",
-      "session": "after",
-      "delay": {
-        "status": "unknown",
-        "minutes": null
-      }
-    },
-    "011200.KS": {
-      "price": 24600,
-      "date": "2026-12-30",
-      "currency": "KRW",
-      "source": {
-        "name": "네이버페이 증권 · NXT 애프터마켓",
-        "url": "https://m.stock.naver.com/domestic/stock/011200/price?domesticStockExchange=NXT"
-      },
-      "as_of": "2026-12-30T19:59+09:00",
-      "price_type": "last_trade",
-      "session": "after",
-      "delay": {
-        "status": "unknown",
-        "minutes": null
-      }
-    },
-    "NVDA": {
-      "price": 136.17,
-      "date": "2026-12-31",
-      "currency": "USD",
-      "source": {
-        "name": "Yahoo Finance · BOATS Overnight",
-        "url": "https://finance.yahoo.com/quote/NVDA/"
-      },
-      "as_of": "2026-12-31T01:41:23-05:00",
-      "price_type": "last_trade",
-      "session": "day",
-      "delay": {
-        "status": "realtime",
-        "minutes": 0
-      }
-    },
-    "TSLA": {
-      "price": 386.45,
-      "date": "2026-12-31",
-      "currency": "USD",
-      "source": {
-        "name": "Yahoo Finance · BOATS Overnight",
-        "url": "https://finance.yahoo.com/quote/TSLA/"
-      },
-      "as_of": "2026-12-31T01:40:42-05:00",
-      "price_type": "last_trade",
-      "session": "day",
-      "delay": {
-        "status": "realtime",
-        "minutes": 0
-      }
-    },
-    "AMZN": {
-      "price": 270.77,
-      "date": "2026-12-31",
-      "currency": "USD",
-      "source": {
-        "name": "Yahoo Finance · BOATS Overnight",
-        "url": "https://finance.yahoo.com/quote/AMZN/"
-      },
-      "as_of": "2026-12-31T01:37:10-05:00",
-      "price_type": "last_trade",
-      "session": "day",
-      "delay": {
-        "status": "realtime",
-        "minutes": 0
-      }
-    },
-    "GOOGL": {
-      "price": 280.8,
-      "date": "2026-12-31",
-      "currency": "USD",
-      "source": {
-        "name": "Yahoo Finance · BOATS Overnight",
-        "url": "https://finance.yahoo.com/quote/GOOGL/"
-      },
-      "as_of": "2026-12-31T01:38:46-05:00",
-      "price_type": "last_trade",
-      "session": "day",
-      "delay": {
-        "status": "realtime",
-        "minutes": 0
-      }
-    },
     "KRW-BTC": {
-      "price": 68604000,
+      "price": 68200000,
       "date": "2026-12-31",
       "currency": "KRW",
       "source": {
-        "name": "업비트",
-        "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC"
+        "name": "업비트 · 자정 직전 실제 체결",
+        "url": "https://api.upbit.com/v1/trades/ticks?market=KRW-BTC&to=150000&count=1"
       },
-      "as_of": "2026-12-31T15:41:34.597+09:00",
+      "as_of": "2026-12-31T23:59:56.795+09:00",
       "price_type": "spot",
       "session": "continuous",
       "delay": {
-        "status": "realtime",
-        "minutes": 0
-      }
+        "status": "unknown",
+        "minutes": null
+      },
+      "evidence": "업비트 KRW-BTC 공식 체결 목록 UTC 2026-12-31 14:59:56, timestamp=1798729196795ms (KST 23:59:56.795), trade_price=68200000 KRW, sequential_id=17987291967950000 (원문 정수 문자열 보존), 자정 컷오프 직전 마지막 체결. 2027-01-01 00:02:59 KST 공식 API 직접 확인. 공식 완료 1분봉 UTC 14:59/KST 23:59 종가 68,200,000원과 일치: https://api.upbit.com/v1/candles/minutes/1?market=KRW-BTC&to=2026-12-31T15%3A00%3A00Z&count=1. 분봉 timestamp 1798729196849는 체결시각으로 사용하지 않음."
     }
   }
 }
