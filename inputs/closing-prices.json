@@ -1,23 +1,74 @@
 {
   "schema_version": 3,
-  "verified_at": "2026-12-31T15:03:20.426Z",
+  "verified_at": "2027-01-01T01:23:27.318Z",
   "markets": {
-    "KRW-BTC": {
-      "price": 68200000,
+    "NVDA": {
+      "price": 134.45,
       "date": "2026-12-31",
-      "currency": "KRW",
+      "currency": "USD",
       "source": {
-        "name": "업비트 · 자정 직전 실제 체결",
-        "url": "https://api.upbit.com/v1/trades/ticks?market=KRW-BTC&to=150000&count=1"
+        "name": "Yahoo Finance · 시간외 마지막 체결",
+        "url": "https://finance.yahoo.com/quote/NVDA/"
       },
-      "as_of": "2026-12-31T23:59:56.795+09:00",
-      "price_type": "spot",
-      "session": "continuous",
+      "as_of": "2026-12-31T19:59:58-05:00",
+      "price_type": "last_trade",
+      "session": "after",
       "delay": {
         "status": "unknown",
         "minutes": null
       },
-      "evidence": "업비트 KRW-BTC 공식 체결 목록 UTC 2026-12-31 14:59:56, timestamp=1798729196795ms (KST 23:59:56.795), trade_price=68200000 KRW, sequential_id=17987291967950000 (원문 정수 문자열 보존), 자정 컷오프 직전 마지막 체결. 2027-01-01 00:02:59 KST 공식 API 직접 확인. 공식 완료 1분봉 UTC 14:59/KST 23:59 종가 68,200,000원과 일치: https://api.upbit.com/v1/candles/minutes/1?market=KRW-BTC&to=2026-12-31T15%3A00%3A00Z&count=1. 분봉 timestamp 1798729196849는 체결시각으로 사용하지 않음."
+      "evidence": "Yahoo Finance 직접 마감 후(2027-01-01 10:20 KST 이후) After hours $134.45, 미국 현지 2026-12-31 19:59:58 EST, U.S. markets closed 확인. 독립 StockAnalysis https://stockanalysis.com/stocks/nvda/ 의 7:59 PM EST 시간외 $134.45 일치, 10:20 이후 재조회로 지연 반영 완료. 나스닥 Summary Nasdaq Last Sale $134.4499(센트 반올림 동일)는 Nasdaq/TRF 범위의 피드(https://www.nasdaq.com/products/data/equities/nasdaq-last-sale)라 시장 전체 시간외 표시와 구분. 20:00 ET 마감 전에 표시된 마지막 시세, 정규장 종가 및 호가 제외."
+    },
+    "TSLA": {
+      "price": 389.6,
+      "date": "2026-12-31",
+      "currency": "USD",
+      "source": {
+        "name": "Yahoo Finance · 시간외 마지막 체결",
+        "url": "https://finance.yahoo.com/quote/TSLA/"
+      },
+      "as_of": "2026-12-31T19:59:50-05:00",
+      "price_type": "last_trade",
+      "session": "after",
+      "delay": {
+        "status": "unknown",
+        "minutes": null
+      },
+      "evidence": "Yahoo Finance 직접 마감 후(2027-01-01 10:20 KST 이후) After hours $389.60, 미국 현지 2026-12-31 19:59:50 EST, U.S. markets closed 확인. 독립 StockAnalysis https://stockanalysis.com/stocks/tsla/ 의 7:59 PM EST 시간외 $389.60 일치, 10:20 이후 재조회로 지연 반영 완료. 나스닥 Summary Nasdaq Last Sale $389.58는 Nasdaq/TRF 범위의 피드(https://www.nasdaq.com/products/data/equities/nasdaq-last-sale)라 시장 전체 시간외 표시와 구분. 20:00 ET 마감 전에 표시된 마지막 시세, 정규장 종가 및 호가 제외."
+    },
+    "GOOGL": {
+      "price": 280.51,
+      "date": "2026-12-31",
+      "currency": "USD",
+      "source": {
+        "name": "Yahoo Finance · 시간외 마지막 체결",
+        "url": "https://finance.yahoo.com/quote/GOOGL/"
+      },
+      "as_of": "2026-12-31T19:59:59-05:00",
+      "price_type": "last_trade",
+      "session": "after",
+      "delay": {
+        "status": "unknown",
+        "minutes": null
+      },
+      "evidence": "Yahoo Finance 직접 마감 후(2027-01-01 10:20 KST 이후) After hours $280.51, 미국 현지 2026-12-31 19:59:59 EST, U.S. markets closed 확인. 독립 StockAnalysis https://stockanalysis.com/stocks/googl/ 의 7:59 PM EST 시간외 $280.51 일치, 10:20 이후 재조회로 지연 반영 완료. 나스닥 Summary Nasdaq Last Sale $280.53는 Nasdaq/TRF 범위의 피드(https://www.nasdaq.com/products/data/equities/nasdaq-last-sale)라 시장 전체 시간외 표시와 구분. 20:00 ET 마감 전에 표시된 마지막 시세, 정규장 종가 및 호가 제외."
+    },
+    "AMZN": {
+      "price": 269.67,
+      "date": "2026-12-31",
+      "currency": "USD",
+      "source": {
+        "name": "StockAnalysis · 시간외 마지막 유효 체결",
+        "url": "https://stockanalysis.com/stocks/amzn/"
+      },
+      "as_of": "2026-12-31T19:59-05:00",
+      "price_type": "last_trade",
+      "session": "after",
+      "delay": {
+        "status": "unknown",
+        "minutes": null
+      },
+      "evidence": "StockAnalysis 직접 표시 2026-12-31 7:59 PM EST 시간외 최종 가격 $269.67 (초 단위 미제공). 2027-01-01 10:20 KST 이후 TraderPower Time and Sales https://www.traderpower.com/quote-detail/?qmtab=trades_qmsymbol%3DAMZN 에서 7:59 PM ET 최신 10건 모두 확인: ARCA F(Intermarket Sweep, 80주) 두 행 $269.67, 그보다 위의 6행은 I(odd lot) 거래로 마지막 가격 갱신 제외. 최상단 I 5주 $269.6231은 실제 소량 체결이지만 시세 갱신 제외. UTP 공식 Sale Condition Matrix https://utpplan.com/DOC/UtpBinaryOutputSpec.pdf#page=48 에서 F Update Last=Yes, I=No. 따라서 시장 표시 마지막 유효 체결가 $269.67 대조 완료. Yahoo 19:59:10 $269.72는 이전 표시, Nasdaq NLS $269.66은 시장 범위 상이. 시각은 공개 분 단위 그대로, 정규장/호가 제외."
     }
   }
 }
